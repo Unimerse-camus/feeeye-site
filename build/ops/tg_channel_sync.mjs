@@ -6,6 +6,7 @@ function parseArgs(argv) {
   const args = {
     queue: 'ops/content/x-evergreen-queue.json',
     postId: '',
+      ledgerDir: '',
     dryRun: false,
   };
 
@@ -19,8 +20,25 @@ function parseArgs(argv) {
       args.postId = argv[++i];
     } else if (flag.startsWith('--post-id=')) {
       args.postId = flag.slice('--post-id='.length);
-    } else if (flag === '--dry-run') {
+      } else if (flag === '--ledger-dir' && argv[i + 1]) {
+      args.ledgerDir = argv[++i];
+      } else if (flag.startsWith('--ledger-dir=')) {
+      args.ledgerDir = flag.slice('--ledger-dir='.length);
+      } else if (flag === '--dry-run') {
       args.dryRun = true;
+    }
+  }
+  if (!String(args.postId || '').trim() && args.ledgerDir) {
+    const historyPath = path.resolve(process.cwd(), args.ledgerDir, 'evergreen-history.json');
+    if (fs.existsSync(historyPath)) {
+      const raw = JSON.parse(fs.readFileSync(historyPath, 'utf8'));
+      const entries = Array.isArray(raw) ? raw : Array.isArray(raw?.entries) ? raw.entries : [];
+      for (let i = entries.length - 1; i >= 0; i--) {
+        if (entries[i]?.post_id) {
+          args.postId = String(entries[i].post_id).trim();
+          break;
+        }
+      }
     }
   }
   return args;
