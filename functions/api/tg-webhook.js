@@ -2,13 +2,13 @@ const SITE_URL = 'https://feeeye.com';
 const DISCLAIMER = '\n\n⚠️ <i>Not financial advice. Always verify live fees and contract risks before transacting.</i>';
 
 const USDT_FEES = [
-  { exchange: 'Binance', sol: 0.8, arb: 0.1, base: 0.1, trc20: 1.0, erc20: 4.0 },
-  { exchange: 'Bybit', sol: 1.0, arb: 0.3, base: 0.3, trc20: 1.3, erc20: 4.5 },
-  { exchange: 'OKX', sol: 0.8, arb: 0.1, base: 0.1, trc20: 1.0, erc20: 3.5 },
-  { exchange: 'Bitget', sol: 0.8, arb: 0.1, base: 0.1, trc20: 1.0, erc20: 4.0 },
-  { exchange: 'KuCoin', sol: 1.0, arb: 0.5, base: 0.5, trc20: 1.5, erc20: 5.0 },
-  { exchange: 'Kraken', sol: 1.0, arb: 1.0, base: null, trc20: 2.0, erc20: 5.0 },
-  { exchange: 'Coinbase', sol: 0.5, arb: 0.1, base: 0.0, trc20: null, erc20: 3.5 },
+  { exchange: 'Binance', sol: 0.01, arb: 0.1, base: 0.1, trc20: 1.0, erc20: 4.0 },
+  { exchange: 'Bybit', sol: 0.01, arb: 0.1, base: 0.1, trc20: 1.0, erc20: 4.0 },
+  { exchange: 'OKX', sol: 0.05, arb: 0.1, base: 0.1, trc20: 1.0, erc20: 5.0 },
+  { exchange: 'Bitget', sol: 0.3, arb: 0.15, base: 0.15, trc20: 1.5, erc20: 1.6 },
+  { exchange: 'KuCoin', sol: 1.0, arb: 0.8, base: 0.6, trc20: 1.5, erc20: 12.0 },
+  { exchange: 'Kraken', sol: null, arb: 2.0, base: null, trc20: 4.0, erc20: 0.86 },
+  { exchange: 'Coinbase', sol: null, arb: null, base: null, trc20: null, erc20: null, varies: true },
 ];
 
 const SPOT_TAKER_FEES = [
@@ -131,8 +131,9 @@ function handleUsdt(arg) {
 
   const lines = rows.map((r) => {
     if (sortKey) {
-      return `• <b>${r.exchange}</b>: ${fmt(r[sortKey])} (${sortKey.toUpperCase()})`;
+      return `• <b>${r.exchange}</b>: ${r.varies ? 'Varies' : fmt(r[sortKey])} (${sortKey.toUpperCase()})`;
     }
+    if (r.varies) return `• <b>${r.exchange}</b>: Varies (dynamic)`;
     return `• <b>${r.exchange}</b>: SOL ${fmt(r.sol)} | ARB ${fmt(r.arb)} | Base ${fmt(r.base)} | TRC20 ${fmt(r.trc20)} | ERC20 ${fmt(r.erc20)}`;
   });
 
