@@ -20,7 +20,7 @@ window.EXCHANGES = {
     "affiliate_link": "https://www.kucoin.com/r/af/HODL100",
     "spot":      { "maker": 0.0010, "taker": 0.0010 },
     "futures":   { "maker": 0.0002, "taker": 0.0006 },
-    "withdrawal_fees": { "TRC20": {"amount":1.5,"model":"fixed_snapshot"}, "ERC20": {"amount":12.0,"model":"dynamic_snapshot"}, "BSC": {"amount":1.0,"model":"fixed_snapshot"}, "SOL": {"amount":1.5,"model":"fixed_snapshot"}, "Arbitrum": {"amount":1.0,"model":"fixed_snapshot"}, "Base": {"amount":0.6,"model":"fixed_snapshot"}, "Optimism": {"amount":1.0,"model":"fixed_snapshot"}, "Polygon": {"amount":0.8,"model":"fixed_snapshot"}, "TON": {"amount":0.5,"model":"fixed_snapshot"}, "NEAR": {"amount":0.5,"model":"fixed_snapshot"}, "PLASMA": {"amount":0.4,"model":"fixed_snapshot"} },
+    "withdrawal_fees": { "Base": {"amount":0.6,"model":"dynamic_snapshot"}, "Polygon": {"amount":0.8,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":1.0,"model":"dynamic_snapshot"}, "Optimism": {"amount":1.0,"model":"dynamic_snapshot"}, "BSC": {"amount":1.0,"model":"dynamic_snapshot"}, "SOL": {"amount":1.5,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.99,"model":"dynamic_snapshot"}, "ERC20": {"amount":5.5,"model":"dynamic_snapshot"} },
     "withdrawal_note": "TRC20=1.5; ERC20 动态 ~12 (gas 波动); 最便宜 PLASMA 0.4",
     "deposit_methods": [
       { "m": "Bank transfer", "fee": 0, "fee_max": 0.015, "note": "0-1.5% via partners" },
@@ -33,7 +33,7 @@ window.EXCHANGES = {
     "has_copy_trading": true,
     "new_user_note": "KuCoin base spot 0.10% (20% off with KCS). USDT-TRC20 withdraw 1.5 USDT. EU onboarding paused (Feb 2026); US banned (Mar 2026).",
     "source": "https://www.kucoin.com/vip/level + cexorer.com/kucoin/usdt",
-    "last_updated": "2026-08-27",
+    "last_updated": "2026-12-01",
     "evidence": {
       "trading_fees": {"url":"https://www.kucoin.com/vip/level","checked_at":"2026-08-27"},
       "withdrawal_fees": {"url":"https://www.kucoin.com/assets/withdraw/USDT","checked_at":"2026-08-20","access":"live_quote"},
@@ -53,7 +53,7 @@ window.EXCHANGES = {
     "affiliate_rate": { "spot": 0.20, "futures": 0.10 },
     "spot":      { "maker": 0.0010, "taker": 0.0010 },
     "futures":   { "maker": 0.0002, "taker": 0.0005 },
-    "withdrawal_fees": { "TRC20": {"amount":1.0,"model":"fixed_snapshot"}, "ERC20": {"amount":4.0,"model":"dynamic_snapshot"}, "BSC": {"amount":0.3,"model":"fixed_snapshot"}, "SOL": {"amount":0.01,"model":"fixed_snapshot"}, "Arbitrum": {"amount":0.1,"model":"fixed_snapshot"}, "Base": {"amount":0.5,"model":"fixed_snapshot"}, "Optimism": {"amount":0.1,"model":"fixed_snapshot"}, "Polygon": {"amount":0.1,"model":"fixed_snapshot"} },
+    "withdrawal_fees": { "BSC": {"amount":0.01,"model":"dynamic_snapshot"}, "SOL": {"amount":0.01,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":0.1,"model":"dynamic_snapshot"}, "Optimism": {"amount":0.1,"model":"dynamic_snapshot"}, "Polygon": {"amount":0.1,"model":"dynamic_snapshot"}, "Base": {"amount":0.5,"model":"dynamic_snapshot"}, "ERC20": {"amount":0.6,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.5,"model":"dynamic_snapshot"} },
     "withdrawal_note": "TRC20=1; ERC20 动态 ~4 (gas 波动); BSC 0.3",
     "deposit_methods": [
       { "m": "Bank transfer", "fee": 0, "note": "ACH/SEPA free; SWIFT bank fee" },
@@ -69,7 +69,7 @@ window.EXCHANGES = {
     "has_copy_trading": true,
     "new_user_note": "Binance base spot 0.10% (25% off with BNB). USDT-TRC20 1 USDT. Fiat deposit methods vary by region.",
     "source": "https://www.binance.com/en/fee/schedule",
-    "last_updated": "2026-08-27",
+    "last_updated": "2026-12-01",
     "evidence": {
       "trading_fees": {"url":"https://www.binance.com/en/fee/trading","checked_at":"2026-08-27"},
       "withdrawal_fees": {"url":"https://www.binance.com/en/fee/cryptoFee","checked_at":"2026-08-20","access":"live_quote"},
@@ -95,7 +95,7 @@ window.EXCHANGES = {
     "official_url": "https://www.bybit.com",
     "spot":      { "maker": 0.0010, "taker": 0.0010 },
     "futures":   { "maker": 0.0002, "taker": 0.00055 },
-    "withdrawal_fees": { "TRC20": {"amount":1.0,"model":"fixed_snapshot"}, "ERC20": {"amount":4.0,"model":"dynamic_snapshot"}, "BSC": {"amount":0.8,"model":"fixed_snapshot"}, "SOL": {"amount":0.01,"model":"fixed_snapshot"}, "Arbitrum": {"amount":0.1,"model":"fixed_snapshot"}, "Base": {"amount":0.1,"model":"fixed_snapshot"}, "Optimism": {"amount":0.1,"model":"fixed_snapshot"} },
+    "withdrawal_fees": { "TRC20": {"amount":1.0,"model":"dynamic_snapshot"}, "ERC20": {"amount":4.0,"model":"dynamic_snapshot"}, "BSC": {"amount":0.8,"model":"dynamic_snapshot"}, "SOL": {"amount":0.01,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":0.1,"model":"dynamic_snapshot"}, "Base": {"amount":0.1,"model":"dynamic_snapshot"}, "Optimism": {"amount":0.1,"model":"dynamic_snapshot"} },
     "withdrawal_note": "TRC20=1; ERC20 动态 ~4 (gas 波动)",
     "deposit_methods": [
       { "m": "Bank transfer", "fee": 0, "note": "SEPA free; local varies" },
@@ -110,7 +110,7 @@ window.EXCHANGES = {
     "has_copy_trading": true,
     "new_user_note": "Bybit base spot 0.10%. USDT-TRC20 1 USDT. Restricted: US/China/Singapore/etc.",
     "source": "https://www.bybit.com/en/help-center/fee",
-    "last_updated": "2026-08-27",
+    "last_updated": "2026-12-01",
     "evidence": {
       "trading_fees": {"url":"https://www.bybit.com/en/help-center/article/Trading-Fee-Structure","checked_at":"2026-08-27"},
       "withdrawal_fees": {"url":"https://www.bybit.com/en-GB/help-center/article/Bybit-Fees-You-Need-to-Know","checked_at":"2026-08-20","access":"live_quote"},
@@ -129,7 +129,7 @@ window.EXCHANGES = {
     "affiliate_link": "https://www.okx.com/account/register?channelid=1897959",
     "spot":      { "maker": 0.0008, "taker": 0.0010 },
     "futures":   { "maker": 0.0002, "taker": 0.0005 },
-    "withdrawal_fees": { "TRC20": {"amount":1.0,"model":"fixed_snapshot"}, "ERC20": {"amount":5.0,"model":"dynamic_snapshot"}, "BSC": {"amount":0.5,"model":"fixed_snapshot"}, "SOL": {"amount":0.05,"model":"fixed_snapshot"}, "Arbitrum": {"amount":0.1,"model":"fixed_snapshot"}, "Base": {"amount":0.1,"model":"fixed_snapshot"}, "Optimism": {"amount":0.1,"model":"fixed_snapshot"}, "Polygon": {"amount":0.2,"model":"fixed_snapshot"} },
+    "withdrawal_fees": { "Arbitrum": {"amount":0.0023,"model":"dynamic_snapshot"}, "Polygon": {"amount":0.004,"model":"dynamic_snapshot"}, "Base": {"amount":0.1,"model":"dynamic_snapshot"}, "Optimism": {"amount":0.1,"model":"dynamic_snapshot"}, "ERC20": {"amount":0.13,"model":"dynamic_snapshot"}, "SOL": {"amount":0.4,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.5,"model":"dynamic_snapshot"} },
     "withdrawal_note": "TRC20=1; ERC20 动态 ~5 (gas 波动)",
     "deposit_methods": [
       { "m": "Bank transfer", "fee": 0, "note": "SEPA free; varies by region" },
@@ -143,7 +143,7 @@ window.EXCHANGES = {
     "has_copy_trading": true,
     "new_user_note": "OKX spot 0.08%/0.10% (Lv1). USDT-TRC20 1 USDT. Mainland-China KYC status changing (2026).",
     "source": "https://www.okx.com/fees",
-    "last_updated": "2026-08-27",
+    "last_updated": "2026-12-01",
     "evidence": {
       "trading_fees": {"url":"https://www.okx.com/fees","checked_at":"2026-08-27"},
       "withdrawal_fees": {"url":"https://www.okx.com/balance/withdrawal","checked_at":"2026-08-20","access":"live_quote"},
@@ -162,7 +162,7 @@ window.EXCHANGES = {
     "official_url": "https://www.bitget.com",
     "spot":      { "maker": 0.0010, "taker": 0.0010 },
     "futures":   { "maker": 0.0002, "taker": 0.0006 },
-    "withdrawal_fees": { "TRC20": {"amount":1.5,"model":"fixed_snapshot"}, "ERC20": {"amount":1.6,"model":"dynamic_snapshot"}, "BSC": {"amount":0.15,"model":"fixed_snapshot"}, "SOL": {"amount":1.0,"model":"fixed_snapshot"}, "Arbitrum": {"amount":0.15,"model":"fixed_snapshot"}, "Base": {"amount":0.15,"model":"fixed_snapshot"}, "Optimism": {"amount":0.15,"model":"fixed_snapshot"} },
+    "withdrawal_fees": { "BSC": {"amount":0.01,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":0.15,"model":"dynamic_snapshot"}, "Base": {"amount":0.15,"model":"dynamic_snapshot"}, "Optimism": {"amount":0.15,"model":"dynamic_snapshot"}, "SOL": {"amount":1.0,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.5,"model":"dynamic_snapshot"}, "ERC20": {"amount":2.0,"model":"dynamic_snapshot"} },
     "withdrawal_note": "TRC20=1.5; ERC20 动态 ~1.6 (gas 波动); BSC 0.15",
     "deposit_methods": [
       { "m": "Bank transfer", "fee": 0, "note": "SEPA free" },
@@ -176,7 +176,7 @@ window.EXCHANGES = {
     "has_copy_trading": true,
     "new_user_note": "Bitget base spot 0.10% (20% off with BGB). USDT-TRC20 1.5 USDT.",
     "source": "https://www.bitget.com/fee",
-    "last_updated": "2026-08-27",
+    "last_updated": "2026-12-01",
     "evidence": {
       "trading_fees": {"url":"https://www.bitget.com/en-CA/support/articles/12560603820584","checked_at":"2026-08-27"},
       "withdrawal_fees": {"url":"https://www.bitget.com/fee/withdrawal","checked_at":"2026-08-20","access":"live_quote"},
@@ -195,7 +195,7 @@ window.EXCHANGES = {
     "official_url": "https://www.kraken.com",
     "spot":      { "maker": 0.0040, "taker": 0.0080 },
     "futures":   { "maker": 0.0002, "taker": 0.0005 },
-    "withdrawal_fees": { "TRC20": {"amount":4.0,"model":"fixed_snapshot"}, "ERC20": {"amount":0.8571,"model":"dynamic_snapshot"}, "SOL": {"amount":0.9876,"model":"fixed_snapshot"}, "Arbitrum": {"amount":2.0,"model":"fixed_snapshot"}, "Optimism": {"amount":2.0,"model":"fixed_snapshot"}, "Polygon": {"amount":1.0,"model":"fixed_snapshot"} },
+    "withdrawal_fees": { "ERC20": {"amount":0.47,"model":"dynamic_snapshot"}, "SOL": {"amount":0.69,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.0,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":1.0,"model":"dynamic_snapshot"}, "Optimism": {"amount":1.0,"model":"dynamic_snapshot"}, "Polygon": {"amount":1.0,"model":"dynamic_snapshot"} },
     "withdrawal_note": "Official Kraken snapshot: TRON 4; Ethereum 0.8571; Solana 0.9876; Arbitrum/Optimism 2; Polygon 1 USDT",
     "deposit_methods": [
       { "m": "Bank transfer", "fee": 0, "note": "ACH/SEPA/FPS free" },
@@ -208,7 +208,7 @@ window.EXCHANGES = {
     "has_copy_trading": false,
     "new_user_note": "Kraken Pro Tier 1 spot 0.40%/0.80% from July 9, 2026. USDT network fees vary materially by chain; no P2P.",
     "source": "https://support.kraken.com/articles/cross-platform-fee-tier-changes",
-    "last_updated": "2026-08-27",
+    "last_updated": "2026-12-01",
     "evidence": {
       "trading_fees": {"url":"https://support.kraken.com/articles/cross-platform-fee-tier-changes","checked_at":"2026-08-27"},
       "withdrawal_fees": {"url":"https://support.kraken.com/articles/360000767986-cryptocurrency-withdrawal-fees-and-minimums","checked_at":"2026-08-20"},
@@ -224,9 +224,9 @@ window.EXCHANGES = {
     "slug": "coinbase",
     "name": "Coinbase",
     "official_url": "https://www.coinbase.com",
-    "spot":      { "maker": 0.0040, "taker": 0.0060 },
+    "spot":      { "maker": 0.0050, "taker": 0.0090 },
     "futures":   { "maker": 0.0000, "taker": 0.0003 },
-    "withdrawal_fees": { "ERC20": {"amount":null,"model":"unknown"}, "BSC": {"amount":null,"model":"unknown"}, "Base": {"amount":null,"model":"unknown"}, "Arbitrum": {"amount":null,"model":"unknown"}, "Polygon": {"amount":null,"model":"unknown"} },
+    "withdrawal_fees": { "ERC20": {"amount":null,"model":"dynamic_snapshot"}, "BSC": {"amount":null,"model":"dynamic_snapshot"}, "Base": {"amount":null,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":null,"model":"dynamic_snapshot"}, "Polygon": {"amount":null,"model":"dynamic_snapshot"} },
     "withdrawal_processing": {"rate":0.0001,"cap":20,"model":"percentage_with_cap"},
     "withdrawal_note": "No TRC20 USDT; network fee is dynamic; USDT processing fee 0.01% (max 20 USDT) applies separately",
     "deposit_methods": [
@@ -238,9 +238,9 @@ window.EXCHANGES = {
     "has_trading_bot": false,
     "has_api": true,
     "has_copy_trading": false,
-    "new_user_note": "Coinbase Advanced spot 0.40%/0.60%. No TRC20 USDT (ERC20/Base/BSC/Arbitrum). No P2P.",
+    "new_user_note": "Coinbase Advanced spot US 0.50%/0.90%, EU/UK 0.25%/0.50% (effective 2026-09-16). No TRC20 USDT (ERC20/Base/BSC/Arbitrum). No P2P.",
     "source": "https://www.coinbase.com/fees",
-    "last_updated": "2026-08-27",
+    "last_updated": "2026-12-01",
     "evidence": {
       "trading_fees": {"url":"https://help.coinbase.com/en/coinbase/trading-and-funding/advanced-trade/advanced-trade-fees","checked_at":"2026-08-27","access":"account_tier"},
       "withdrawal_fees": {"url":"https://help.coinbase.com/en/coinbase/trading-and-funding/pricing-and-fees/fees","checked_at":"2026-08-20","access":"dynamic_quote"},
