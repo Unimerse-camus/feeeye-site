@@ -2,12 +2,12 @@ const SITE_URL = 'https://feeeye.com';
 const DISCLAIMER = '\n\n⚠️ <i>Not financial advice. Always verify live fees and contract risks before transacting.</i>';
 
 const USDT_FEES = [
-  { exchange: 'Binance', sol: 0.01, arb: 0.1, base: 0.1, trc20: 1.0, erc20: 4.0 },
+  { exchange: 'Binance', sol: 0.01, arb: 0.10, base: 0.10, trc20: 1.50, erc20: 0.60 },
   { exchange: 'Bybit', sol: 0.01, arb: 0.1, base: 0.1, trc20: 1.0, erc20: 4.0 },
-  { exchange: 'OKX', sol: 0.05, arb: 0.1, base: 0.1, trc20: 1.0, erc20: 5.0 },
-  { exchange: 'Bitget', sol: 0.3, arb: 0.15, base: 0.15, trc20: 1.5, erc20: 1.6 },
-  { exchange: 'KuCoin', sol: 1.0, arb: 0.8, base: 0.6, trc20: 1.5, erc20: 12.0 },
-  { exchange: 'Kraken', sol: null, arb: 2.0, base: null, trc20: 4.0, erc20: 0.86 },
+  { exchange: 'OKX', sol: 0.40, arb: 0.0023, base: 0.10, trc20: 1.50, erc20: 0.13 },
+  { exchange: 'Bitget', sol: 1.00, arb: 0.15, base: 0.15, trc20: 1.50, erc20: 2.00 },
+  { exchange: 'KuCoin', sol: 1.50, arb: 1.00, base: 0.60, trc20: 1.99, erc20: 5.50 },
+  { exchange: 'Kraken', sol: 0.69, arb: 1.00, base: null, trc20: 1.00, erc20: 0.47 },
   { exchange: 'Coinbase', sol: null, arb: null, base: null, trc20: null, erc20: null, varies: true },
 ];
 
@@ -18,7 +18,7 @@ const SPOT_TAKER_FEES = [
   { exchange: 'Bitget', rate: 0.001, label: '0.10%' },
   { exchange: 'KuCoin', rate: 0.001, label: '0.10%' },
   { exchange: 'Kraken', rate: 0.006, label: '0.60%' },
-  { exchange: 'Coinbase', rate: 0.008, label: '0.80%' },
+  { exchange: 'Coinbase', rate: 0.009, label: '0.90% (US) / 0.50% (EU/UK)' },
 ];
 
 const EVM_CHAINS = {
@@ -124,7 +124,7 @@ function handleUsdt(arg) {
     });
   }
 
-  const fmt = (v) => (v === null ? '—' : `$${v.toFixed(2)}`);
+  const fmt = (v) => (v === null ? '—' : `$${(v < 0.01 ? v.toFixed(4) : v.toFixed(2))}`);
   const header = sortKey
     ? `<b>USDT Withdrawal Fees (Sorted by ${sortKey.toUpperCase()})</b>`
     : '<b>USDT Withdrawal Fees Across 7 Exchanges</b>';
@@ -143,6 +143,7 @@ function handleUsdt(arg) {
     '',
     'Tip: Use <code>/usdt sol</code>, <code>/usdt arb</code>, <code>/usdt base</code>, <code>/usdt trc20</code>, or <code>/usdt erc20</code> to sort.',
     `Live matrix: <a href="${SITE_URL}/tools/usdt-withdrawal-fees">${SITE_URL}/tools/usdt-withdrawal-fees</a>`,
+    '费率随链上 Gas 动态浮动，请以提币页面实时显示为准',
   ].join('\n') + DISCLAIMER;
 
   const replyMarkup = {
