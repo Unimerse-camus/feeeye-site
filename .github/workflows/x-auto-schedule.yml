@@ -2,7 +2,7 @@ name: x-auto-schedule
 
 on:
   schedule:
-    - cron: '0 12 * * 1,3,5'
+    - cron: '17 12 * * 1,3,5'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -84,7 +84,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHANNEL_ID: ${{ vars.TELEGRAM_CHANNEL_ID }}
           POST_ID: ${{ inputs.post_id }}
-        run: node build/ops/tg_channel_sync.mjs --queue ops/content/x-evergreen-queue.json --post-id "$POST_ID"
+        run: node build/ops/tg_channel_sync.mjs --queue ops/content/x-evergreen-queue.json --post-id "$POST_ID" --ledger-dir ../receipt-ledger/x
         
       - name: Commit and push receipt ledger
         if: ${{ vars.FEEEYE_X_PUBLISH == 'enabled' && (github.event_name == 'schedule' || inputs.dry_run == false) }}
