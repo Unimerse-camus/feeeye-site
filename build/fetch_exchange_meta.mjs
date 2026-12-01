@@ -26,7 +26,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
 const exPath = path.join(root, 'data', 'exchanges.js');
 
-const CG = 'https://pro-api.coingecko.com/api/v3';
+const CG_MODE = (process.env.COINGECKO_API_MODE || '').toLowerCase() === 'pro' ? 'pro' : 'demo'; const CG = CG_MODE === 'pro' ? 'https://pro-api.coingecko.com/api/v3' : 'https://api.coingecko.com/api/v3';
 const DRY = process.argv.includes('--dry');
 
 // CoinGecko 详情接口 id → 本站 slug（详情接口返回 coins/pairs/trust/volume）
@@ -47,7 +47,7 @@ async function cgGet(url, tries = 3) {
   for (let t = 0; t < tries; t++) {
     try {
       const headers = { accept: 'application/json' };
-      if (API_KEY) headers['x-cg-pro-api-key'] = API_KEY;
+      if (API_KEY) headers[CG_MODE === 'pro' ? 'x-cg-pro-api-key' : 'x-cg-demo-api-key'] = API_KEY;
       const res = await fetch(url, { headers });
       if (res.status === 429) {
         console.warn(`  ⚠️ 429 rate limit, waiting ${15 * (t + 1)}s...`);
