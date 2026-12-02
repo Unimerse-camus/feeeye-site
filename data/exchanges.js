@@ -20,8 +20,8 @@ window.EXCHANGES = {
     "affiliate_link": "https://www.kucoin.com/r/af/HODL100",
     "spot":      { "maker": 0.0010, "taker": 0.0010 },
     "futures":   { "maker": 0.0002, "taker": 0.0006 },
-    "withdrawal_fees": { "Base": {"amount":0.6,"model":"dynamic_snapshot"}, "Polygon": {"amount":0.8,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":1.0,"model":"dynamic_snapshot"}, "Optimism": {"amount":1.0,"model":"dynamic_snapshot"}, "BSC": {"amount":1.0,"model":"dynamic_snapshot"}, "SOL": {"amount":1.5,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.99,"model":"dynamic_snapshot"}, "ERC20": {"amount":5.5,"model":"dynamic_snapshot"} },
-    "withdrawal_note": "TRC20=1.5; ERC20 动态 ~12 (gas 波动); 最便宜 PLASMA 0.4",
+    "withdrawal_fees": { "Base": {"amount":0.6,"model":"dynamic_snapshot"}, "Polygon": {"amount":0.8,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":1.0,"model":"dynamic_snapshot"}, "Optimism": {"amount":1.0,"model":"dynamic_snapshot"}, "BSC": {"amount":1.0,"model":"dynamic_snapshot"}, "SOL": {"amount":1.5,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.99,"model":"dynamic_snapshot"}, "ERC20": {"amount":5.5,"model":"dynamic_snapshot"}, "TON": {"amount":0.5,"model":"dynamic_snapshot"}, "NEAR": {"amount":0.5,"model":"dynamic_snapshot"}, "PLASMA": {"amount":0.4,"model":"dynamic_snapshot"} },
+    "withdrawal_note": "TRC20≈1.99; ERC20 动态 ≈5.5 (另含浮动说明); Base≈0.6; 最便宜 PLASMA≈0.4",
     "deposit_methods": [
       { "m": "Bank transfer", "fee": 0, "fee_max": 0.015, "note": "0-1.5% via partners" },
       { "m": "Credit/Debit card", "fee": 0.025, "fee_max": 0.035, "note": "2.5-3.5%" },
@@ -54,7 +54,7 @@ window.EXCHANGES = {
     "spot":      { "maker": 0.0010, "taker": 0.0010 },
     "futures":   { "maker": 0.0002, "taker": 0.0005 },
     "withdrawal_fees": { "BSC": {"amount":0.01,"model":"dynamic_snapshot"}, "SOL": {"amount":0.01,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":0.1,"model":"dynamic_snapshot"}, "Optimism": {"amount":0.1,"model":"dynamic_snapshot"}, "Polygon": {"amount":0.1,"model":"dynamic_snapshot"}, "Base": {"amount":0.5,"model":"dynamic_snapshot"}, "ERC20": {"amount":0.6,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.5,"model":"dynamic_snapshot"} },
-    "withdrawal_note": "TRC20=1; ERC20 动态 ~4 (gas 波动); BSC 0.3",
+    "withdrawal_note": "BEP20/SOL≈0.01; Arbitrum/OP/Polygon≈0.1; ERC20 动态 ≈0.6; TRC20≈1.5 (随链上 Gas 浮动)",
     "deposit_methods": [
       { "m": "Bank transfer", "fee": 0, "note": "ACH/SEPA free; SWIFT bank fee" },
       { "m": "Credit/Debit card", "fee": 0.018, "fee_max": 0.035, "note": "1.8-3.5% via third-party" },
@@ -130,14 +130,14 @@ window.EXCHANGES = {
     "spot":      { "maker": 0.0008, "taker": 0.0010 },
     "futures":   { "maker": 0.0002, "taker": 0.0005 },
     "withdrawal_fees": { "Arbitrum": {"amount":0.0023,"model":"dynamic_snapshot"}, "Polygon": {"amount":0.004,"model":"dynamic_snapshot"}, "Base": {"amount":0.1,"model":"dynamic_snapshot"}, "Optimism": {"amount":0.1,"model":"dynamic_snapshot"}, "ERC20": {"amount":0.13,"model":"dynamic_snapshot"}, "SOL": {"amount":0.4,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.5,"model":"dynamic_snapshot"} },
-    "withdrawal_note": "TRC20=1; ERC20 动态 ~5 (gas 波动)",
+    "withdrawal_note": "Arbitrum≈0.0023; Polygon≈0.004; ERC20≈0.13; SOL≈0.4; TRC20≈1.5 (不支持 BSC，随链上 Gas 动态浮动)",
     "deposit_methods": [
       { "m": "Bank transfer", "fee": 0, "note": "SEPA free; varies by region" },
       { "m": "Credit/Debit card", "fee": 0.02, "fee_max": 0.03, "note": "2-3% via 3rd-party" },
       { "m": "Apple Pay", "fee": 0.02, "fee_max": 0.03, "note": "card channel, 2-3%" },
       { "m": "P2P", "fee": 0, "note": "0% fee" }
     ],
-    "supported_networks": ["TRC20", "ERC20", "BSC", "SOL", "Arbitrum", "Base", "Optimism", "Polygon"],
+    "supported_networks": ["TRC20", "ERC20", "SOL", "Arbitrum", "Base", "Optimism", "Polygon"],
     "has_trading_bot": true,
     "has_api": true,
     "has_copy_trading": true,
@@ -163,7 +163,7 @@ window.EXCHANGES = {
     "spot":      { "maker": 0.0010, "taker": 0.0010 },
     "futures":   { "maker": 0.0002, "taker": 0.0006 },
     "withdrawal_fees": { "BSC": {"amount":0.01,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":0.15,"model":"dynamic_snapshot"}, "Base": {"amount":0.15,"model":"dynamic_snapshot"}, "Optimism": {"amount":0.15,"model":"dynamic_snapshot"}, "SOL": {"amount":1.0,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.5,"model":"dynamic_snapshot"}, "ERC20": {"amount":2.0,"model":"dynamic_snapshot"} },
-    "withdrawal_note": "TRC20=1.5; ERC20 动态 ~1.6 (gas 波动); BSC 0.15",
+    "withdrawal_note": "BEP20≈0.01; Arbitrum/Base/OP≈0.15; TRC20≈1.5; ERC20 动态 ≈2.0 (随链上 Gas 浮动)",
     "deposit_methods": [
       { "m": "Bank transfer", "fee": 0, "note": "SEPA free" },
       { "m": "Credit/Debit card", "fee": 0.02, "fee_max": 0.035, "note": "2-3.5% (processor-dependent)" },
@@ -196,7 +196,7 @@ window.EXCHANGES = {
     "spot":      { "maker": 0.0040, "taker": 0.0080 },
     "futures":   { "maker": 0.0002, "taker": 0.0005 },
     "withdrawal_fees": { "ERC20": {"amount":0.47,"model":"dynamic_snapshot"}, "SOL": {"amount":0.69,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.0,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":1.0,"model":"dynamic_snapshot"}, "Optimism": {"amount":1.0,"model":"dynamic_snapshot"}, "Polygon": {"amount":1.0,"model":"dynamic_snapshot"} },
-    "withdrawal_note": "Official Kraken snapshot: TRON 4; Ethereum 0.8571; Solana 0.9876; Arbitrum/Optimism 2; Polygon 1 USDT",
+    "withdrawal_note": "Kraken dynamic snapshot: Ethereum ≈0.47; Solana ≈0.69; TRON/Arbitrum/Optimism/Polygon ≈1.0 USDT",
     "deposit_methods": [
       { "m": "Bank transfer", "fee": 0, "note": "ACH/SEPA/FPS free" },
       { "m": "Wire transfer", "fee": 0.005, "note": "$5-10 per transfer" },
@@ -226,7 +226,7 @@ window.EXCHANGES = {
     "official_url": "https://www.coinbase.com",
     "spot":      { "maker": 0.0050, "taker": 0.0090 },
     "futures":   { "maker": 0.0000, "taker": 0.0003 },
-    "withdrawal_fees": { "ERC20": {"amount":null,"model":"dynamic_snapshot"}, "BSC": {"amount":null,"model":"dynamic_snapshot"}, "Base": {"amount":null,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":null,"model":"dynamic_snapshot"}, "Polygon": {"amount":null,"model":"dynamic_snapshot"} },
+    "withdrawal_fees": { "ERC20": {"amount":null,"model":"unknown"}, "BSC": {"amount":null,"model":"unknown"}, "Base": {"amount":null,"model":"unknown"}, "Arbitrum": {"amount":null,"model":"unknown"}, "Polygon": {"amount":null,"model":"unknown"} },
     "withdrawal_processing": {"rate":0.0001,"cap":20,"model":"percentage_with_cap"},
     "withdrawal_note": "No TRC20 USDT; network fee is dynamic; USDT processing fee 0.01% (max 20 USDT) applies separately",
     "deposit_methods": [
