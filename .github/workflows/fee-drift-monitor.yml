@@ -1,0 +1,54 @@
+name: fee-drift-monitor
+
+on:
+  schedule:
+    # Weekly Monday 03:17 UTC (11:17 GMT+8), avoiding :00 cron congestion
+    - cron: '17 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check-withdrawal-fees:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Run USDT withdrawal fee drift check
+        run: node build/ops/check_withdrawal_fees.mjs --report-file fee-drift-report.md --write-json fee-drift-report.json
+
+      - name: Publish report to step summary
+        run: cat fee-drift-report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open or update GitHub Issue when fee drift is detected
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          DRIFT_COUNT=$(node -e "const r = JSON.parse(require('fs').readFileSync('fee-drift-report.json','utf8')); console.log((r.drifts || []).length);")
+          echo "Detected drifts: $DRIFT_COUNT"
+          if [ "$DRIFT_COUNT" -eq 0 ]; then
+            echo "No actionable fee drift detected."
+            exit 0
+          fi
+
+          gh label create fee-drift --color D93F0B --description "Automated alert when live exchange withdrawal fees drift from data/exchanges.js" 2>/dev/null || true
+          EXISTING=$(gh issue list --label fee-drift --state open --json number --jq '.[0].number // empty')
+          TODAY=$(date -u +%Y-%m-%d)
+
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body-file fee-drift-report.md
+            gh issue edit "$EXISTING" --title "[Fee Drift] USDT withdrawal fees changed ($TODAY)"
+          else
+            gh issue create \
+              --title "[Fee Drift] USDT withdrawal fees changed ($TODAY)" \
+              --label fee-drift \
+              --body-file fee-drift-report.md
+          fi
