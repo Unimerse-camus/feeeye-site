@@ -126,28 +126,26 @@ def main() -> None:
     font_path = find_font_path(prefer_cjk=True)
 
     usdt_rows_en = [
-        ("Binance / Bybit (SOL)", 0.01, "$0.01", ACCENT_GREEN),
-        ("OKX (SOL)", 0.05, "$0.05", ACCENT_GREEN),
-        ("Bitget (ARB / Base)", 0.15, "$0.15", ACCENT_CYAN),
-        ("KuCoin (Base)", 0.60, "$0.60", ACCENT_AMBER),
-        ("Kraken (ERC20)", 0.86, "$0.86", ACCENT_RED),
+      ("OKX (ARB)", 0.0023, "$0.0023", ACCENT_GREEN),
+        ("Binance / Bybit / Bitget (BEP20 / SOL)", 0.01, "$0.01", ACCENT_GREEN),
+        ("Kraken (ERC20)", 0.47, "$0.47", ACCENT_AMBER),
+        ("KuCoin (Base)", 0.60, "$0.60", ACCENT_RED),
     ]
     usdt_rows_zh = [
-        ("Binance / Bybit (SOL)", 0.01, "$0.01", ACCENT_GREEN),
-        ("OKX (SOL)", 0.05, "$0.05", ACCENT_GREEN),
-        ("Bitget (ARB / Base)", 0.15, "$0.15", ACCENT_CYAN),
-        ("KuCoin (Base)", 0.60, "$0.60", ACCENT_AMBER),
-        ("Kraken (ERC20)", 0.86, "$0.86", ACCENT_RED),
+      ("OKX (ARB)", 0.0023, "$0.0023", ACCENT_GREEN),
+        ("Binance / Bybit / Bitget (BEP20 / SOL)", 0.01, "$0.01", ACCENT_GREEN),
+        ("Kraken (ERC20)", 0.47, "$0.47", ACCENT_AMBER),
+        ("KuCoin (Base)", 0.60, "$0.60", ACCENT_RED),
     ]
 
     draw_bar_card(
         OUT_DIR / "card-usdt-withdrawal-en.png",
         tag="FEEEYE BENCHMARK  |  USDT WITHDRAWAL",
         title="Cheapest USDT Withdrawal Networks vs TRC20 / ERC20",
-        subtitle="Withdrawal fee per transfer across major exchanges (USD)",
+      subtitle="Withdrawal fee per transfer across major exchanges (USD, 2026-12-01 snapshot)",
         rows=usdt_rows_en,
         max_val=1.00,
-        callout="Compare: TRC20 (~$1.00) & ERC20 ($1.00-$5.00+) cost up to 100x more than SOL ($0.01)",
+      callout="Compare: TRC20 ($1.00-$1.99) & ERC20 ($0.13-$5.50) cost far more than ARB ($0.0023) / BEP20 & SOL ($0.01)",
         footer="feeeye.com  |  Live exchange withdrawal fee benchmark",
         font_path=font_path,
     )
@@ -156,22 +154,22 @@ def main() -> None:
         OUT_DIR / "card-usdt-withdrawal-zh.png",
         tag="FEEEYE 基准对比  |  USDT 提现手续费",
         title="主流交易所最低 USDT 提现网络 vs TRC20 / ERC20",
-        subtitle="单笔提现网络手续费对比（美元计价）",
+        subtitle="单笔提现网络手续费对比（美元计价，2026-12-01 动态快照）",
         rows=usdt_rows_zh,
         max_val=1.00,
-        callout="对比参考：传统 TRC20（约 $1.00）与 ERC20（$1.00-$5.00+）最高可达 SOL（$0.01）的 100 倍",
+        callout="对比参考：TRC20 ($1.00-$1.99) 与 ERC20 ($0.13-$5.50) 远高于 ARB ($0.0023) / BEP20 & SOL ($0.01)",
         footer="feeeye.com  |  交易所提现费率实时基准",
         font_path=font_path,
     )
 
     spot_rows_en = [
         ("Binance / OKX / KuCoin / Bybit / Bitget", 1.00, "$1.00 (0.10%)", ACCENT_GREEN),
-        ("Coinbase (Base Taker)", 6.00, "≤$6.00 (≤0.60%)", ACCENT_AMBER),
+        ("Coinbase (Base Taker)", 9.00, "US 0.90% ($9.00) / EU 0.50%", ACCENT_RED),
         ("Kraken (Base Taker)", 8.00, "$8.00 (0.80%)", ACCENT_RED),
     ]
     spot_rows_zh = [
         ("Binance / OKX / KuCoin / Bybit / Bitget", 1.00, "$1.00 (0.10%)", ACCENT_GREEN),
-        ("Coinbase (基础吃单)", 6.00, "≤$6.00 (≤0.60%)", ACCENT_AMBER),
+        ("Coinbase (基础吃单)", 9.00, "US 0.90% ($9.00) / EU 0.50%", ACCENT_RED),
         ("Kraken (基础吃单)", 8.00, "$8.00 (0.80%)", ACCENT_RED),
     ]
 
@@ -181,8 +179,8 @@ def main() -> None:
         title="Spot Trading Base Fee for a $1,000 Order",
         subtitle="Entry-tier spot fee comparison before VIP or token discounts",
         rows=spot_rows_en,
-        max_val=8.50,
-        callout="Key takeaway: Paying $8.00 on Kraken is 8x higher than $1.00 on 0.10% base-fee venues",
+        max_val=10.00,
+        callout="Key takeaway: Coinbase US base buy cost $9.00 (0.90%) is 9x higher than $1.00 on 0.10% base-fee venues",
         footer="feeeye.com  |  Spot trading fee calculator",
         font_path=font_path,
     )
@@ -193,8 +191,8 @@ def main() -> None:
         title="买入 $1,000 现货基础手续费对比",
         subtitle="未计入 VIP 或平台币折扣前的基础费率成本",
         rows=spot_rows_zh,
-        max_val=8.50,
-        callout="核心结论：Kraken 基础买入成本 $8.00，是 0.10% 费率交易所（$1.00）的 8 倍",
+        max_val=10.00,
+        callout="核心结论：Coinbase US 基础买入成本 $9.00 (0.90%)，是 0.10% 费率交易所 ($1.00) 的 9 倍",
         footer="feeeye.com  |  现货交易成本计算器",
         font_path=font_path,
     )
