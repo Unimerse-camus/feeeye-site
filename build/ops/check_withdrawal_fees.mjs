@@ -25,6 +25,7 @@ function parseArgs(argv) {
     writeJson: '',
     failOnDrift: false,
     threshold: 0.25,
+    apply: false,
   };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
@@ -32,6 +33,7 @@ function parseArgs(argv) {
     else if (a === '--write-json' && argv[i + 1]) args.writeJson = argv[++i];
     else if (a === '--fail-on-drift') args.failOnDrift = true;
     else if (a === '--threshold' && argv[i + 1]) args.threshold = Number(argv[++i]) || 0.25;
+  else if (a === '--apply') args.apply = true;
   }
   return args;
 }
@@ -166,7 +168,21 @@ function isDrift(recorded, live, threshold) {
   return absDiff / base >= threshold;
 }
 
-async function main() {
+function applyDriftsToExchangesFile(drifts, todayStr) {
+  const eligible = drifts.filter((d) => d.status === 'drift' && Number.isFinite(d.live) && d.live > 0 && d.live <= 50);
+  if (eligible.length === 0) return [];
+  let text = fs.readFileSync(exchangesPath, 'utf8'); const applied = [];
+  for (const ex of [...new Set(eligible.map((d) => d.exchange))]) {
+  const slug = `"slug": "${ex}"`; const s = text.indexOf(slug); if (s === -1) continue;
+  const n = text.indexOf('"slug":', s + slug.length); const e = n === -1 ? text.length : n;
+  let blk = text.slice(s, e), chg = false; for (const d of eligible.filter((x) => x.exchange === ex)) {
+  const esc = d.network.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const re = new RegExp(`("${esc}"\\s*:\\s*\\{\\s*"amount"\\s*:\\s*)([0-9]+(?:\\.[0-9]+)?)`);
+  const nv = d.live < 0.01 ? Number(d.live.toFixed(4)) : Number(d.live.toFixed(2)); const m = blk.match(re);
+  if (m && Number(m[2]) !== nv) { blk = blk.replace(re, `$1${nv}`); applied.push({ exchange: ex, network: d.network, old: Number(m[2]), new: nv }); chg = true; } }
+    if (chg) { blk = blk.replace(/("last_updated"\s*:\s*")[^"]*(")/, `$1${todayStr}$2`); text = text.slice(0, s) + blk + text.slice(e); } }
+ if (applied.length > 0) fs.writeFileSync(exchangesPath, text, 'utf8'); return applied; }
+ async function main() {
   const args = parseArgs(process.argv.slice(2));
   const recorded = loadRecordedExchanges();
   const checkedAt = new Date().toISOString();
@@ -214,13 +230,15 @@ async function main() {
       }
     }
   }
-
+  const appliedUpdates = args.apply ? applyDriftsToExchangesFile(drifts, checkedAt.slice(0, 10)) : [];
+   
   const lines = [
     `# FeeEye USDT Withdrawal Fee Drift Report`,
     ``,
     `- **Checked at**: \`${checkedAt}\``,
     `- **Exchanges verified via public API**: ${results.map((r) => r.exchange).join(', ') || 'none'}`,
     `- **Drift threshold**: >= ${Math.round(args.threshold * 100)}% (or >= 0.05 dropped below 0.01 USDT)`,
+  `- **Auto-applied updates**: **${appliedUpdates.length}**`,
     `- **Actionable drifts found**: **${drifts.length}**`,
     ``,
   ];
@@ -262,7 +280,7 @@ async function main() {
   if (args.writeJson) {
     fs.writeFileSync(
       args.writeJson,
-      JSON.stringify({ checked_at: checkedAt, verified_exchanges: results.map((r) => r.exchange), drifts, unreachable, comparisons }, null, 2) + '\n',
+      JSON.stringify({ checked_at: checkedAt, verified_exchanges: results.map((r) => r.exchange), drifts, unreachable, comparisons, applied_updates: appliedUpdates }, null, 2) + '\n',
       'utf8'
     );
   }
