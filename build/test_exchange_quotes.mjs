@@ -11,7 +11,7 @@ vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(root, 'data/exchanges.js'), 'utf8'), ctx, { filename: 'exchanges.js' });
 
 const quote = ctx.window.getUsdtWithdrawalQuote;
-assert.equal(quote('binance', 'TRC20', 1000).total, 1);
+assert.equal(quote('binance', 'TRC20', 1000).total, ctx.window.EXCHANGES.binance.withdrawal_fees.TRC20.amount);
 assert.equal(quote('coinbase', 'ERC20', 1000), null);
 assert.equal(quote('coinbase', 'Polygon', 1000), null);
 assert.equal(quote('missing', 'TRC20', 1000), null);
