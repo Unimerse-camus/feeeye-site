@@ -1,13 +1,14 @@
 #!/usr/bin/env node
 /**
- * check_withdrawal_fees.mjs — 交易所 USDT 提币费率自动核验与漂移告警脚本
+ * check_withdrawal_fees.mjs — 交易所 USDT 提币费率自动核验与安全写回脚本
  * =====================================================================
  * 从免认证公开接口拉取 Binance / OKX / Bitget / KuCoin 最新 USDT 提币费率，
  * 与 data/exchanges.js 中记录的快照逐条比对，输出 Markdown 报告与 JSON 摘要。
+ * 传入 --apply 时，会对满足安全边界 (0 < live <= 50) 的漂移条目精准写回 data/exchanges.js。
  *
  * 用法：
  *   node build/ops/check_withdrawal_fees.mjs
- *   node build/ops/check_withdrawal_fees.mjs --report-file fee-drift-report.md --write-json fee-drift-report.json
+ *   node build/ops/check_withdrawal_fees.mjs --apply --report-file fee-drift-report.md --write-json fee-drift-report.json
  */
 
 import fs from 'node:fs';
@@ -24,6 +25,7 @@ function parseArgs(argv) {
     reportFile: '',
     writeJson: '',
     failOnDrift: false,
+    apply: false,
     threshold: 0.25,
   };
   for (let i = 0; i < argv.length; i++) {
@@ -31,6 +33,7 @@ function parseArgs(argv) {
     if (a === '--report-file' && argv[i + 1]) args.reportFile = argv[++i];
     else if (a === '--write-json' && argv[i + 1]) args.writeJson = argv[++i];
     else if (a === '--fail-on-drift') args.failOnDrift = true;
+    else if (a === '--apply') args.apply = true;
     else if (a === '--threshold' && argv[i + 1]) args.threshold = Number(argv[++i]) || 0.25;
   }
   return args;
@@ -61,10 +64,66 @@ function normalizeNetwork(raw) {
   return null;
 }
 
+function roundFee(v) {
+  if (v > 0 && v < 0.01) return Number(v.toFixed(4));
+  return Number(v.toFixed(2));
+}
+
 function fmtFee(v) {
   if (v == null || !Number.isFinite(v)) return '—';
-  if (v > 0 && v < 0.01) return `${Number(v.toFixed(4))} USDT`;
-  return `${Number(v.toFixed(2))} USDT`;
+  return `${roundFee(v)} USDT`;
+}
+
+function escapeRegExp(s) {
+  return String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function applyDriftsToExchangesFile(drifts, todayStr) {
+  const eligible = drifts.filter(
+    (d) => d.status === 'drift' && Number.isFinite(d.live) && d.live > 0 && d.live <= 50
+  );
+  if (eligible.length === 0) return [];
+
+  let text = fs.readFileSync(exchangesPath, 'utf8');
+  const applied = [];
+  const byExchange = new Map();
+  for (const d of eligible) {
+    if (!byExchange.has(d.exchange)) byExchange.set(d.exchange, []);
+    byExchange.get(d.exchange).push(d);
+  }
+
+  for (const [slug, items] of byExchange.entries()) {
+    const slugMarker = `"slug": "${slug}"`;
+    const startIdx = text.indexOf(slugMarker);
+    if (startIdx === -1) continue;
+    const nextIdx = text.indexOf('"slug": "', startIdx + slugMarker.length);
+    const endIdx = nextIdx === -1 ? text.length : nextIdx;
+
+    let block = text.slice(startIdx, endIdx);
+    let blockChanged = false;
+
+    for (const d of items) {
+      const nextVal = roundFee(d.live);
+      const netRe = new RegExp(
+        `("${escapeRegExp(d.network)}"\\s*:\\s*\\{\\s*"amount"\\s*:\\s*)(-?[0-9]+(?:\\.[0-9]+)?)(\\s*,\\s*"model"\\s*:\\s*"[^"]+"\\s*\\})`
+      );
+      if (netRe.test(block)) {
+        block = block.replace(netRe, `$1${nextVal}$3`);
+        blockChanged = true;
+        applied.push({ exchange: slug, network: d.network, from: d.recorded, to: nextVal });
+      }
+    }
+
+    if (blockChanged) {
+      block = block.replace(/("last_updated"\s*:\s*")[^"]+(")/, `$1${todayStr}$2`);
+      text = text.slice(0, startIdx) + block + text.slice(endIdx);
+    }
+  }
+
+  if (applied.length > 0) {
+    fs.writeFileSync(exchangesPath, text, 'utf8');
+  }
+  return applied;
 }
 
 async function fetchJson(url, timeoutMs = 12000) {
@@ -170,6 +229,7 @@ async function main() {
   const args = parseArgs(process.argv.slice(2));
   const recorded = loadRecordedExchanges();
   const checkedAt = new Date().toISOString();
+  const todayStr = checkedAt.slice(0, 10);
 
   const fetchers = [fetchKuCoin, fetchBitget, fetchBinance, fetchOkx];
   const results = [];
@@ -215,6 +275,10 @@ async function main() {
     }
   }
 
+  const appliedUpdates = args.apply ? applyDriftsToExchangesFile(drifts, todayStr) : [];
+  const appliedKeys = new Set(appliedUpdates.map((u) => `${u.exchange}:${u.network}`));
+  const remainingDrifts = drifts.filter((d) => !appliedKeys.has(`${d.exchange}:${d.network}`));
+
   const lines = [
     `# FeeEye USDT Withdrawal Fee Drift Report`,
     ``,
@@ -222,14 +286,25 @@ async function main() {
     `- **Exchanges verified via public API**: ${results.map((r) => r.exchange).join(', ') || 'none'}`,
     `- **Drift threshold**: >= ${Math.round(args.threshold * 100)}% (or >= 0.05 dropped below 0.01 USDT)`,
     `- **Actionable drifts found**: **${drifts.length}**`,
+    `- **Auto-applied updates**: **${appliedUpdates.length}**`,
     ``,
   ];
 
-  if (drifts.length > 0) {
-    lines.push(`## Actionable Fee Drifts`);
+  if (appliedUpdates.length > 0) {
+    lines.push(`## Auto-Applied Updates to \`data/exchanges.js\``);
+    lines.push(`| Exchange | Network | Previous | Updated Live API |`);
+    lines.push(`| :--- | :--- | ---: | ---: |`);
+    for (const u of appliedUpdates) {
+      lines.push(`| ${u.exchange} | ${u.network} | ${fmtFee(u.from)} | ${fmtFee(u.to)} |`);
+    }
+    lines.push(``);
+  }
+
+  if (remainingDrifts.length > 0) {
+    lines.push(`## Remaining Manual-Review Drifts`);
     lines.push(`| Exchange | Network | Recorded (\`data/exchanges.js\`) | Live Public API | Status |`);
     lines.push(`| :--- | :--- | ---: | ---: | :--- |`);
-    for (const d of drifts) {
+    for (const d of remainingDrifts) {
       lines.push(`| ${d.exchange} | ${d.network} | ${fmtFee(d.recorded)} | ${fmtFee(d.live)} | ${d.status} |`);
     }
     lines.push(``);
@@ -262,12 +337,24 @@ async function main() {
   if (args.writeJson) {
     fs.writeFileSync(
       args.writeJson,
-      JSON.stringify({ checked_at: checkedAt, verified_exchanges: results.map((r) => r.exchange), drifts, unreachable, comparisons }, null, 2) + '\n',
+      JSON.stringify(
+        {
+          checked_at: checkedAt,
+          verified_exchanges: results.map((r) => r.exchange),
+          drifts,
+          applied_updates: appliedUpdates,
+          remaining_drifts: remainingDrifts,
+          unreachable,
+          comparisons,
+        },
+        null,
+        2
+      ) + '\n',
       'utf8'
     );
   }
 
-  if (args.failOnDrift && drifts.length > 0) {
+  if (args.failOnDrift && remainingDrifts.length > 0) {
     process.exit(1);
   }
 }
