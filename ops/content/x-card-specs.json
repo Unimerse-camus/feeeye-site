@@ -1,0 +1,118 @@
+{
+  "bar_cards": [
+    {
+      "filename": "card-dca-fees-en.png",
+      "tag": "FEEEYE DCA STUDY  |  WEEKLY RECURRING BUY",
+      "title": "How Order Method Affects 1-Year DCA Fee Cost",
+      "subtitle": "Estimated annual base fee on 52 weekly $100 spot buys (excludes spread)",
+      "max_val": 140.0,
+      "rows": [
+        ["0.10% Spot Limit / Bank Transfer", 5.2, "$5.20 / yr", "green"],
+        ["0.90% Entry Tier (US Exchange)", 46.8, "$46.80 / yr", "amber"],
+        ["2.50% Instant Payment Channel", 130.0, "$130.00 / yr", "red"]
+      ],
+      "callout": "Using 0.10% spot orders instead of 2.5% instant channels saves ~$124/yr",
+      "footer": "feeeye.com  |  Beginner DCA Fee Guide"
+    },
+    {
+      "filename": "card-dca-fees-zh.png",
+      "tag": "FEEEYE 定投测算  |  每周定投 $100",
+      "title": "不同买币方式下，一年定投手续费差多少？",
+      "subtitle": "按每周定投 $100 现货估算年度基础手续费损耗（不含价差）",
+      "max_val": 140.0,
+      "rows": [
+        ["0.10% 现货挂单 + 0% 银行/P2P 入金", 5.2, "$5.20 / 年", "green"],
+        ["0.90% 高基础费率平台", 46.8, "$46.80 / 年", "amber"],
+        ["2.50% 快捷支付买币通道", 130.0, "$130.00 / 年", "red"]
+      ],
+      "callout": "将 2.5% 快捷通道换成 0.10% 现货下单，每年定投可省下约 $124",
+      "footer": "feeeye.com  |  新手定投省费指南"
+    }
+  ],
+  "checklist_cards": [
+    {
+      "filename": "card-usdt-vs-usdc-en.png",
+      "tag": "FEEEYE BEGINNER GUIDE  |  STABLECOINS",
+      "title": "USDT vs USDC: 4 Key Differences for Beginners",
+      "subtitle": "Pick the right stablecoin based on liquidity, reserves, and transfer chains",
+      "items": [
+        ["LIQUIDITY", "USDT leads global spot & P2P volume", "Deepest order books and widest trading pairs across global venues", "green"],
+        ["RESERVES", "USDC emphasizes regular reserve reporting", "Monthly attestations backed by cash and short-term Treasuries", "cyan"],
+        ["NETWORKS", "Both support low-fee L2 & Solana transfers", "Always match sending & receiving chain (Arbitrum/Base/SOL vs ERC20)", "amber"],
+        ["SUMMARY", "Global spot -> USDT | US/EU rails -> USDC", "Check which pair has tighter spread on your exchange before buying", "green"]
+      ],
+      "callout": "Compare deposit + trading + withdrawal fees before converting fiat",
+      "footer": "feeeye.com  |  USDT vs USDC Beginner Guide"
+    },
+    {
+      "filename": "card-usdt-vs-usdc-zh.png",
+      "tag": "FEEEYE 新手指南  |  稳定币选择",
+      "title": "新手买币选 USDT 还是 USDC？4 个核心区别",
+      "subtitle": "按交易对深度、储备透明度与转账网络按需选择",
+      "items": [
+        ["交易深度", "USDT 覆盖全球最全现货与 P2P 交易对", "主流与中小币种流动性更深，滑点通常更低", "green"],
+        ["储备透明", "USDC 强调月度储备鉴证与合规框架", "储备以现金及短期美债为主，常见于欧美持牌平台", "cyan"],
+        ["转账网络", "两者均支持低费 L2 与 Solana 链", "提币前务必核对接收方支持的网络标准，避免选错链", "amber"],
+        ["选择建议", "全球交易优先 USDT，欧美通道优先 USDC", "下单前先核对所在交易所对应交易对的买卖价差", "green"]
+      ],
+      "callout": "用现货总成本计算器提前算清入金、交易与提币三段费用",
+      "footer": "feeeye.com  |  USDT 与 USDC 选择指南"
+    },
+    {
+      "filename": "card-token-check-en.png",
+      "tag": "FEEEYE SAFETY TOOL  |  5-CHAIN SCANNER",
+      "title": "4 Risk Signals to Check Before Any On-Chain Token",
+      "subtitle": "Free contract risk scan across Ethereum, BSC, Base, Arbitrum & Solana",
+      "items": [
+        ["TRANSFER", "Check for sell or transfer restrictions", "Verify tokens can be freely sold before interacting with a contract", "red"],
+        ["SWAP TAX", "Review contract-level buy and sell taxes", "High transfer taxes can reduce your received amount on every swap", "amber"],
+        ["SUPPLY", "Check whether new supply can be minted", "Verify if mint authority is revoked on Solana or EVM contracts", "amber"],
+        ["CONTROLS", "Check freeze and pause permissions", "Inspect contract admin permissions in seconds with no signup needed", "cyan"]
+      ],
+      "callout": "Paste any 0x or Solana contract address to scan for free on FeeEye",
+      "footer": "feeeye.com  |  5-Chain Token Security Checker"
+    },
+    {
+      "filename": "card-token-check-zh.png",
+      "tag": "FEEEYE 安全工具  |  5 链合约检测",
+      "title": "链上交互陌生代币前，先核查这 4 项风险信号",
+      "subtitle": "支持以太坊、BSC、Base、Arbitrum 与 Solana，免费免登录",
+      "items": [
+        ["卖出限制", "核查是否存在限制卖出或转账逻辑", "交互前先确认代币可正常流转，降低资产受损风险", "red"],
+        ["交易税率", "核查合约层买入与卖出扣税比例", "过高转账税会导致实际到账数量明显缩水", "amber"],
+        ["增发权限", "核查合约是否仍保留增发权限", "确认 EVM 增发函数与 Solana Mint 权限状态", "amber"],
+        ["冻结控制", "核查暂停或冻结相关管理员权限", "粘贴合约地址 5 秒出结果，无需注册或连接钱包", "cyan"]
+      ],
+      "callout": "粘贴 0x 或 Solana 合约地址即可免费检测，仅供风险自查",
+      "footer": "feeeye.com  |  5 链代币合约安全检测"
+    },
+    {
+      "filename": "card-maker-taker-en.png",
+      "tag": "FEEEYE TRADING BASICS  |  ORDER TYPES",
+      "title": "Maker vs Taker Fees: How Beginners Cut Trading Costs",
+      "subtitle": "Understand why order type changes both your fee rate and execution price",
+      "items": [
+        ["TAKER", "Market orders execute immediately", "Removes liquidity from the book; pays taker fee plus possible slippage", "red"],
+        ["MAKER", "Limit orders rest on the order book", "Adds liquidity at your price; often qualifies for lower maker fees", "green"],
+        ["SPREAD", "Bid-ask spread is separate from fees", "Wide spreads on thin pairs can cost more than the headline fee rate", "amber"],
+        ["TIP", "Use limit orders for non-urgent buys", "Avoid chasing fast candles and verify fee tiers before trading", "cyan"]
+      ],
+      "callout": "Compare regular-tier maker & taker rates across 7 exchanges in 10 seconds",
+      "footer": "feeeye.com  |  Maker vs Taker Fee Guide"
+    },
+    {
+      "filename": "card-kyc-guide-zh.png",
+      "tag": "FEEEYE 开户实操  |  账户认证指南",
+      "title": "新手交易所账户认证：4 步准备与审核要点",
+      "subtitle": "提前了解认证等级与资料要求，通常约 5 分钟完成基础审核",
+      "items": [
+        ["资料准备", "备好有效期内的常规认证资料", "高额度等级通常需要补充近期居住地址证明", "green"],
+        ["审核细节", "画面清晰无反光、信息拼写一致", "光线充足、边框完整，确保填写地区与资料一致", "cyan"],
+        ["额度差异", "不同认证等级对应不同充值与提币上限", "首次小额试水完成基础等级即可，按需再升级", "amber"],
+        ["安全底线", "仅在官方域名或官方 App 内完成认证", "核对网址真伪，认证完成后开启双重安全验证", "red"]
+      ],
+      "callout": "开户前可先横向对比 7 大交易所的认证要求、法币渠道与储备证明",
+      "footer": "feeeye.com  |  交易所账户认证实操指南"
+    }
+  ]
+}
