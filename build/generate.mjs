@@ -242,7 +242,7 @@ const I18N = {
     wbNotesTitle: 'Regional & account notes',
     wbEmpty: 'No exchange listing data is available for {s} yet.',
     wbTitle: 'Where to Buy {s} — Compare Exchanges',
-    wbDesc: 'Find where to buy {s} in 2026. Compare listings, spot fees and withdrawal costs across major exchanges.',
+    wbDesc: 'Find where to buy {s} in 2026. Compare exchange listings, fiat deposit methods, regular spot fees, and USDT withdrawal costs side by side for free.',
     wbQ1: 'Where can I buy {s}?', wbA1: '{s} is listed on major exchanges including KuCoin, subject to regional availability. Compare fees above.',
     exH1: '{n} — {slogan}',
     exH1Default: 'Fees, Networks & Tools (2026)',
@@ -250,7 +250,7 @@ const I18N = {
     exSpot: 'Spot fee', exFutures: 'Futures fee', exWd: 'USDT withdrawal', exCoins: 'Coins listed', exBot: 'Trading bot', exApi: 'API',
     exOf: '{t} listed', exBotYes: 'Available', exBotNo: 'No',
     exTitle: '{n} — {slogan}',
-    exDesc: '{n} fees, USDT withdrawal costs, supported networks and trading features. Compare with other exchanges.',
+    exDesc: 'Compare {n} spot and futures fees, dynamic USDT withdrawal costs, deposit methods, KYC, and proof of reserves side by side with 6 major crypto exchanges.',
     exCompare: 'Compare: ',
     exTrust: 'CoinGecko trust score', exSec: 'FeeEye editorial security score', exPor: 'PoR', exCold: 'Cold storage',
     exFeeBlock: 'Trading fees', exTier: 'Tier', exMaker: 'Maker', exTaker: 'Taker', exThreshold: '30d volume', exTokenDisc: 'Pay with {t} saves {r}',
@@ -266,13 +266,13 @@ const I18N = {
     cpTh: 'Feature', cpQ1: '{a} or {b} — which has lower fees?',
     cpA1: 'Spot taker fees: {a} {k} vs {b} {o} (snapshot {u}). Compare full table above.',
     cpTitle: '{a} vs {b} 2026 — Fees & Features Compared',
-    cpDesc: '{a} vs {b}: compare spot/futures fees, USDT withdrawal costs and features.',
+    cpDesc: '{a} vs {b} (2026): side-by-side comparison of spot and futures fees, USDT cross-chain withdrawal costs, deposit methods, KYC, and security disclosures.',
     fSpotTaker: 'Spot taker', fSpotMaker: 'Spot maker', fFutTaker: 'Futures taker', fWd20: 'USDT TRC20 withdrawal', fWdErc: 'USDT ERC20 withdrawal', fBot: 'Trading bot', fApi: 'API',
     cyH1: 'Best Crypto Exchanges in {n} (2026)',
     cyIntro: 'Compare major exchanges available to residents of {n}, including spot fees and USDT (TRC20) withdrawal costs. Always confirm current eligibility on each exchange — listings and regional access change.',
     cyNote: 'This page lists exchanges that may serve {n} based on published regional availability. It is not legal advice. Complete KYC is required. Residents of {r} are not served.',
     cyTitle: 'Best Crypto Exchanges in {n} 2026 — Fees & Availability',
-    cyDesc: 'Compare crypto exchanges available in {n}: spot fees, USDT withdrawal costs and regional availability.',
+    cyDesc: 'Compare major crypto exchanges available in {n} (2026): check regular spot fees, USDT withdrawal costs, fiat deposit options, and regional compliance.',
     cyUse: 'Use the Fee Calculator to compare your exact trade size across these exchanges.',
     idxH1: 'Free Crypto Tools & Exchange Data',
     idxIntro: 'Compare exchange fees, find where to buy a token, and check withdrawal costs — free, no signup.',
@@ -307,7 +307,7 @@ const I18N = {
     wbNotesTitle: '地区与账户提示',
     wbEmpty: '暂未获取到 {s} 的交易所上架数据。',
     wbTitle: '在哪里购买 {s}——交易所对比',
-    wbDesc: '查找 2026 年在哪里购买 {s}。对比各大交易所的上架情况、现货费率与提币成本。',
+    wbDesc: '查找 2026 年在哪里安全购买 {s}。免费横向对比主流加密货币交易所的上架情况、法币与 P2P 入金方式、现货吃单挂单费率与 USDT 提币成本，无需注册。',
     wbQ1: '我可以在哪里购买 {s}？', wbA1: '{s} 已在多家交易所上架（含 KuCoin），具体取决于地区可用性。请对比上方费率。',
     exH1: '{n}——{slogan}',
     exH1Default: '费率、网络与工具（2026）',
@@ -315,7 +315,7 @@ const I18N = {
     exSpot: '现货费率', exFutures: '合约费率', exWd: 'USDT 提币', exCoins: '上架币种', exBot: '交易机器人', exApi: 'API',
     exOf: '上架 {t} 个', exBotYes: '支持', exBotNo: '不支持',
     exTitle: '{n}——{slogan}',
-    exDesc: '{n} 费率、USDT 提币成本、支持网络与交易功能。与其他交易所对比。',
+    exDesc: '全面评测 {n} 现货与合约基础费率、USDT 多链动态提币成本、法币与 P2P 入金通道、KYC 要求及储备证明，并与其余 6 大主流交易所客观横向对比。',
     exCompare: '对比：',
     exTrust: 'CoinGecko 信任分', exSec: 'FeeEye 编辑安全分', exPor: '储备证明', exCold: '冷存储',
     exFeeBlock: '交易费率', exTier: '档位', exMaker: '挂单', exTaker: '吃单', exThreshold: '30 天交易量', exTokenDisc: '用 {t} 支付省 {r}',
@@ -331,13 +331,13 @@ const I18N = {
     cpTh: '功能', cpQ1: '{a} 还是 {b}——哪家费率更低？',
     cpA1: '现货吃单费率：{a} {k} vs {b} {o}（快照 {u}）。请对比上方完整表格。',
     cpTitle: '{a} vs {b} 2026——费率与功能对比',
-    cpDesc: '{a} vs {b}：对比现货/合约费率、USDT 提币成本与功能。',
+    cpDesc: '{a} vs {b}（2026 客观对比）：并列对比两家交易所的现货与合约基础费率、USDT 跨链提币成本、法币入金方式、地区可用性及安全合规披露。',
     fSpotTaker: '现货吃单', fSpotMaker: '现货挂单', fFutTaker: '合约吃单', fWd20: 'USDT TRC20 提币', fWdErc: 'USDT ERC20 提币', fBot: '交易机器人', fApi: 'API',
     cyH1: '{n} 最佳加密货币交易所（2026）',
     cyIntro: '对比 {n} 居民可用的主流交易所，包括现货费率与 USDT（TRC20）提币成本。各交易所的地区可用性与上架情况会变化，请始终确认最新状态。',
     cyNote: '本页基于公开的地区可用性列出可能服务 {n} 的交易所，不构成法律意见。需完成 KYC。{r} 等受限地区居民不适用。',
     cyTitle: '{n} 最佳加密货币交易所 2026——费率与可用性',
-    cyDesc: '对比 {n} 可用的加密货币交易所：现货费率、USDT 提币成本与地区可用性。',
+    cyDesc: '对比 2026 年 {n} 地区可用的主流加密货币交易所：一次看清现货基础费率、USDT 提币网络成本、法币入金渠道、KYC 要求与合规可用性说明。',
     cyUse: '使用手续费计算器对比你在这些交易所的具体交易成本。',
     idxH1: '加密货币手续费计算与交易所费用对比',
     idxIntro: '对比交易所费率、查找代币在哪里购买、查看提币成本——免费、无需注册。',
@@ -410,17 +410,17 @@ const LEGAL_HTML = {
   en: {
     privacy: {
       title: 'Privacy Policy',
-      desc: 'How FeeEye handles your information.',
+      desc: 'Read the FeeEye Privacy Policy: no accounts required, calculator and portfolio inputs stay local in your browser, and aggregate analytics details.',
       body: `<h1>Privacy Policy</h1><p class="intro">Last reviewed: 2026-09-04</p><h3>Who we are</h3><p>This policy describes how FeeEye ("we", "us") handles information on this website.</p><h3>Accounts and tool inputs</h3><p>We don\'t require accounts and we don\'t ask for names or email addresses. Inputs entered into calculators and the portfolio tracker stay in your browser and are not sent to FeeEye servers.</p><h3>Aggregate analytics and structured feedback</h3><p>FeeEye may use Cloudflare Web Analytics and Cloudflare Zaraz when those services are enabled for this domain. We measure aggregate page activity and a limited set of product events: opening coin search, selecting a public coin symbol, an unsuccessful search length, first tool interaction, reaching the end of a learning article, opening a quiz, opening a related tool from learning or research, expanding advanced comparison information, opening an exchange website, and submitting a structured helpful/not-helpful reason on a learning article.</p><p>Allowed event fields are limited to language, page type, tool/article/benchmark identifiers, a fixed feedback event category and registered learning-page path, public coin symbol, result position, query length, quiz number, exchange name, comparison pair, and controlled <code>utm_source</code>, <code>utm_medium</code>, and <code>utm_campaign</code> values. The feedback control has no free-text field. We do not intentionally send comments, complete search queries, calculator amounts, wallet addresses, portfolio entries, email addresses, names, or a FeeEye user ID. Event calls safely do nothing when Zaraz is unavailable. Cloudflare processes requests under its own privacy terms and configured retention settings.</p><h3>External services</h3><p>Token checks and live-price features may request data from the named third-party APIs when you use those tools. Opening an exchange link takes you to that exchange, whose privacy policy then applies.</p><h3>Changes</h3><p>We will update this policy and the "last reviewed" date when practices change.</p>`,
     },
     terms: {
       title: 'Terms of Use',
-      desc: 'The terms that govern use of FeeEye.',
+      desc: 'Read the FeeEye Terms of Use covering educational-only crypto fee snapshots, data verification disclaimers, intellectual property, and liability limits.',
       body: `<h1>Terms of Use</h1><p class="intro">Last reviewed: 2026-08-14</p><h3>Acceptance</h3><p>By using this website you agree to these terms. If you do not agree, do not use the site.</p><h3>Not financial advice</h3><p>All content (fee calculators, comparisons, data, articles) is <b>educational/informational only</b> and is <b>not</b> financial, investment, legal, or tax advice. Crypto involves substantial risk; you may lose your entire capital. Consult a qualified professional.</p><h3>No warranty on data</h3><p>Fee, withdrawal, network, and availability data is provided as a snapshot and may be outdated or inaccurate. <b>Always verify on each exchange's official sources before acting.</b> We disclaim liability for decisions based on this site.</p><h3>Intellectual property</h3><p>Site content, design, and data compilations are owned by FeeEye unless stated. You may not republish large portions without permission.</p><h3>Limitation of liability</h3><p>To the maximum extent permitted by law, we are not liable for any loss arising from use of this site.</p><h3>Governing law</h3><p>These terms are governed by the laws of the jurisdiction where the operator is established, excluding conflict-of-law rules.</p><h3>Contact</h3><p><a class="mail" href="mailto:feeeyeofficial@gmail.com">feeeyeofficial@gmail.com</a></p>`
     },
     disclosure: {
       title: 'Affiliate Disclosure',
-      desc: 'How FeeEye earns from affiliate links.',
+      desc: 'Read the FeeEye Affiliate Disclosure explaining how referral links work at no extra cost to users, how links are marked, and our editorial independence.',
       body: `<h1>Affiliate Disclosure</h1><p class="intro">Last reviewed: 2026-08-14</p><h3>Our affiliate relationship</h3><p>This website participates in affiliate / referral programs of the cryptocurrency exchanges listed below (collectively, "Partners"):</p><ul><li><b>KuCoin, Binance, OKX</b> &ndash; active affiliate/referral partner programs.</li><li><b>Bybit, Bitget, Kraken, Coinbase</b> &ndash; informational comparison only; affiliate links may be added if a program is joined.</li></ul><p>When you click an affiliate link and open an account or trade, we may receive a commission from the Partner <b>at no additional cost to you</b>.</p><h3>How links are marked</h3><p>All affiliate links on this site carry the HTML attribute <code>rel="sponsored nofollow"</code> so they are not presented as editorial endorsements.</p><h3>No extra cost</h3><p>Any commission we earn is paid by the exchange out of its own fee revenue. Your trading fees are <b>not</b> increased by using our links.</p><h3>Not financial advice</h3><p>Nothing on this site is financial, investment, legal, or tax advice. Fee comparisons are informational only. Always verify current fees on each exchange's official fee schedule before trading.</p><h3>Independence</h3><p>We aim to present data objectively. Where a comparison might be influenced by affiliate relationships, we disclose it. We do <b>not</b> recommend an exchange solely because it pays a higher commission.</p><h3>Contact</h3><p>Questions about this disclosure: <a href="mailto:feeeyeofficial@gmail.com">feeeyeofficial@gmail.com</a></p>`
     }
   },
@@ -453,7 +453,7 @@ function legalPage(key, lang) {
 const ABOUT_HTML = {
   en: {
     title: 'About FeeEye — Free Crypto Tools & Exchange Data',
-    desc: 'What FeeEye is, the free tools we offer, how we make money, and how to contact us.',
+    desc: 'Learn about FeeEye: free, no-signup crypto fee calculators, USDT withdrawal comparisons, 5-chain token checks, comparison methodology, and contact info.',
       body: `<h1>About FeeEye</h1><p class="intro">Free crypto tools &amp; exchange data — built for beginners.</p><h3>What we do</h3><p>FeeEye is a free website that helps beginners understand exchange costs, availability and common technical risks. The site does not require an account.</p><h3>How comparisons are produced</h3><p>Fee and availability fields are snapshots from exchange publications and public market-data sources. CoinGecko trust scores are shown as CoinGecko metrics. FeeEye editorial security scores synthesize public incident history, reserve disclosures and custody claims. They are comparative indicators, not safety guarantees. Every material decision should be checked against the exchange\'s current official terms and fee screen.</p><h3>Our tools</h3><ul><li><b>Spot Toolbox</b> — estimate deposit, trading and withdrawal costs.</li><li><b>Futures Toolbox</b> — high-risk educational calculations for position sizing, liquidation and P&amp;L.</li><li><b>Exchange Comparison</b> — compare 14 published dimensions side by side.</li><li><b>Token Security Check</b> — screen for known technical risk flags; a clean result is not a safety guarantee.</li><li><b>Portfolio Tracker</b> — log holdings and track profit &amp; loss without an API key.</li><li><b>Crypto Glossary</b> — plain-language definitions of common crypto terms.</li><li><b>USDT Withdrawal Fees</b> &ndash; compare USDT withdrawal fees and supported networks across major exchanges.</li><li><b>Coins Directory</b> &ndash; browse tracked coins and check where each token can be traded.</li></ul><h3>Corrections and contact</h3><p>Questions, source corrections or bug reports: <a href="mailto:feeeyeofficial@gmail.com">feeeyeofficial@gmail.com</a></p><h3>Disclaimer</h3><p>FeeEye is educational only — not financial advice. Crypto is high-risk and you may lose your capital. Always do your own research and verify data on official exchange pages.</p>`
   },
   zh: {
