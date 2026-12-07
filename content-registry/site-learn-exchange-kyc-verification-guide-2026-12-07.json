@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "content_id": "site-learn-exchange-kyc-verification-guide-2026-12-07",
+  "channel": "site",
+  "landing_url": "https://feeeye.com/learn/exchange-kyc-verification-guide",
+  "published_at": "2026-12-07",
+  "checkpoints": [
+    "7d",
+    "28d"
+  ],
+  "source": "postdeploy",
+  "registered_at": "2026-12-07T00:33:13.505Z",
+  "notes": []
+}

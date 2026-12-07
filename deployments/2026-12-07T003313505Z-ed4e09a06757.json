@@ -1,0 +1,1664 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-07T00:33:13.505Z",
+  "manifest": {
+    "schema_version": 1,
+    "host": "feeeye.com",
+    "build_id": "ed4e09a06757634d148796d99461db8e905f49c761057b9f0d2c49c7c61726cf",
+    "source_revision": "b5360273e7add0c174fbcbadba6b4b4f623191e8",
+    "canonical_url_count": 412,
+    "public_file_count": 574,
+    "sitemap_sha256": "8c5d7d4750f381a21a3335d9c7a5b20136e9f9368cf8e5cef59a443d246b62fe",
+    "urls": {
+      "https://feeeye.com/": {
+        "path": "index.html",
+        "sha256": "09c3ed95e381f93b7aa1fc0899a4ba126ebc20dae9dd2ff31f82993043608494"
+      },
+      "https://feeeye.com/about": {
+        "path": "about.html",
+        "sha256": "94b14742008d2ea47542e29c3d1f08c149eff36312719f1b88153a9ba8f386b1"
+      },
+      "https://feeeye.com/ae/exchanges": {
+        "path": "ae/exchanges.html",
+        "sha256": "f0cdf837ce8b031885e5f08cf22b9c18ee57857d535cb069d0b1713454d4d68f"
+      },
+      "https://feeeye.com/au/exchanges": {
+        "path": "au/exchanges.html",
+        "sha256": "f8ed005c170f2b6b4cb02bcc8a57b9a39cdc19231eb343ab8eb86ab480c7ae62"
+      },
+      "https://feeeye.com/br/exchanges": {
+        "path": "br/exchanges.html",
+        "sha256": "9cdb068bbeb90ffde9ea439596b90fe886ff7224021b59bccc35bc2ccf9090d3"
+      },
+      "https://feeeye.com/ca/exchanges": {
+        "path": "ca/exchanges.html",
+        "sha256": "c3d897ac1e7ca7d627774f263c1f4198715440b3959e038df1e45898df204e73"
+      },
+      "https://feeeye.com/coins": {
+        "path": "coins.html",
+        "sha256": "72b081393f1ef3a17cd92fb7f8ac808a8eedd53939a6712fe6227dfae01a5dc7"
+      },
+      "https://feeeye.com/compare/binance-vs-bitget": {
+        "path": "compare/binance-vs-bitget.html",
+        "sha256": "2f4f0542975d0cbb40005cc706dc66e8514fa74e8c903062af0883c0ffc7b6fd"
+      },
+      "https://feeeye.com/compare/binance-vs-bybit": {
+        "path": "compare/binance-vs-bybit.html",
+        "sha256": "1538dbbf85778c87289cb191f359c965b00b2e9d365ecf0a69d64217df2ff74a"
+      },
+      "https://feeeye.com/compare/binance-vs-coinbase": {
+        "path": "compare/binance-vs-coinbase.html",
+        "sha256": "23952c0ebcc3acd1d502a8b85b444aff3707fad8ee732cdac1f404e02aeaf5d3"
+      },
+      "https://feeeye.com/compare/binance-vs-kraken": {
+        "path": "compare/binance-vs-kraken.html",
+        "sha256": "d39a775b080569c649de407b79612345e4688d9c92c3dbec31eaf7627cc3ce66"
+      },
+      "https://feeeye.com/compare/binance-vs-kucoin": {
+        "path": "compare/binance-vs-kucoin.html",
+        "sha256": "bd6ebcb4e09efe2afa93bda2d0d6164fd171aa975cf84780225b2e0eaa5c373c"
+      },
+      "https://feeeye.com/compare/binance-vs-okx": {
+        "path": "compare/binance-vs-okx.html",
+        "sha256": "f55b1f16f875f4b2de6019b9530b3d736c9c4e50accd7fdaf10206506f1066cd"
+      },
+      "https://feeeye.com/compare/bitget-vs-bybit": {
+        "path": "compare/bitget-vs-bybit.html",
+        "sha256": "cc1a923caf2f34b9beab3c2e78c0d6db72bab9e111eea5138b3482582ffe0a17"
+      },
+      "https://feeeye.com/compare/bitget-vs-coinbase": {
+        "path": "compare/bitget-vs-coinbase.html",
+        "sha256": "89ffc6ca0071a464da5755530f86721f886fe30b340d8eb091cbed2b63c609bf"
+      },
+      "https://feeeye.com/compare/bitget-vs-kraken": {
+        "path": "compare/bitget-vs-kraken.html",
+        "sha256": "1ab21c5751561b005c1c9ce2d3568296c42c05c084a2277a3346212072571b02"
+      },
+      "https://feeeye.com/compare/bitget-vs-kucoin": {
+        "path": "compare/bitget-vs-kucoin.html",
+        "sha256": "1bb01a860cbc393fcf92ec7ce27b9acc0bfc2e26108a3270239e8c06d31b4a42"
+      },
+      "https://feeeye.com/compare/bitget-vs-okx": {
+        "path": "compare/bitget-vs-okx.html",
+        "sha256": "65581ddf58ad6597874f662f21091c46bf7811be51edf0cdaeeb0707e32b2a30"
+      },
+      "https://feeeye.com/compare/bybit-vs-coinbase": {
+        "path": "compare/bybit-vs-coinbase.html",
+        "sha256": "7ab35dc8e70c155f4b905d85cca0433e0f1660ffb17efbb2d985cbd60604f380"
+      },
+      "https://feeeye.com/compare/bybit-vs-kraken": {
+        "path": "compare/bybit-vs-kraken.html",
+        "sha256": "99a663bba3c5e422abe8267f5c2c37bd73b0a0108c78a808858508fa05f0bc90"
+      },
+      "https://feeeye.com/compare/bybit-vs-kucoin": {
+        "path": "compare/bybit-vs-kucoin.html",
+        "sha256": "552fb70cf885ac6678d23e924880db039ad3c30c775be7fcf37dd0207d124620"
+      },
+      "https://feeeye.com/compare/bybit-vs-okx": {
+        "path": "compare/bybit-vs-okx.html",
+        "sha256": "285938086f406df7858fb00fbf153984f77480c18b58bb7a73c1591f08614b6d"
+      },
+      "https://feeeye.com/compare/coinbase-vs-kraken": {
+        "path": "compare/coinbase-vs-kraken.html",
+        "sha256": "8632f61eab1601687c9c1ce68439cbb8017bf6010a541c6de7193136b408b812"
+      },
+      "https://feeeye.com/compare/coinbase-vs-kucoin": {
+        "path": "compare/coinbase-vs-kucoin.html",
+        "sha256": "db38071c5420e832b0634cb7d80d0c8e40264d178a4f4c19bbbd7263e1efc451"
+      },
+      "https://feeeye.com/compare/coinbase-vs-okx": {
+        "path": "compare/coinbase-vs-okx.html",
+        "sha256": "838ad33386e39546a7282c5f8b2e8f7f9b8b28a6525b7fcdbbd886133c749049"
+      },
+      "https://feeeye.com/compare/kraken-vs-kucoin": {
+        "path": "compare/kraken-vs-kucoin.html",
+        "sha256": "87be1926c6b95defb36685d3e52dae19583b88582705eb7cb110fe4d65b43a0f"
+      },
+      "https://feeeye.com/compare/kraken-vs-okx": {
+        "path": "compare/kraken-vs-okx.html",
+        "sha256": "c641208d5590bb98c474995c0a220bc77f11cf3e44cddcbdc97061bc5718d0d4"
+      },
+      "https://feeeye.com/compare/kucoin-vs-okx": {
+        "path": "compare/kucoin-vs-okx.html",
+        "sha256": "3f4eaef08bdcb963ec7650fe6ba1077d56f2d17966635287db0ca96326078075"
+      },
+      "https://feeeye.com/de/exchanges": {
+        "path": "de/exchanges.html",
+        "sha256": "5f413088f15817710a840f675c694a1b5b37bc73301d56f0886ec7d5168a0408"
+      },
+      "https://feeeye.com/disclosure": {
+        "path": "disclosure.html",
+        "sha256": "0e1a322bebe5f693f5427b87827d59d037ec4512ecb650579d513d63b2e67001"
+      },
+      "https://feeeye.com/es/exchanges": {
+        "path": "es/exchanges.html",
+        "sha256": "f5666f31845cd82183669161aedbd422c81d73dce8a5c9618dd415901a018f11"
+      },
+      "https://feeeye.com/exchanges/binance": {
+        "path": "exchanges/binance.html",
+        "sha256": "26899c08439e25c7011d825aa6521407159b8096bc779ef07657b1a35ab7e715"
+      },
+      "https://feeeye.com/exchanges/bitget": {
+        "path": "exchanges/bitget.html",
+        "sha256": "38840c74217578e9c524cbad08d58ae76a9575640615e0709e887587bdc44cc2"
+      },
+      "https://feeeye.com/exchanges/bybit": {
+        "path": "exchanges/bybit.html",
+        "sha256": "0735d03216bc13f7e2db7514b56a636c6280abd39531e24a03972b5e6e3ba593"
+      },
+      "https://feeeye.com/exchanges/coinbase": {
+        "path": "exchanges/coinbase.html",
+        "sha256": "6199a97db0f3c2ef5d38c9f9e661fd82ae3779117fb7926f113ed16deebd34bd"
+      },
+      "https://feeeye.com/exchanges/kraken": {
+        "path": "exchanges/kraken.html",
+        "sha256": "fa51173004b8555a3c824a2b7598cc36700d843deeb46cf06917f646783881d4"
+      },
+      "https://feeeye.com/exchanges/kucoin": {
+        "path": "exchanges/kucoin.html",
+        "sha256": "6cb6cd5209d73a10bdeda3c6066a771651dc3f83dd5c1f81adf4cae538aa31d6"
+      },
+      "https://feeeye.com/exchanges/okx": {
+        "path": "exchanges/okx.html",
+        "sha256": "e0ad59d72ee045b18d61e03853be257ef5cc476fd72b3854c69b5dce0b527345"
+      },
+      "https://feeeye.com/fr/exchanges": {
+        "path": "fr/exchanges.html",
+        "sha256": "b00a9a948f4e1cc1145d6eca143050e3346a3f086e14d760ed5da540b6d95e9d"
+      },
+      "https://feeeye.com/gb/exchanges": {
+        "path": "gb/exchanges.html",
+        "sha256": "5fef9c80114ec084d6119a8cc4aa4c9eb7faafb01e14e77e8d7b209f4e98a741"
+      },
+      "https://feeeye.com/id/exchanges": {
+        "path": "id/exchanges.html",
+        "sha256": "f782d1127482a4a7317cc69f1d84551a1a241d6ab6c795c705528c4f456141dc"
+      },
+      "https://feeeye.com/in/exchanges": {
+        "path": "in/exchanges.html",
+        "sha256": "d5724ca85967410aa6576e632290febf7554e52af7acd2648b9bdcb07c162f9c"
+      },
+      "https://feeeye.com/it/exchanges": {
+        "path": "it/exchanges.html",
+        "sha256": "bc35178cef758df8bd3fb45abbae03fd2f1bdc7c73af726e1d5532fe819f1abc"
+      },
+      "https://feeeye.com/jp/exchanges": {
+        "path": "jp/exchanges.html",
+        "sha256": "2015726953f0113b1cc3b6316e3ba3151276ab09dc2903590f2e327a1bf7b621"
+      },
+      "https://feeeye.com/kr/exchanges": {
+        "path": "kr/exchanges.html",
+        "sha256": "fb08132045e838d5304cc7d344c450fc45ea234e6030985fe795a5bec44a64f3"
+      },
+      "https://feeeye.com/learn/": {
+        "path": "learn/index.html",
+        "sha256": "f7c09e0c16594f5aac2056b271cf4fb8ae8ef49706179f07c5c8410324df7c2f"
+      },
+      "https://feeeye.com/learn/avoid-crypto-scams": {
+        "path": "learn/avoid-crypto-scams.html",
+        "sha256": "6004c7eadaed526387af9e63fd13f5489b98dc4d7e81b5819cd3ffb429a9d0a8"
+      },
+      "https://feeeye.com/learn/before-you-start": {
+        "path": "learn/before-you-start.html",
+        "sha256": "93a9515cdac12b06c7577a0c0d83621837c39013abc46a751e338c4a2bb94df0"
+      },
+      "https://feeeye.com/learn/beginner-dca-fee-guide": {
+        "path": "learn/beginner-dca-fee-guide.html",
+        "sha256": "0db638fed95b0a64972c50b1e84d6e22560109584e95a50d92b0c24dfdf53b24"
+      },
+      "https://feeeye.com/learn/cheapest-usdt-withdrawal-network": {
+        "path": "learn/cheapest-usdt-withdrawal-network.html",
+        "sha256": "3f3ae44ce24b560240abe2cd11769a2b56cd96b12db2dce8edf7cf89933202ea"
+      },
+      "https://feeeye.com/learn/choose-crypto-exchange": {
+        "path": "learn/choose-crypto-exchange.html",
+        "sha256": "d03a664dcc0285dce9e0b1452660985e6e2b145213f6b5ae66eb3b34b1f98da7"
+      },
+      "https://feeeye.com/learn/crypto-total-cost": {
+        "path": "learn/crypto-total-cost.html",
+        "sha256": "4233a0e927becefcf04dcbb47bde464d0e47c3f2b08e03762ea068429b8168e4"
+      },
+      "https://feeeye.com/learn/custody-vs-self-custody": {
+        "path": "learn/custody-vs-self-custody.html",
+        "sha256": "6e4f5fc6b4022c535895d298d13d4504d5e21582313f7f315ec3cab3b869daa9"
+      },
+      "https://feeeye.com/learn/exchange-kyc-verification-guide": {
+        "path": "learn/exchange-kyc-verification-guide.html",
+        "sha256": "96519af4a966fa9611dc4d3e396218e7b4f24d653ff3a412b28f4ff0297c0b66"
+      },
+      "https://feeeye.com/learn/first-spot-trade": {
+        "path": "learn/first-spot-trade.html",
+        "sha256": "4cc6d5b27830bc39dc50a543de431f02284754fdb78815cecfcce9db2d127839"
+      },
+      "https://feeeye.com/learn/maker-vs-taker-fees-explained": {
+        "path": "learn/maker-vs-taker-fees-explained.html",
+        "sha256": "10d576c06d53b87cb8310f2f3d60416fda263031e0978630daa1ddb516b8736f"
+      },
+      "https://feeeye.com/learn/p2p-vs-card-buy-crypto": {
+        "path": "learn/p2p-vs-card-buy-crypto.html",
+        "sha256": "1775f141edcb43b3fa17294bc83b34c033c3b059064528b6a30c83be2034e9e4"
+      },
+      "https://feeeye.com/learn/safe-crypto-transfer": {
+        "path": "learn/safe-crypto-transfer.html",
+        "sha256": "f2ae3c73c6d8fff6c319d05fdf0d016b1da2fb81eee09bd394f6ee014f344df0"
+      },
+      "https://feeeye.com/learn/secure-crypto-account": {
+        "path": "learn/secure-crypto-account.html",
+        "sha256": "bc1ec5ee043b825679e262333ecec997e167b6fbd2dc3f330bb45bf8c9ad4182"
+      },
+      "https://feeeye.com/learn/usdt-vs-usdc-for-beginners": {
+        "path": "learn/usdt-vs-usdc-for-beginners.html",
+        "sha256": "59ab31c2debd3241e79dc11f0b3f256324710982896969e8e10ceee045320c07"
+      },
+      "https://feeeye.com/learn/wrong-network-or-missing-memo": {
+        "path": "learn/wrong-network-or-missing-memo.html",
+        "sha256": "e787d35923f5364fce89b6fcbf345117f01e73cc1866746250c0e2b9544dd661"
+      },
+      "https://feeeye.com/mx/exchanges": {
+        "path": "mx/exchanges.html",
+        "sha256": "a1c3bfd262b83e77a08b0ea8115e1438f2949c8c663c221bfced4b62702ecfea"
+      },
+      "https://feeeye.com/ng/exchanges": {
+        "path": "ng/exchanges.html",
+        "sha256": "1332e7926462415abcc78ceece418217c112cdbfeb7ba370f58f3c271d3533e9"
+      },
+      "https://feeeye.com/ph/exchanges": {
+        "path": "ph/exchanges.html",
+        "sha256": "3a3497c9c3342796e9f0e2bc57bd51ea47658d3106b3c3e2b1573ab20efca385"
+      },
+      "https://feeeye.com/pl/exchanges": {
+        "path": "pl/exchanges.html",
+        "sha256": "e22d7ed114b49f3f6f2cdbffb2176b7d3fdf04f1b15ca1a04e644067fe485c96"
+      },
+      "https://feeeye.com/privacy": {
+        "path": "privacy.html",
+        "sha256": "5740a0947af7221d4fe939889b9195fad303f80053c4b50108f212c9e803fa65"
+      },
+      "https://feeeye.com/research/": {
+        "path": "research/index.html",
+        "sha256": "ce1fd3544df431adbef39a0eee7903e99dcbc408a4279e943b5e1608f64ce5ae"
+      },
+      "https://feeeye.com/research/1000-usdt-spot-cost": {
+        "path": "research/1000-usdt-spot-cost.html",
+        "sha256": "b176292972a448b94ca23f0b35d71131b7bdc347964cfe80658e30a2df5f3077"
+      },
+      "https://feeeye.com/research/usdt-withdrawal-fee-benchmark": {
+        "path": "research/usdt-withdrawal-fee-benchmark.html",
+        "sha256": "9d293394c2644bc1ec86440eaed3acd36b73f5a9ffbf27910d2f1bc1e36504a7"
+      },
+      "https://feeeye.com/terms": {
+        "path": "terms.html",
+        "sha256": "ca91abfa118e5cb3af9ca6b21a6aa36f0b51e89d9d375aede9e62568465281a0"
+      },
+      "https://feeeye.com/th/exchanges": {
+        "path": "th/exchanges.html",
+        "sha256": "2c02a7d508e7f7432f09cc3be40897b1f9d4c25b6478ac6fe816773841033e2c"
+      },
+      "https://feeeye.com/tools/exchange-comparator": {
+        "path": "tools/exchange-comparator.html",
+        "sha256": "aabf0f8788c189c9c2a5d34b79e6438529cb266812f6c8f8d3bf34a8ca150ac9"
+      },
+      "https://feeeye.com/tools/futures-toolbox": {
+        "path": "tools/futures-toolbox.html",
+        "sha256": "14c28593728b4d41cefc29e3ef1df70c11ad98907f7f8c42d6b48ddc49de80cd"
+      },
+      "https://feeeye.com/tools/glossary": {
+        "path": "tools/glossary.html",
+        "sha256": "613d149db0ad227c56e8ff5a7175534ad734ec4832278d7222f3e8223833bc54"
+      },
+      "https://feeeye.com/tools/portfolio-tracker": {
+        "path": "tools/portfolio-tracker.html",
+        "sha256": "2c72da123963100a388f31855473b1df696d47e14d127f491f5aef579f5dc299"
+      },
+      "https://feeeye.com/tools/token-security-checker": {
+        "path": "tools/token-security-checker.html",
+        "sha256": "6c199d22f383f9da7e6d9c13e5affada09aaff5db27f4c464c5e5cef5a2e473d"
+      },
+      "https://feeeye.com/tools/total-cost-calculator": {
+        "path": "tools/total-cost-calculator.html",
+        "sha256": "c5cb2a1b610de92bbeda6fc90c280a43b69b1d43c4c2e55fbb2c743fdaf99c5b"
+      },
+      "https://feeeye.com/tools/usdt-withdrawal-fees": {
+        "path": "tools/usdt-withdrawal-fees.html",
+        "sha256": "48205535743a3b4332299e6be5b7215562c1fb85f876f15cb2dbde647b83b7a7"
+      },
+      "https://feeeye.com/tr/exchanges": {
+        "path": "tr/exchanges.html",
+        "sha256": "c6dc84a4be647c5e5c952191f0ce04ad2cadb73cb313fa6c43b377511fdf7c2e"
+      },
+      "https://feeeye.com/vn/exchanges": {
+        "path": "vn/exchanges.html",
+        "sha256": "48f91f45137fc48e738055272d0be979cea269b2a0f08d974d50e33a1f3b2b70"
+      },
+      "https://feeeye.com/where-to-buy/": {
+        "path": "where-to-buy/index.html",
+        "sha256": "41b537a4e8d0fe3715694d7cbdcd0b5c144f4449b6c49b0e0d65bbfdbf158045"
+      },
+      "https://feeeye.com/where-to-buy/a7a5": {
+        "path": "where-to-buy/a7a5.html",
+        "sha256": "43834c93ff5cea2e66ffdd07d88d4fa46734c09956782743e2672b248e3c4c3b"
+      },
+      "https://feeeye.com/where-to-buy/aave": {
+        "path": "where-to-buy/aave.html",
+        "sha256": "c51eff68cecedcf664eaf4f2dc2ae63675a7557b093256c473a64519fa2c7dd8"
+      },
+      "https://feeeye.com/where-to-buy/ada": {
+        "path": "where-to-buy/ada.html",
+        "sha256": "1fd0ce73034743f89210355bf99480ff0a35285e31bc68d7ddb097cae75c1473"
+      },
+      "https://feeeye.com/where-to-buy/aero": {
+        "path": "where-to-buy/aero.html",
+        "sha256": "9ef3cbc369626277b0a8947752a56be1ec26b95575544c51c196a5f1e829840a"
+      },
+      "https://feeeye.com/where-to-buy/algo": {
+        "path": "where-to-buy/algo.html",
+        "sha256": "301efc897235858417687dd25f1e50e1e2b239ca16f00354a0fca43de5afc73b"
+      },
+      "https://feeeye.com/where-to-buy/apepe": {
+        "path": "where-to-buy/apepe.html",
+        "sha256": "b41d19fb5075c84d3f10782c0e55cfd04350a9ee5b403cad5b9b6b5129909bcb"
+      },
+      "https://feeeye.com/where-to-buy/apt": {
+        "path": "where-to-buy/apt.html",
+        "sha256": "1c5d0942d3f90b594a2c4891d0e1ef41e044c41cc88b24e80e850cfacc2936d6"
+      },
+      "https://feeeye.com/where-to-buy/apxusd": {
+        "path": "where-to-buy/apxusd.html",
+        "sha256": "effcc61bef6212ea9dee91e1480d68f7cf141a50424227e8810f38a1cb1f44ac"
+      },
+      "https://feeeye.com/where-to-buy/arb": {
+        "path": "where-to-buy/arb.html",
+        "sha256": "87f6ec2b743b136a234095e4be11f4e439e0d1a58332293ee42d2aacdf6a9eca"
+      },
+      "https://feeeye.com/where-to-buy/aster": {
+        "path": "where-to-buy/aster.html",
+        "sha256": "2a41f240d103b2f7f10062ec03b7ba8f1418aaa9ae2f5a12ad0589be9d689e5e"
+      },
+      "https://feeeye.com/where-to-buy/atom": {
+        "path": "where-to-buy/atom.html",
+        "sha256": "b367d70ebd69dcb629a7a7423323beb9e973dab6cf401ac4394b66d94cede697"
+      },
+      "https://feeeye.com/where-to-buy/avax": {
+        "path": "where-to-buy/avax.html",
+        "sha256": "dee6082a32ad0911dc51e86ded1c4a8caabe1347a37a66b2f2bffec9486b7301"
+      },
+      "https://feeeye.com/where-to-buy/bch": {
+        "path": "where-to-buy/bch.html",
+        "sha256": "1a5aa50c2c8ae4ba61d323275cfdae9849dc446efadc633218319d1f26b5fcb1"
+      },
+      "https://feeeye.com/where-to-buy/bdx": {
+        "path": "where-to-buy/bdx.html",
+        "sha256": "c93161cc888c3744e7e10f3cd141045ced0126948d61df044574800fe39843aa"
+      },
+      "https://feeeye.com/where-to-buy/beam": {
+        "path": "where-to-buy/beam.html",
+        "sha256": "848e2f55c393e528bb0ae53864c0cab6a7ddbf63ad075ce6867b46b188bcf06c"
+      },
+      "https://feeeye.com/where-to-buy/bgb": {
+        "path": "where-to-buy/bgb.html",
+        "sha256": "bc7f22496bd6e7634f53910f02c0c1396159c0ffc137021e570bdeb44a3e2b46"
+      },
+      "https://feeeye.com/where-to-buy/bnb": {
+        "path": "where-to-buy/bnb.html",
+        "sha256": "3f7c2df2cf910f0b5b306421822e214f19acfe4a7b6063e70ae51585fa881c1c"
+      },
+      "https://feeeye.com/where-to-buy/bonk": {
+        "path": "where-to-buy/bonk.html",
+        "sha256": "8b1c4a94d9c79f6f7642120e347179928e9d621757307680b9447e1e1378daa8"
+      },
+      "https://feeeye.com/where-to-buy/bsv": {
+        "path": "where-to-buy/bsv.html",
+        "sha256": "19a4cf5e1e2d030c6eb493385bcfa5073366e229dfa6e33587c38b48917e0b67"
+      },
+      "https://feeeye.com/where-to-buy/btc": {
+        "path": "where-to-buy/btc.html",
+        "sha256": "a744e086d2ce3665e23a507448033387fd68f9760fd5894d389a6fed5fa87b27"
+      },
+      "https://feeeye.com/where-to-buy/btse": {
+        "path": "where-to-buy/btse.html",
+        "sha256": "4a85dc0509c968a6caa677a5faf2864990def78f8cb9aa04f58e01bad7b7a5c9"
+      },
+      "https://feeeye.com/where-to-buy/btt": {
+        "path": "where-to-buy/btt.html",
+        "sha256": "c6f11fca7664db7f2a02815db5507fd48c4260c7f709b93cea378f135221d23d"
+      },
+      "https://feeeye.com/where-to-buy/btw": {
+        "path": "where-to-buy/btw.html",
+        "sha256": "4f09917ed0cbb05ea41f72f42f9eae6153f21b7a467f2fc1b3b21bc845123689"
+      },
+      "https://feeeye.com/where-to-buy/cake": {
+        "path": "where-to-buy/cake.html",
+        "sha256": "1216f70e08d7b6491d7017908d7626f76583e373bafd72415dc220ddf98d5c91"
+      },
+      "https://feeeye.com/where-to-buy/cc": {
+        "path": "where-to-buy/cc.html",
+        "sha256": "e49de7d7cbc92b87f4a8b9a9410409c2a3e17bf9fc687554a7e09871bf880d00"
+      },
+      "https://feeeye.com/where-to-buy/cro": {
+        "path": "where-to-buy/cro.html",
+        "sha256": "d94b9a1cf4d115826f64723e6f77ac327b8eb92e5aff38242ca67f27ae9c5e35"
+      },
+      "https://feeeye.com/where-to-buy/crv": {
+        "path": "where-to-buy/crv.html",
+        "sha256": "ec06e02809f568a66997fedad7ceb072c33f64c6df01ca5b01336c9c465383e3"
+      },
+      "https://feeeye.com/where-to-buy/dash": {
+        "path": "where-to-buy/dash.html",
+        "sha256": "ead7bce63fafb83ee525a3939028fa5e6a9d3864174a6ff4dfc169935a5423b7"
+      },
+      "https://feeeye.com/where-to-buy/doge": {
+        "path": "where-to-buy/doge.html",
+        "sha256": "9348718304ba081145a0c645d9eacfa5db7d192988a8dc5c016e5a50c62b3e2f"
+      },
+      "https://feeeye.com/where-to-buy/dot": {
+        "path": "where-to-buy/dot.html",
+        "sha256": "14ba457b202c3c257ae23cacc1c0080a57624b5e99054a8ab28d359f1bc0533f"
+      },
+      "https://feeeye.com/where-to-buy/drv": {
+        "path": "where-to-buy/drv.html",
+        "sha256": "4f154c95217bba163c75a02d79ba13951537315e7833af64a6976b9f76c86202"
+      },
+      "https://feeeye.com/where-to-buy/ena": {
+        "path": "where-to-buy/ena.html",
+        "sha256": "3a03d084d504159f57633710c2dcf7b0dc027d50ee7469b21f45dc520d8f2adc"
+      },
+      "https://feeeye.com/where-to-buy/etc": {
+        "path": "where-to-buy/etc.html",
+        "sha256": "86065aef40f474e6572933450b3c0cdf8558c9483e17d08c42ae3d557fbf122f"
+      },
+      "https://feeeye.com/where-to-buy/eth": {
+        "path": "where-to-buy/eth.html",
+        "sha256": "b993c6fd89b8ec75e970aa30ac1e95e7d6c67c48769e115084bb12f79803b5c2"
+      },
+      "https://feeeye.com/where-to-buy/ethfi": {
+        "path": "where-to-buy/ethfi.html",
+        "sha256": "f6ee7bcb6cc6a398f6f056a61ac58cadc81b236f0b7a682f644cf44d97393d10"
+      },
+      "https://feeeye.com/where-to-buy/fet": {
+        "path": "where-to-buy/fet.html",
+        "sha256": "a37dfcfc7b95569f98ecf79a8b56b16e0ce19c30fca18b5d10fbea6e61d1aff4"
+      },
+      "https://feeeye.com/where-to-buy/ff": {
+        "path": "where-to-buy/ff.html",
+        "sha256": "3710a9f0b743e048468c5f1bdc12193a5c8bf65f484c4dd15f85f75138b54674"
+      },
+      "https://feeeye.com/where-to-buy/fil": {
+        "path": "where-to-buy/fil.html",
+        "sha256": "f484a28327617d86e96b6a0b14b0c0eab8c1687d93f72534a3b243b1cfed7378"
+      },
+      "https://feeeye.com/where-to-buy/floki": {
+        "path": "where-to-buy/floki.html",
+        "sha256": "8d4b0c470507a5c2f246b8f6afb214de0c13ac1d5193c33cd5813bc6fc6bf093"
+      },
+      "https://feeeye.com/where-to-buy/flr": {
+        "path": "where-to-buy/flr.html",
+        "sha256": "ec1e8de5b5f431a9cb9513f325d6ee07a264397ed4b1cabcd2ea042beb13dca3"
+      },
+      "https://feeeye.com/where-to-buy/gno": {
+        "path": "where-to-buy/gno.html",
+        "sha256": "8fb35bafadf320725b7e49221780b3dcc75c33352e6ce2c089becc6908f65c9d"
+      },
+      "https://feeeye.com/where-to-buy/gram": {
+        "path": "where-to-buy/gram.html",
+        "sha256": "e3f54719ca0bbdc170b987c6c6973d9962eb37795cdf3023dbf71bd0deb26f03"
+      },
+      "https://feeeye.com/where-to-buy/gt": {
+        "path": "where-to-buy/gt.html",
+        "sha256": "949cb289e3aafdf6cf453b46ea951de9276985c55fc4d3493d9430a96a170ffe"
+      },
+      "https://feeeye.com/where-to-buy/hash": {
+        "path": "where-to-buy/hash.html",
+        "sha256": "84a91833fa00902eb103d04d98d0290de245504c5d023b9e254b516167c1415a"
+      },
+      "https://feeeye.com/where-to-buy/hbar": {
+        "path": "where-to-buy/hbar.html",
+        "sha256": "a92af9aafd0234f18e5b9b68606b6ab0ff0f413b6df48aee5e61a4ce68f18b6f"
+      },
+      "https://feeeye.com/where-to-buy/htx": {
+        "path": "where-to-buy/htx.html",
+        "sha256": "53110bdfe4d55222b5aff1f707a74b14ba52ad49e303fbf9467600ab97a6eb21"
+      },
+      "https://feeeye.com/where-to-buy/hype": {
+        "path": "where-to-buy/hype.html",
+        "sha256": "fb1f18b1781578de0c0bbeed7e05768b98d276e0f961b7b304f583e6e041b48e"
+      },
+      "https://feeeye.com/where-to-buy/icp": {
+        "path": "where-to-buy/icp.html",
+        "sha256": "3db2269b2353e5dba471b42fee1994690dfec3171a102c38e25167ad535cf6a7"
+      },
+      "https://feeeye.com/where-to-buy/inj": {
+        "path": "where-to-buy/inj.html",
+        "sha256": "8b8b8cde60ba28baf33747b8878bd15bfe78bed7431749a5d7253f629327bb57"
+      },
+      "https://feeeye.com/where-to-buy/jst": {
+        "path": "where-to-buy/jst.html",
+        "sha256": "27e08a7179e197336fd972ee4e392701722f473dae9ff22a7b9663a331c9b200"
+      },
+      "https://feeeye.com/where-to-buy/jup": {
+        "path": "where-to-buy/jup.html",
+        "sha256": "94ecab8340f4c7be379f2ad134a37af7c60dfa31ff2ab42df7a0c1de7c74a252"
+      },
+      "https://feeeye.com/where-to-buy/kas": {
+        "path": "where-to-buy/kas.html",
+        "sha256": "7aef6ca0a5e3dab4687dd47a663fc8653961227d8694371568c62d9b34199c78"
+      },
+      "https://feeeye.com/where-to-buy/kau": {
+        "path": "where-to-buy/kau.html",
+        "sha256": "779084c34c6d370d2d08fae0e54e557fea8642ea7f7c97cef7edd65fbe61eb0a"
+      },
+      "https://feeeye.com/where-to-buy/kcs": {
+        "path": "where-to-buy/kcs.html",
+        "sha256": "875c22099d29b61d3140f016cf29f34ef5f0fea8c018b28df52ff9d011e3f7d5"
+      },
+      "https://feeeye.com/where-to-buy/kite": {
+        "path": "where-to-buy/kite.html",
+        "sha256": "571e9b3f2dedb7ed86d24695ae1008fe07c1af699c8e09103b5d374beb8efebf"
+      },
+      "https://feeeye.com/where-to-buy/leo": {
+        "path": "where-to-buy/leo.html",
+        "sha256": "ce6b50a75d8f54c43d0bd4d1fa7a1251b6c46e332fc5f9f44610bf01c66831fc"
+      },
+      "https://feeeye.com/where-to-buy/link": {
+        "path": "where-to-buy/link.html",
+        "sha256": "1c8cef5d8464287e0c791e16e4fb5fdd5ece78a6a117cdb186cac06ec65fb16e"
+      },
+      "https://feeeye.com/where-to-buy/lit": {
+        "path": "where-to-buy/lit.html",
+        "sha256": "0fd1a089d1c38aa7ba99013398aee02bf1f2f93efb92d0db9dbb442701ee3302"
+      },
+      "https://feeeye.com/where-to-buy/ltc": {
+        "path": "where-to-buy/ltc.html",
+        "sha256": "616bd64a2b1452fe984a9b9a540a2524f5f80b3c6541b3416b228cab3cc3f7a1"
+      },
+      "https://feeeye.com/where-to-buy/lunc": {
+        "path": "where-to-buy/lunc.html",
+        "sha256": "b2013e3ddceb337c0991fa1098df4972681f91c866c727c1492d4fe0bd4b8050"
+      },
+      "https://feeeye.com/where-to-buy/m": {
+        "path": "where-to-buy/m.html",
+        "sha256": "55a6b0f17340d9b0bae8fedffcde446898c2fc1f24b9943e07e947cb1660af90"
+      },
+      "https://feeeye.com/where-to-buy/mglo": {
+        "path": "where-to-buy/mglo.html",
+        "sha256": "3e988c2f8778b3d87c004a134df71dde987d8058d4a08681f0e32a9ab7bd4438"
+      },
+      "https://feeeye.com/where-to-buy/mnt": {
+        "path": "where-to-buy/mnt.html",
+        "sha256": "9e8a7e8501c28fb2e3d3718d889f7b552a6cf7326881e6cc98c47b958676e615"
+      },
+      "https://feeeye.com/where-to-buy/mon": {
+        "path": "where-to-buy/mon.html",
+        "sha256": "571aa9033d878a4ca4b6871dd40084e8fd93d6244a544fd299c6cc64a5ab0f71"
+      },
+      "https://feeeye.com/where-to-buy/morpho": {
+        "path": "where-to-buy/morpho.html",
+        "sha256": "05b9e274a41fac002d62ff03d4b131d9466305ff4dd104ae6bb44216a5c6772e"
+      },
+      "https://feeeye.com/where-to-buy/near": {
+        "path": "where-to-buy/near.html",
+        "sha256": "3788b0aa5cbbe1d64f7552dbbca550ff0ffe6e878c0a711c57cfcd56b5431308"
+      },
+      "https://feeeye.com/where-to-buy/nexo": {
+        "path": "where-to-buy/nexo.html",
+        "sha256": "1e7711d29f873ac5b5ae82adc6d767c8236eb30343e6f11ca17b33d454e2b4ed"
+      },
+      "https://feeeye.com/where-to-buy/night": {
+        "path": "where-to-buy/night.html",
+        "sha256": "2f8a27115338528f498437db7624101403fb407884bca6cadb62f0c7db4c773d"
+      },
+      "https://feeeye.com/where-to-buy/ohm": {
+        "path": "where-to-buy/ohm.html",
+        "sha256": "8a8e7331f18235174c6a43f3951a9bf9bbb6d22a612e83b658b77315119af704"
+      },
+      "https://feeeye.com/where-to-buy/okb": {
+        "path": "where-to-buy/okb.html",
+        "sha256": "97d91cde8d39485c9cde1698268f7194cae6e37bd0f36270c181ce862742260d"
+      },
+      "https://feeeye.com/where-to-buy/ondo": {
+        "path": "where-to-buy/ondo.html",
+        "sha256": "04cc57d085e963644925a0ec2546cfca4126ee56153726fd1f27d851280498c8"
+      },
+      "https://feeeye.com/where-to-buy/op": {
+        "path": "where-to-buy/op.html",
+        "sha256": "ee45b78e91e971274848de5e715e2a6beeb0586f86493d15f0a2cb7663527784"
+      },
+      "https://feeeye.com/where-to-buy/ozo": {
+        "path": "where-to-buy/ozo.html",
+        "sha256": "0262a7cf152b6d6f273c172f12d2ae3901d29167171401d52181485a06e62837"
+      },
+      "https://feeeye.com/where-to-buy/paxg": {
+        "path": "where-to-buy/paxg.html",
+        "sha256": "51f6ba6da3155098aa17ebd8e9d92339554a70bef53b026c3f7feae668b815f7"
+      },
+      "https://feeeye.com/where-to-buy/pc0000031": {
+        "path": "where-to-buy/pc0000031.html",
+        "sha256": "504c68a6316f0c5467c4ce4ac2693a5c8305ec52c2d66ab0c15c3138cb92188f"
+      },
+      "https://feeeye.com/where-to-buy/pearl": {
+        "path": "where-to-buy/pearl.html",
+        "sha256": "d8bdaee7e2fae795b2de67b6eb8813c5fabb2d7592576695b181181d7dfb5e21"
+      },
+      "https://feeeye.com/where-to-buy/pendle": {
+        "path": "where-to-buy/pendle.html",
+        "sha256": "1388aea4c65c29c4267efce9e90823f58a17048548d0cac40bd743a157549bc1"
+      },
+      "https://feeeye.com/where-to-buy/pengu": {
+        "path": "where-to-buy/pengu.html",
+        "sha256": "eded1c0c6070f047c807911cdd344cb1c50544b325f3edfb37ee6e91efe344b5"
+      },
+      "https://feeeye.com/where-to-buy/pepe": {
+        "path": "where-to-buy/pepe.html",
+        "sha256": "f85653618441f007753b43686a5686d552055a94729de463a16bd865d926fdb4"
+      },
+      "https://feeeye.com/where-to-buy/pi": {
+        "path": "where-to-buy/pi.html",
+        "sha256": "9d3098eeeb67449fa55a2f8b07dda2174d68fca8e59121d918162abffa34ca5e"
+      },
+      "https://feeeye.com/where-to-buy/pieverse": {
+        "path": "where-to-buy/pieverse.html",
+        "sha256": "a8a7676bf66ba463781d9389465b5a50c6021f246ae0e3b367b5ef00088ec7a8"
+      },
+      "https://feeeye.com/where-to-buy/pol": {
+        "path": "where-to-buy/pol.html",
+        "sha256": "9caf1d565f8cb1d9d75c6f09d9ba0e86ad26eede5841db2825a3b6c7d6596a72"
+      },
+      "https://feeeye.com/where-to-buy/power": {
+        "path": "where-to-buy/power.html",
+        "sha256": "7f1bc03c50375001cd30ec200306f228471df7e76c82702d6486d6fae5a7b7ca"
+      },
+      "https://feeeye.com/where-to-buy/pump": {
+        "path": "where-to-buy/pump.html",
+        "sha256": "d3d000609c288b5fe875303b9c37b7aa9f2fe97eb218d59ad447817976553b4d"
+      },
+      "https://feeeye.com/where-to-buy/pyth": {
+        "path": "where-to-buy/pyth.html",
+        "sha256": "30d43fdbb4014439a542f5deef69124363130e8272c0ead6cf297cf0a23874cd"
+      },
+      "https://feeeye.com/where-to-buy/qnt": {
+        "path": "where-to-buy/qnt.html",
+        "sha256": "9fb38c7672e3c0e7e65d85d7da130aa705a501b24b8d004dbfbcf2c65f591bff"
+      },
+      "https://feeeye.com/where-to-buy/qtc": {
+        "path": "where-to-buy/qtc.html",
+        "sha256": "a2b1d0b9ecb9b247c67afcc642cb86b08e9f81859ee28061dc36a2d688dd60d0"
+      },
+      "https://feeeye.com/where-to-buy/rain": {
+        "path": "where-to-buy/rain.html",
+        "sha256": "79ae7fdc49135ae28a3036202397b55cba148f59c44398059bdd07a948252a3a"
+      },
+      "https://feeeye.com/where-to-buy/ray": {
+        "path": "where-to-buy/ray.html",
+        "sha256": "41008fc43adde8c2021a286d221eb5d9f27082b0222a195939c412a70d09c9a3"
+      },
+      "https://feeeye.com/where-to-buy/render": {
+        "path": "where-to-buy/render.html",
+        "sha256": "921537c57b73f5116ade8db662b1a0c6e11b9e8560bfefe59a4be7afe6998e2b"
+      },
+      "https://feeeye.com/where-to-buy/reusd": {
+        "path": "where-to-buy/reusd.html",
+        "sha256": "7a58befbcfea8ee4c068964abe0c9089dae50a0bf5b0d2730ed93a017bf02b67"
+      },
+      "https://feeeye.com/where-to-buy/sei": {
+        "path": "where-to-buy/sei.html",
+        "sha256": "2521afa3f327b4764ad4b90fe365aa4c26f41414d02898e312d2c1f22bff18d5"
+      },
+      "https://feeeye.com/where-to-buy/shib": {
+        "path": "where-to-buy/shib.html",
+        "sha256": "80ef2d19e7b0b6f8f3b9599fbed01ec5b3a512b3ce085ace8e66a5439491371f"
+      },
+      "https://feeeye.com/where-to-buy/sky": {
+        "path": "where-to-buy/sky.html",
+        "sha256": "3bc081998ae37343155d933e01c57e93c7343d6bd5c7dd116fdfa0a9ca317251"
+      },
+      "https://feeeye.com/where-to-buy/sofid": {
+        "path": "where-to-buy/sofid.html",
+        "sha256": "0c553c9a5589c19dfc618ab1d7dbc82c20410b7fbd16b4fd81b7d4788f455472"
+      },
+      "https://feeeye.com/where-to-buy/sol": {
+        "path": "where-to-buy/sol.html",
+        "sha256": "d0953ec263004b687dfb40523c6f7ffc3de8158228d46002beea385569b3b101"
+      },
+      "https://feeeye.com/where-to-buy/spx": {
+        "path": "where-to-buy/spx.html",
+        "sha256": "f6d6d7b3e8a94cae14d333c45978a23812037bdcd0de067788dec853d5d78613"
+      },
+      "https://feeeye.com/where-to-buy/stable": {
+        "path": "where-to-buy/stable.html",
+        "sha256": "4c17206c4657d3375c6a98b55da6a6322637aa35aeb4e4216193d6fa34e1201f"
+      },
+      "https://feeeye.com/where-to-buy/strk": {
+        "path": "where-to-buy/strk.html",
+        "sha256": "9b99d649da730eb3e0830a25a6bf888f5536a1147ec60ac47f5280681d277e3d"
+      },
+      "https://feeeye.com/where-to-buy/stx": {
+        "path": "where-to-buy/stx.html",
+        "sha256": "0b10cfb3f9ad09a89f16a987263688e979c5cdb6bcbe79d96f4417e435993423"
+      },
+      "https://feeeye.com/where-to-buy/sui": {
+        "path": "where-to-buy/sui.html",
+        "sha256": "a05cac75e0d648d2c82fdf5d13cb36ecdd1781ca0c199e6ba13f3ec15b55195c"
+      },
+      "https://feeeye.com/where-to-buy/sun": {
+        "path": "where-to-buy/sun.html",
+        "sha256": "9bb236ece9e8d81a106e70b6cdefc3571f78a7a50ac277aab4b8f8fac508edd6"
+      },
+      "https://feeeye.com/where-to-buy/tao": {
+        "path": "where-to-buy/tao.html",
+        "sha256": "8722f765d9c0bdedf07b0a8355d68902d6ab0951c80a3728dbc83b1264d7318b"
+      },
+      "https://feeeye.com/where-to-buy/tia": {
+        "path": "where-to-buy/tia.html",
+        "sha256": "d86f5482c666980b8195c5583a8ec71620568ac119534501cd78d521bbd333fb"
+      },
+      "https://feeeye.com/where-to-buy/trump": {
+        "path": "where-to-buy/trump.html",
+        "sha256": "04ef0364a0d65db5590bfd97413ee8efc4f340604791996007d262f3fdb9041a"
+      },
+      "https://feeeye.com/where-to-buy/trx": {
+        "path": "where-to-buy/trx.html",
+        "sha256": "09e5888d1eb052d8c2807826767669fc9aef487ac69ed345cec692a88b505f74"
+      },
+      "https://feeeye.com/where-to-buy/ub": {
+        "path": "where-to-buy/ub.html",
+        "sha256": "7fce46642920e8059558316340c847bb1e9cc6b39d4bf92a5e5da38519a45dfb"
+      },
+      "https://feeeye.com/where-to-buy/uni": {
+        "path": "where-to-buy/uni.html",
+        "sha256": "bbb6ad87e954b9b0547011825ecd7c1f983c878d79fc9db909c4e8458bb32198"
+      },
+      "https://feeeye.com/where-to-buy/usx": {
+        "path": "where-to-buy/usx.html",
+        "sha256": "4ca0833c3e1def9be9b9096969d64f8ba27875a181b91d48d5e1665d2a9dd43e"
+      },
+      "https://feeeye.com/where-to-buy/usyc": {
+        "path": "where-to-buy/usyc.html",
+        "sha256": "06cf5f502846a69d8d493622d2210502cebff7ac19b62c5397072f4ddb6bf1e5"
+      },
+      "https://feeeye.com/where-to-buy/vet": {
+        "path": "where-to-buy/vet.html",
+        "sha256": "8954b07e6c40c37d7f129fc7ef2928a3993dde67457796ca5511a368b74fd2f8"
+      },
+      "https://feeeye.com/where-to-buy/vvv": {
+        "path": "where-to-buy/vvv.html",
+        "sha256": "97f3e80f0d90a315baadc6eb89dfa94998b28065b994ccb135e58efc836afe49"
+      },
+      "https://feeeye.com/where-to-buy/wbt": {
+        "path": "where-to-buy/wbt.html",
+        "sha256": "b37b3b999c1a9064de6da307eac17ef0ff9411c50a6a56cb1876876198e2d05d"
+      },
+      "https://feeeye.com/where-to-buy/wif": {
+        "path": "where-to-buy/wif.html",
+        "sha256": "6964067adda7dc51cf174202c347e8a1761ed5e1cae6062d25e4da03607c395a"
+      },
+      "https://feeeye.com/where-to-buy/wld": {
+        "path": "where-to-buy/wld.html",
+        "sha256": "72dfb04d024582e4e0f36b94db346f23df2570740c57ad48214ac9b2dc0c2fe1"
+      },
+      "https://feeeye.com/where-to-buy/wlfi": {
+        "path": "where-to-buy/wlfi.html",
+        "sha256": "cc814053fc34e5a9b154c524d6204b6ceaaa199df33ca38b16b1df7a338d9fac"
+      },
+      "https://feeeye.com/where-to-buy/xaut": {
+        "path": "where-to-buy/xaut.html",
+        "sha256": "a851c56b7966cf3e2573c79c1b5195efcf8ceb8e32543092c4ee811a77858c4f"
+      },
+      "https://feeeye.com/where-to-buy/xdc": {
+        "path": "where-to-buy/xdc.html",
+        "sha256": "419f2d2bef5d6252a00c6874e22fed86fffe291c430ad6b2acbb0b362a9944df"
+      },
+      "https://feeeye.com/where-to-buy/xlm": {
+        "path": "where-to-buy/xlm.html",
+        "sha256": "a9313e0ac43f7b93be724abc62c3cf64170a9f6e05af7252354058f0c7c75277"
+      },
+      "https://feeeye.com/where-to-buy/xmr": {
+        "path": "where-to-buy/xmr.html",
+        "sha256": "b1d21d7c84ecd602c1cf20814dc7b38bdcdee95e5158356a9a8960e103aba652"
+      },
+      "https://feeeye.com/where-to-buy/xrp": {
+        "path": "where-to-buy/xrp.html",
+        "sha256": "3f8e580505b27981289742d3bd9ff844cfbc68de09b171a65705c1c6e6252bf6"
+      },
+      "https://feeeye.com/where-to-buy/xtz": {
+        "path": "where-to-buy/xtz.html",
+        "sha256": "2aba9225e855cb345307d19029e1bbef919ed786cfd2ff525f40f3a938cc5829"
+      },
+      "https://feeeye.com/where-to-buy/zec": {
+        "path": "where-to-buy/zec.html",
+        "sha256": "96a55aa4604dd374fde9ecb68ac9619b88d1d11530c8a64c4fed785947d3a500"
+      },
+      "https://feeeye.com/where-to-buy/zro": {
+        "path": "where-to-buy/zro.html",
+        "sha256": "b443d246ac575990a80e95946a6f11ddc9b9d190e1032bbd2940049a744592a0"
+      },
+      "https://feeeye.com/za/exchanges": {
+        "path": "za/exchanges.html",
+        "sha256": "64415023e7a6009eb2ef8805ebeea96e975e4a795958a3ba448bfe5d73f8bf95"
+      },
+      "https://feeeye.com/zh/": {
+        "path": "zh/index.html",
+        "sha256": "1f62e96cf512ae9b4726af5057303ef1ed052b7a2995d72ebf013e90c09daf8a"
+      },
+      "https://feeeye.com/zh/about": {
+        "path": "zh/about.html",
+        "sha256": "31cadf93a89f60bd36d1ee69747eb8edc9bd51fedeaa20cc7bec73486d21d821"
+      },
+      "https://feeeye.com/zh/ae/exchanges": {
+        "path": "zh/ae/exchanges.html",
+        "sha256": "ca24bd8c3d1b981ab74d1e65d71807b37c3b12f9774d1afc6f78590ce356a5d0"
+      },
+      "https://feeeye.com/zh/au/exchanges": {
+        "path": "zh/au/exchanges.html",
+        "sha256": "37be5097fc23d9828e5efed2f24f2c1cc31417c2ed928fc8561b7b4d2a99967e"
+      },
+      "https://feeeye.com/zh/br/exchanges": {
+        "path": "zh/br/exchanges.html",
+        "sha256": "2be854b711bd9fd3f210802d5731dd2eb0891f9e377deb2d423069deeb174dce"
+      },
+      "https://feeeye.com/zh/ca/exchanges": {
+        "path": "zh/ca/exchanges.html",
+        "sha256": "8cb67561b3e5133dac44d8208876479fbe0f7cc085561830db1fff1f6dc65d6d"
+      },
+      "https://feeeye.com/zh/coins": {
+        "path": "zh/coins.html",
+        "sha256": "7f225c8f2576ead0bc2f4993e7164eb2a93dc67bc92149f15f845bc1902d415a"
+      },
+      "https://feeeye.com/zh/compare/binance-vs-bitget": {
+        "path": "zh/compare/binance-vs-bitget.html",
+        "sha256": "06d065aeac1c9db8ef2a6c72ee47fec4db8ff459bfa08e7c80df53d65f18e53e"
+      },
+      "https://feeeye.com/zh/compare/binance-vs-bybit": {
+        "path": "zh/compare/binance-vs-bybit.html",
+        "sha256": "af034db6e06ab2f3cda9a5cae37fee960411559882e3370e8000d29c18aefe44"
+      },
+      "https://feeeye.com/zh/compare/binance-vs-coinbase": {
+        "path": "zh/compare/binance-vs-coinbase.html",
+        "sha256": "5d3d6fbebab89c654501e3facef86051d9b285d44fc5b5e5278b112803a16138"
+      },
+      "https://feeeye.com/zh/compare/binance-vs-kraken": {
+        "path": "zh/compare/binance-vs-kraken.html",
+        "sha256": "64a25d85c4b36d521b2885901ad2f3d7eb87b9ca5eb7849e33563efe11e6d111"
+      },
+      "https://feeeye.com/zh/compare/binance-vs-kucoin": {
+        "path": "zh/compare/binance-vs-kucoin.html",
+        "sha256": "64d30cc9acb776f27c145f4f8066fae217dca25a1e1cc553d1f43f483644e40c"
+      },
+      "https://feeeye.com/zh/compare/binance-vs-okx": {
+        "path": "zh/compare/binance-vs-okx.html",
+        "sha256": "4055c5906c423a30086ec72b8e34060d833a3384366cf8218589b8a0c6fcf21c"
+      },
+      "https://feeeye.com/zh/compare/bitget-vs-bybit": {
+        "path": "zh/compare/bitget-vs-bybit.html",
+        "sha256": "f8592c7b16e044d4aa7ced780019d3a260d5dbe81db2c80d0ac068e6b1d43994"
+      },
+      "https://feeeye.com/zh/compare/bitget-vs-coinbase": {
+        "path": "zh/compare/bitget-vs-coinbase.html",
+        "sha256": "5f8789889b86fcdf88528db028e1b1cb5b5c068657c39c48a5997ff1be02e25d"
+      },
+      "https://feeeye.com/zh/compare/bitget-vs-kraken": {
+        "path": "zh/compare/bitget-vs-kraken.html",
+        "sha256": "ceff6304bd1cc455f662c85cf988810a169860c85e35f20b251fa327566a4a48"
+      },
+      "https://feeeye.com/zh/compare/bitget-vs-kucoin": {
+        "path": "zh/compare/bitget-vs-kucoin.html",
+        "sha256": "dba3b9e898dc2ace443a25ed6346a4c9c6026c183f2c6ad06b816d0aee603f47"
+      },
+      "https://feeeye.com/zh/compare/bitget-vs-okx": {
+        "path": "zh/compare/bitget-vs-okx.html",
+        "sha256": "7937f79ac76695277d04a27ebe52bf2a41d9c0e87bfea6b1185274fafd276e3c"
+      },
+      "https://feeeye.com/zh/compare/bybit-vs-coinbase": {
+        "path": "zh/compare/bybit-vs-coinbase.html",
+        "sha256": "4097e3d58bb0fb2b28c874f8f9bf5d724ec2721c9a90ce3ac924df72c82d0837"
+      },
+      "https://feeeye.com/zh/compare/bybit-vs-kraken": {
+        "path": "zh/compare/bybit-vs-kraken.html",
+        "sha256": "c8c58ab0fd0d2de147a2d78a2eafee97630617710f7ac98f14904a1f31344c08"
+      },
+      "https://feeeye.com/zh/compare/bybit-vs-kucoin": {
+        "path": "zh/compare/bybit-vs-kucoin.html",
+        "sha256": "3f1d0f120b2f57a956a58208c25b5837240676c3e26ff2af36c464793c280c21"
+      },
+      "https://feeeye.com/zh/compare/bybit-vs-okx": {
+        "path": "zh/compare/bybit-vs-okx.html",
+        "sha256": "343a6fa0d61e6cfdccc6f8722486b73316cdbaa8357072cface59a0a6769ec8b"
+      },
+      "https://feeeye.com/zh/compare/coinbase-vs-kraken": {
+        "path": "zh/compare/coinbase-vs-kraken.html",
+        "sha256": "970dafa92ad07d5bee21ae004d17219dd278a053d50b22231fa3813be0a04d40"
+      },
+      "https://feeeye.com/zh/compare/coinbase-vs-kucoin": {
+        "path": "zh/compare/coinbase-vs-kucoin.html",
+        "sha256": "fc882db8f698c9a35438e7a3a9a389fe5ae57a31808bf241c1ac7e36f8a1c013"
+      },
+      "https://feeeye.com/zh/compare/coinbase-vs-okx": {
+        "path": "zh/compare/coinbase-vs-okx.html",
+        "sha256": "22f04f5f34dee93e2b1c829ef84dee547f1dbf81ccbcad27a550c80f17f27ff7"
+      },
+      "https://feeeye.com/zh/compare/kraken-vs-kucoin": {
+        "path": "zh/compare/kraken-vs-kucoin.html",
+        "sha256": "91de6293f83f5bb753479faddc5447e11300522062f8e68608dad2051dafd165"
+      },
+      "https://feeeye.com/zh/compare/kraken-vs-okx": {
+        "path": "zh/compare/kraken-vs-okx.html",
+        "sha256": "86c6f89d7fdf1c42680527798ffbc392c3e3ea0d44f62590022af8880866116b"
+      },
+      "https://feeeye.com/zh/compare/kucoin-vs-okx": {
+        "path": "zh/compare/kucoin-vs-okx.html",
+        "sha256": "c3b0e98f2b6208011d3b442533132a3b3280bbe5663706ea4382ca61a5c115ef"
+      },
+      "https://feeeye.com/zh/de/exchanges": {
+        "path": "zh/de/exchanges.html",
+        "sha256": "fbdef99dfd0054db363f8b86a079f5e6e668eb0d1fe96f2f0ba925ee97288a83"
+      },
+      "https://feeeye.com/zh/disclosure": {
+        "path": "zh/disclosure.html",
+        "sha256": "76f45f7e42ee288926553bad007d4968730a8fc25edd31a770bf59264a973b8b"
+      },
+      "https://feeeye.com/zh/es/exchanges": {
+        "path": "zh/es/exchanges.html",
+        "sha256": "a38c3508b1d1ec2f3f7bd49af936b19944196bc61827d58c44c31a45936d3496"
+      },
+      "https://feeeye.com/zh/exchanges/binance": {
+        "path": "zh/exchanges/binance.html",
+        "sha256": "07b565665ea38156827cd77ce45170bb7a621f7ac8964a567b14762990a19e86"
+      },
+      "https://feeeye.com/zh/exchanges/bitget": {
+        "path": "zh/exchanges/bitget.html",
+        "sha256": "93f9414604edb9c502d99b5678c6be33ed40d4d7110d06c9beb11fbe35d80878"
+      },
+      "https://feeeye.com/zh/exchanges/bybit": {
+        "path": "zh/exchanges/bybit.html",
+        "sha256": "e408d8fc41992a4a4da6525934aadf071d2b674bbe8e454e56956aef32e63665"
+      },
+      "https://feeeye.com/zh/exchanges/coinbase": {
+        "path": "zh/exchanges/coinbase.html",
+        "sha256": "6d31853abc65ee857ae553b70b418a401b436317ae5f5a6463ea8bc1604e5cfa"
+      },
+      "https://feeeye.com/zh/exchanges/kraken": {
+        "path": "zh/exchanges/kraken.html",
+        "sha256": "9e6cefdfc56f1eb0ed9fe9157dbcf644f6ab21ffff8e8ec457147343fe9ff3b0"
+      },
+      "https://feeeye.com/zh/exchanges/kucoin": {
+        "path": "zh/exchanges/kucoin.html",
+        "sha256": "1edad649a8f673d3b242c555cfc7dd7eeb3a445255e1acec3950327e8e113cba"
+      },
+      "https://feeeye.com/zh/exchanges/okx": {
+        "path": "zh/exchanges/okx.html",
+        "sha256": "3a53cb7057ea7d6b8a9e28d1a9fdb15081a4ca3e3e2d3a63cae3db40f78c2164"
+      },
+      "https://feeeye.com/zh/fr/exchanges": {
+        "path": "zh/fr/exchanges.html",
+        "sha256": "dfc4dd2be08086e346ee36d02c69bacba5630222511e5b2b5db074bc84633886"
+      },
+      "https://feeeye.com/zh/gb/exchanges": {
+        "path": "zh/gb/exchanges.html",
+        "sha256": "e2695aa0697db1030ad71b642d7b90b07c6a27f80982dca2638720ff0d51bf02"
+      },
+      "https://feeeye.com/zh/id/exchanges": {
+        "path": "zh/id/exchanges.html",
+        "sha256": "59e2acacf85e85d5eadea739e198ea689ed8ff85cff64a2b7db008e1c0b4cf59"
+      },
+      "https://feeeye.com/zh/in/exchanges": {
+        "path": "zh/in/exchanges.html",
+        "sha256": "e5f7c4d24036218eec5987d5123970b9ff7106b61520537da45aa742720222b2"
+      },
+      "https://feeeye.com/zh/it/exchanges": {
+        "path": "zh/it/exchanges.html",
+        "sha256": "91c0989798a9982016e5549cbf2f9ddfd666b912dfdbb445ca29ea95bafcd671"
+      },
+      "https://feeeye.com/zh/jp/exchanges": {
+        "path": "zh/jp/exchanges.html",
+        "sha256": "774e0110ed415dc11b90f9864db2a88acbf6f20af3eb5904ec5173a51bf003a7"
+      },
+      "https://feeeye.com/zh/kr/exchanges": {
+        "path": "zh/kr/exchanges.html",
+        "sha256": "5911d86f3a627d30d0ded46677208d2663685b2de92d757eb08a396fd07e24c7"
+      },
+      "https://feeeye.com/zh/learn/": {
+        "path": "zh/learn/index.html",
+        "sha256": "4c5291501a4b833d7b864cc067b02a30fbb0071ba65f57c8bbbf38dc0a2c8bb3"
+      },
+      "https://feeeye.com/zh/learn/avoid-crypto-scams": {
+        "path": "zh/learn/avoid-crypto-scams.html",
+        "sha256": "36c71176a9e4a2b0a2090d769409ea333152151653618f34a1668990afe9194a"
+      },
+      "https://feeeye.com/zh/learn/before-you-start": {
+        "path": "zh/learn/before-you-start.html",
+        "sha256": "322eaa1911ef12c9b2496a044be04209a0e3dc71242169a49a0b85d97ef894d4"
+      },
+      "https://feeeye.com/zh/learn/beginner-dca-fee-guide": {
+        "path": "zh/learn/beginner-dca-fee-guide.html",
+        "sha256": "acb77ad1631d344d814b7528ce7096c90d1535ae28d520331f0732038066c7a3"
+      },
+      "https://feeeye.com/zh/learn/cheapest-usdt-withdrawal-network": {
+        "path": "zh/learn/cheapest-usdt-withdrawal-network.html",
+        "sha256": "4a228cabf36c3364f4cbc37f120f97ab45547bb412c4f291c0729f8de2b94449"
+      },
+      "https://feeeye.com/zh/learn/choose-crypto-exchange": {
+        "path": "zh/learn/choose-crypto-exchange.html",
+        "sha256": "634370a1a3eaa5da310c4eebfdd725ec979021215c38e6bde9ee51811a6b1196"
+      },
+      "https://feeeye.com/zh/learn/crypto-total-cost": {
+        "path": "zh/learn/crypto-total-cost.html",
+        "sha256": "dbf883094f78a1b7ce75a362f28a9992cc8eacc4072eb203d9d4215b19a2e8d6"
+      },
+      "https://feeeye.com/zh/learn/custody-vs-self-custody": {
+        "path": "zh/learn/custody-vs-self-custody.html",
+        "sha256": "fe1548f2e82e4276988c8573bcf121f5aa91304dd12460b7ca3af2615c6abf74"
+      },
+      "https://feeeye.com/zh/learn/exchange-kyc-verification-guide": {
+        "path": "zh/learn/exchange-kyc-verification-guide.html",
+        "sha256": "735e500934315749976f12bbeb92f2344e67168e3f8e374e052aaaa3a207ed29"
+      },
+      "https://feeeye.com/zh/learn/first-spot-trade": {
+        "path": "zh/learn/first-spot-trade.html",
+        "sha256": "7db00e367b067b00bab5f8bd37a510c79e8229d030083d04793163d180d51c97"
+      },
+      "https://feeeye.com/zh/learn/maker-vs-taker-fees-explained": {
+        "path": "zh/learn/maker-vs-taker-fees-explained.html",
+        "sha256": "00b063a223a092c64bd7d0eed731dc320296606d4b103485a6a04c515468b4e7"
+      },
+      "https://feeeye.com/zh/learn/p2p-vs-card-buy-crypto": {
+        "path": "zh/learn/p2p-vs-card-buy-crypto.html",
+        "sha256": "c97304a304dfaf69a1086fdadbb53210bdcbe54bc528a4824cf554beaa898baa"
+      },
+      "https://feeeye.com/zh/learn/safe-crypto-transfer": {
+        "path": "zh/learn/safe-crypto-transfer.html",
+        "sha256": "b7e3849a1a7e0391c1fe784f1ee5bd68d91cc4c2e8c3ca361832ad99e5fd87eb"
+      },
+      "https://feeeye.com/zh/learn/secure-crypto-account": {
+        "path": "zh/learn/secure-crypto-account.html",
+        "sha256": "aea1923fecf2a5d3345b68e59904688adae37d8ba652c32a379941c2ff756737"
+      },
+      "https://feeeye.com/zh/learn/usdt-vs-usdc-for-beginners": {
+        "path": "zh/learn/usdt-vs-usdc-for-beginners.html",
+        "sha256": "9f73ecd1179c73605045211918bd82c46dce0b9019b08af1722b3022ac56de82"
+      },
+      "https://feeeye.com/zh/learn/wrong-network-or-missing-memo": {
+        "path": "zh/learn/wrong-network-or-missing-memo.html",
+        "sha256": "4ea523ba815116511a65efbc46d5e632fffa7bc749e58807b2381d0653873eca"
+      },
+      "https://feeeye.com/zh/mx/exchanges": {
+        "path": "zh/mx/exchanges.html",
+        "sha256": "1ba95d0ade74fc977db0b97521509098fbbf6e5e9bf62b6c4a87fbe8fd20d511"
+      },
+      "https://feeeye.com/zh/ng/exchanges": {
+        "path": "zh/ng/exchanges.html",
+        "sha256": "6b74c0bf86f5d1eca7a4ff803e21fc90d74e620e1ac92f782b460eec6e157f4e"
+      },
+      "https://feeeye.com/zh/ph/exchanges": {
+        "path": "zh/ph/exchanges.html",
+        "sha256": "a7839d295bf139f481c24d01af90877ec6c2f8ef0b428ce3afb8c6d56f758308"
+      },
+      "https://feeeye.com/zh/pl/exchanges": {
+        "path": "zh/pl/exchanges.html",
+        "sha256": "92347668f694e2f184b418c772fe31f723d0d8c105361ece3069710797f3105b"
+      },
+      "https://feeeye.com/zh/privacy": {
+        "path": "zh/privacy.html",
+        "sha256": "196d4895fda9963c6725585344415b4a3cedc77a68266ac67da1c28d6b5e4ac7"
+      },
+      "https://feeeye.com/zh/research/": {
+        "path": "zh/research/index.html",
+        "sha256": "84f683a0e6b801d738ccecae47edd01c1e4239825dc21c63963133595bcbce86"
+      },
+      "https://feeeye.com/zh/research/1000-usdt-spot-cost": {
+        "path": "zh/research/1000-usdt-spot-cost.html",
+        "sha256": "5c4f12715f6aa4a5a82acf3bcbb4be823d598292241722848922367e67fbcae6"
+      },
+      "https://feeeye.com/zh/research/usdt-withdrawal-fee-benchmark": {
+        "path": "zh/research/usdt-withdrawal-fee-benchmark.html",
+        "sha256": "1f8e5fc511d300b819e365de1425b137c3b04ce22c31488376e1c64c5c7463ba"
+      },
+      "https://feeeye.com/zh/terms": {
+        "path": "zh/terms.html",
+        "sha256": "e166b2902fe2bee879927e426f7dd8c484c87d76f145d5334da4c5878d3712b2"
+      },
+      "https://feeeye.com/zh/th/exchanges": {
+        "path": "zh/th/exchanges.html",
+        "sha256": "aabf99793cd4581832b7fe0495aacb24081b4f7f79940e8e68bea0c90a2287c3"
+      },
+      "https://feeeye.com/zh/tools/exchange-comparator": {
+        "path": "zh/tools/exchange-comparator.html",
+        "sha256": "639aa47be2af583e5c404f01d0fc24c0ef43c03f2f2deaf772b2b3c59a9e6360"
+      },
+      "https://feeeye.com/zh/tools/futures-toolbox": {
+        "path": "zh/tools/futures-toolbox.html",
+        "sha256": "36db9f4075fbb0a57d60e7237a59ab087a7a2fd69d83569a25c7f47965ffc06e"
+      },
+      "https://feeeye.com/zh/tools/glossary": {
+        "path": "zh/tools/glossary.html",
+        "sha256": "c0c215a2b49d441c909c5162eb83609b53630581bbacfab23663f51b1a57f3e8"
+      },
+      "https://feeeye.com/zh/tools/portfolio-tracker": {
+        "path": "zh/tools/portfolio-tracker.html",
+        "sha256": "6dc12c36ef651cb5d15710b73256ba907bfb653be1a3db18b8c97580dcf5410c"
+      },
+      "https://feeeye.com/zh/tools/token-security-checker": {
+        "path": "zh/tools/token-security-checker.html",
+        "sha256": "362508221a3808a3970b60245f40338ffcba37f88ecd8cdbc4363638a84b2834"
+      },
+      "https://feeeye.com/zh/tools/total-cost-calculator": {
+        "path": "zh/tools/total-cost-calculator.html",
+        "sha256": "98bb52f1bdadea782c72bf2b41224b78ce6c8e8b2b66b7ec599ef12558237e33"
+      },
+      "https://feeeye.com/zh/tools/usdt-withdrawal-fees": {
+        "path": "zh/tools/usdt-withdrawal-fees.html",
+        "sha256": "0bd347bef97d36525acb0ebd3b581495eca7eea3db6b2d8b4d76b5d28809842b"
+      },
+      "https://feeeye.com/zh/tr/exchanges": {
+        "path": "zh/tr/exchanges.html",
+        "sha256": "63580e58bd2f59e9787ad962cb0f7c0b99e521e6d6c7b44633cc877931aa3258"
+      },
+      "https://feeeye.com/zh/vn/exchanges": {
+        "path": "zh/vn/exchanges.html",
+        "sha256": "547c2729a02c765217781eb28edd54ce82d2923f84e57ad7c5f76c95be24a11b"
+      },
+      "https://feeeye.com/zh/where-to-buy/": {
+        "path": "zh/where-to-buy/index.html",
+        "sha256": "ccf609832c6480f0cfb59e031830099342846822def7c9ae4d5546c967bdd4d7"
+      },
+      "https://feeeye.com/zh/where-to-buy/a7a5": {
+        "path": "zh/where-to-buy/a7a5.html",
+        "sha256": "277584c7f9b0967a01dc77c0a2714e20b439d1a98e34558fdf4f139aca974c21"
+      },
+      "https://feeeye.com/zh/where-to-buy/aave": {
+        "path": "zh/where-to-buy/aave.html",
+        "sha256": "438f142f13ee32ecb9c8837849daf642ea3d01b624701351670777fe2c90eeb2"
+      },
+      "https://feeeye.com/zh/where-to-buy/ada": {
+        "path": "zh/where-to-buy/ada.html",
+        "sha256": "07a6173c294d40bc3050ad184a524e6a480e26dae36676252f6e4414ecdf88ba"
+      },
+      "https://feeeye.com/zh/where-to-buy/aero": {
+        "path": "zh/where-to-buy/aero.html",
+        "sha256": "6166d26307aa988f3fd68e0180d4ab1891abc10674a7ba5e98e5373a0321b583"
+      },
+      "https://feeeye.com/zh/where-to-buy/algo": {
+        "path": "zh/where-to-buy/algo.html",
+        "sha256": "2262b6cf51f28f12a8f9323ddc67a3e0773c0c4f7b902136a192820bbd454e98"
+      },
+      "https://feeeye.com/zh/where-to-buy/apepe": {
+        "path": "zh/where-to-buy/apepe.html",
+        "sha256": "e029d77f94b9ce02166abf94ef63577820855f1d985f224f20522187fc0faefc"
+      },
+      "https://feeeye.com/zh/where-to-buy/apt": {
+        "path": "zh/where-to-buy/apt.html",
+        "sha256": "bed20ada6d3778b344f9965258eaf193ddaee5797d6d50b29a75775ac9c5cb1a"
+      },
+      "https://feeeye.com/zh/where-to-buy/apxusd": {
+        "path": "zh/where-to-buy/apxusd.html",
+        "sha256": "1e65a0f575740fa1c66570e5625f8e4c2ab7affcdea36bb7311c24f2b2d3aa64"
+      },
+      "https://feeeye.com/zh/where-to-buy/arb": {
+        "path": "zh/where-to-buy/arb.html",
+        "sha256": "0401847451b6a6eff7934f1a21c4462d4a640e80059d8e71b568eaabf9f72968"
+      },
+      "https://feeeye.com/zh/where-to-buy/aster": {
+        "path": "zh/where-to-buy/aster.html",
+        "sha256": "b11e156deb2f5a92cb43e0b853095af004929dbe2243acb045f92a50ea58bc9d"
+      },
+      "https://feeeye.com/zh/where-to-buy/atom": {
+        "path": "zh/where-to-buy/atom.html",
+        "sha256": "8cf26af52ab289ff70dc330abb3dd166a134db64b11bd104d4facf58e165f8bb"
+      },
+      "https://feeeye.com/zh/where-to-buy/avax": {
+        "path": "zh/where-to-buy/avax.html",
+        "sha256": "3dfe51040076fc168709ebc9ebc9d60de80128037ceb2e2d7bf7a82c88a4db0a"
+      },
+      "https://feeeye.com/zh/where-to-buy/bch": {
+        "path": "zh/where-to-buy/bch.html",
+        "sha256": "7a8d22fc3e7e9f2554d7c4835ccd2428d6cd122613a4faabaa5363610214d940"
+      },
+      "https://feeeye.com/zh/where-to-buy/bdx": {
+        "path": "zh/where-to-buy/bdx.html",
+        "sha256": "a9294ddabb7f1b174b7e3306fa277b0662a2c7140869c02c27ff18d216e20715"
+      },
+      "https://feeeye.com/zh/where-to-buy/beam": {
+        "path": "zh/where-to-buy/beam.html",
+        "sha256": "07e81554dabc5950fe5064aa227f3f94a8e810ce2302bd91ddb018e4435f883c"
+      },
+      "https://feeeye.com/zh/where-to-buy/bgb": {
+        "path": "zh/where-to-buy/bgb.html",
+        "sha256": "b4b96e32f3ebdc3176fb203301989163a7d731615e71f27cee7612cdeb41e147"
+      },
+      "https://feeeye.com/zh/where-to-buy/bnb": {
+        "path": "zh/where-to-buy/bnb.html",
+        "sha256": "eb43657a8620f4eb23cff87c101aaff0c5300c70b39c3b37f15628ad08a26d81"
+      },
+      "https://feeeye.com/zh/where-to-buy/bonk": {
+        "path": "zh/where-to-buy/bonk.html",
+        "sha256": "39ee78001ed771c826f15854ba6ceb69a30d439370c08284ce082084c3790fdb"
+      },
+      "https://feeeye.com/zh/where-to-buy/bsv": {
+        "path": "zh/where-to-buy/bsv.html",
+        "sha256": "b9bda6abbbd1cee7e14ef96d928d140aca4361a63a55751d27f7dd636ab26dc6"
+      },
+      "https://feeeye.com/zh/where-to-buy/btc": {
+        "path": "zh/where-to-buy/btc.html",
+        "sha256": "45ebfb7f6e9cf8eb2d000938997cb4bfa655c5a3fdf63c8bafc561a51165bdab"
+      },
+      "https://feeeye.com/zh/where-to-buy/btse": {
+        "path": "zh/where-to-buy/btse.html",
+        "sha256": "a75672193693673ec0527db86fb287a9a27ff6317c6e6f9691b9f23d12296e66"
+      },
+      "https://feeeye.com/zh/where-to-buy/btt": {
+        "path": "zh/where-to-buy/btt.html",
+        "sha256": "50886c69a5eada7f6073992396e881ae9bacaa325fd782b1a5d44b04eb1b1661"
+      },
+      "https://feeeye.com/zh/where-to-buy/btw": {
+        "path": "zh/where-to-buy/btw.html",
+        "sha256": "cc0cd3de9b5d53f1256ac25a27d9f3baf56838e1e69ff12a889e0ba3ebf2b05c"
+      },
+      "https://feeeye.com/zh/where-to-buy/cake": {
+        "path": "zh/where-to-buy/cake.html",
+        "sha256": "b4c7a9370bc236d9e6d5d9df7e46ff131f0e4acaa2e71bb10ab03c2eb2fea645"
+      },
+      "https://feeeye.com/zh/where-to-buy/cc": {
+        "path": "zh/where-to-buy/cc.html",
+        "sha256": "a3633b590783d748740cc263de97a41c6d650b817e310272bf6ad1f50bcf12ed"
+      },
+      "https://feeeye.com/zh/where-to-buy/cro": {
+        "path": "zh/where-to-buy/cro.html",
+        "sha256": "252a2297c02fa6c31a28183fb605e86931193b741ed6c449852851d000b511a8"
+      },
+      "https://feeeye.com/zh/where-to-buy/crv": {
+        "path": "zh/where-to-buy/crv.html",
+        "sha256": "b3e62106ba1680c3cdbbc80211d1e796fa1f9c3c716bd445be6eb79775a51984"
+      },
+      "https://feeeye.com/zh/where-to-buy/dash": {
+        "path": "zh/where-to-buy/dash.html",
+        "sha256": "19bc19c447b2101bd32883a033069f0f638fc502cfffed5bd26a8c0d4d22480e"
+      },
+      "https://feeeye.com/zh/where-to-buy/doge": {
+        "path": "zh/where-to-buy/doge.html",
+        "sha256": "727f1d7e6d9a81021e334912643a07f2e3efef57a5533b539c72532872f07b03"
+      },
+      "https://feeeye.com/zh/where-to-buy/dot": {
+        "path": "zh/where-to-buy/dot.html",
+        "sha256": "2a17e2412d06647b62364fdb6ce748b90a24a251eee9a1d13382f0963659afb2"
+      },
+      "https://feeeye.com/zh/where-to-buy/drv": {
+        "path": "zh/where-to-buy/drv.html",
+        "sha256": "bb0b2eb62106c631f4c040578ca8767f19f91643a6975fc1f8a7298576fc0cba"
+      },
+      "https://feeeye.com/zh/where-to-buy/ena": {
+        "path": "zh/where-to-buy/ena.html",
+        "sha256": "ae88de445398055bdb4370604fe6cea1a5ebf0a33d1eea709842bf7ca3d1abbe"
+      },
+      "https://feeeye.com/zh/where-to-buy/etc": {
+        "path": "zh/where-to-buy/etc.html",
+        "sha256": "cfe535f56cf7c32a5dc800d63d0154c8a626c72045e53b15458a3d78c36c5f56"
+      },
+      "https://feeeye.com/zh/where-to-buy/eth": {
+        "path": "zh/where-to-buy/eth.html",
+        "sha256": "ea64952ea89053a57aca127e5911ed084326a6b4681e3971d824d01a541b2235"
+      },
+      "https://feeeye.com/zh/where-to-buy/ethfi": {
+        "path": "zh/where-to-buy/ethfi.html",
+        "sha256": "fa1dd962b7e9e74ae2c8038805b93667422aaf51f36c3d967b15aeecbed00456"
+      },
+      "https://feeeye.com/zh/where-to-buy/fet": {
+        "path": "zh/where-to-buy/fet.html",
+        "sha256": "b550d47b48e6a700d841763549f938412449fd9c540910fbe26d2f7f7f95119a"
+      },
+      "https://feeeye.com/zh/where-to-buy/ff": {
+        "path": "zh/where-to-buy/ff.html",
+        "sha256": "dbbd78a84c3e97c21eb0570a5bfc5284daf0e9bbf2e92d71834351a6b482d41e"
+      },
+      "https://feeeye.com/zh/where-to-buy/fil": {
+        "path": "zh/where-to-buy/fil.html",
+        "sha256": "aafa5fc8abbdcf29b3ba2b7875d6299839289f7203c845750dd24268f714d6e3"
+      },
+      "https://feeeye.com/zh/where-to-buy/floki": {
+        "path": "zh/where-to-buy/floki.html",
+        "sha256": "cc9cd0f13322856f396c4e297dc6a177b67366362d5da39cb71ca164e3d5386f"
+      },
+      "https://feeeye.com/zh/where-to-buy/flr": {
+        "path": "zh/where-to-buy/flr.html",
+        "sha256": "13a69f0f09c6c32d50b1106dba4fb8649a00a1afa21acef85dbd80785b10d4ec"
+      },
+      "https://feeeye.com/zh/where-to-buy/gno": {
+        "path": "zh/where-to-buy/gno.html",
+        "sha256": "57ce6983abeaf7f82865aaaef2eb43c368fe0ca1cbb74fa1a59468c9c092aa92"
+      },
+      "https://feeeye.com/zh/where-to-buy/gram": {
+        "path": "zh/where-to-buy/gram.html",
+        "sha256": "f516e4a517b204432d2c9f19cdbb89af3e8b2b54c57da649db24c96ea845ca46"
+      },
+      "https://feeeye.com/zh/where-to-buy/gt": {
+        "path": "zh/where-to-buy/gt.html",
+        "sha256": "27f1a264fde7aa713a3bafd6d19c7d59c77e7b6104f54ee1d46927d29d2af30e"
+      },
+      "https://feeeye.com/zh/where-to-buy/hash": {
+        "path": "zh/where-to-buy/hash.html",
+        "sha256": "e37bbef4c3bc29a85971b64c5aa2ca48856074e329deaab3470f6f821d9ce2c4"
+      },
+      "https://feeeye.com/zh/where-to-buy/hbar": {
+        "path": "zh/where-to-buy/hbar.html",
+        "sha256": "008c59a6844c8aa0204898324f7c1b61fcd63e72e3340dfb8fce4f1f96e4b8f8"
+      },
+      "https://feeeye.com/zh/where-to-buy/htx": {
+        "path": "zh/where-to-buy/htx.html",
+        "sha256": "dfd16a59f8b93bf9ba83ad4dd54e6f021d6d0e6a9fbfd35a951aab62968e24ab"
+      },
+      "https://feeeye.com/zh/where-to-buy/hype": {
+        "path": "zh/where-to-buy/hype.html",
+        "sha256": "1787fdd2f1bf7a4f4d528197cdcf45310577188c8a663a471d66ed0365c8a72a"
+      },
+      "https://feeeye.com/zh/where-to-buy/icp": {
+        "path": "zh/where-to-buy/icp.html",
+        "sha256": "30f946312b09677d496132220075c93cef02708f3a8e48d0789a797141e13e6e"
+      },
+      "https://feeeye.com/zh/where-to-buy/inj": {
+        "path": "zh/where-to-buy/inj.html",
+        "sha256": "e3ecb2a367a3e0812de93b159fb479cb9146f3cd4c4b00c67eff282bfe5bfc78"
+      },
+      "https://feeeye.com/zh/where-to-buy/jst": {
+        "path": "zh/where-to-buy/jst.html",
+        "sha256": "b02490650dac8cc89f0588ef0f185ee616bc1046feb9af3b9e986ae67153f734"
+      },
+      "https://feeeye.com/zh/where-to-buy/jup": {
+        "path": "zh/where-to-buy/jup.html",
+        "sha256": "e20979dcfc94bc2d4406b0d8461d337b28afc9943c28a734491bd5d2aa1b8498"
+      },
+      "https://feeeye.com/zh/where-to-buy/kas": {
+        "path": "zh/where-to-buy/kas.html",
+        "sha256": "79bc72a9364a9f67abe8fc1db975251e30f997f50ec73e92f8f7e7da4b061830"
+      },
+      "https://feeeye.com/zh/where-to-buy/kau": {
+        "path": "zh/where-to-buy/kau.html",
+        "sha256": "031d4a43480524881635b2ae3b044a0d008a86907dd4cdd2208030c6f3008ccd"
+      },
+      "https://feeeye.com/zh/where-to-buy/kcs": {
+        "path": "zh/where-to-buy/kcs.html",
+        "sha256": "08c2f2b60de63c253b4fc2e102146c080f84fbedcbd0f82979c3b5c5846cba3d"
+      },
+      "https://feeeye.com/zh/where-to-buy/kite": {
+        "path": "zh/where-to-buy/kite.html",
+        "sha256": "bfaa3e4bdd0210c5bcff7f5cee354a7b1fee7f1b47ef2937df22c5d58d966a72"
+      },
+      "https://feeeye.com/zh/where-to-buy/leo": {
+        "path": "zh/where-to-buy/leo.html",
+        "sha256": "44e3e57f737a88cfbdc25012efadaea1c12a62134ec34ea58a356db6fc7163c1"
+      },
+      "https://feeeye.com/zh/where-to-buy/link": {
+        "path": "zh/where-to-buy/link.html",
+        "sha256": "d4404616042ef7c297d7c6bb41b5371978f8ea05b3ae6390f38777ee3d878a86"
+      },
+      "https://feeeye.com/zh/where-to-buy/lit": {
+        "path": "zh/where-to-buy/lit.html",
+        "sha256": "fdb3ed10b85f90b92e263a20ed84ba3232617147d3c83927ef540cc2133c018c"
+      },
+      "https://feeeye.com/zh/where-to-buy/ltc": {
+        "path": "zh/where-to-buy/ltc.html",
+        "sha256": "83d135e62b3b636183aa6f5341daa923a003a7a5aa1c2e003c4eaf66836bce6a"
+      },
+      "https://feeeye.com/zh/where-to-buy/lunc": {
+        "path": "zh/where-to-buy/lunc.html",
+        "sha256": "1330fe3a98d7a1956d76d23a274314d7a49be23527b3d48c85279f685c211b72"
+      },
+      "https://feeeye.com/zh/where-to-buy/m": {
+        "path": "zh/where-to-buy/m.html",
+        "sha256": "b9a67c182a5e092dea2e91b860d8086552e5af6d09633f254431c99d05210616"
+      },
+      "https://feeeye.com/zh/where-to-buy/mglo": {
+        "path": "zh/where-to-buy/mglo.html",
+        "sha256": "cad20fdc6b8dd58957653b0d7aa9c21c393b1beaffc4893f40df8903fb5196ba"
+      },
+      "https://feeeye.com/zh/where-to-buy/mnt": {
+        "path": "zh/where-to-buy/mnt.html",
+        "sha256": "407e932f53eb4d1070f8c72fe3d44949722d67d555575997fcf2e92162a50009"
+      },
+      "https://feeeye.com/zh/where-to-buy/mon": {
+        "path": "zh/where-to-buy/mon.html",
+        "sha256": "af5ee9eb3134bd37684e5428517fd3c986ce8d4f34ea0bda4aa082a200c793c2"
+      },
+      "https://feeeye.com/zh/where-to-buy/morpho": {
+        "path": "zh/where-to-buy/morpho.html",
+        "sha256": "0ea031f0382b18ed30f35ff97b2c99fbe603da417865d87d4422cc50584fea68"
+      },
+      "https://feeeye.com/zh/where-to-buy/near": {
+        "path": "zh/where-to-buy/near.html",
+        "sha256": "6b48b8bfdaa678988c7f0e2983e10c54ebf8b0ebbaa53f2b3f79501674fdb879"
+      },
+      "https://feeeye.com/zh/where-to-buy/nexo": {
+        "path": "zh/where-to-buy/nexo.html",
+        "sha256": "1992ee2a3a63d8a6f5274ee30d1780a46e37e349630127ed20637012c56fe94e"
+      },
+      "https://feeeye.com/zh/where-to-buy/night": {
+        "path": "zh/where-to-buy/night.html",
+        "sha256": "b10d83b8c7f670b7aa57d52669417f869ac2d4d1893064149d66e7eeffc76dcb"
+      },
+      "https://feeeye.com/zh/where-to-buy/ohm": {
+        "path": "zh/where-to-buy/ohm.html",
+        "sha256": "b759e1c67468409e0ade9f1f791c7a05822cc0eef206a9665cc35641ef173b5b"
+      },
+      "https://feeeye.com/zh/where-to-buy/okb": {
+        "path": "zh/where-to-buy/okb.html",
+        "sha256": "23faaeb0121722b5612a1845965f651d110fa7a068ee2b8ae88ef7b4af675c8f"
+      },
+      "https://feeeye.com/zh/where-to-buy/ondo": {
+        "path": "zh/where-to-buy/ondo.html",
+        "sha256": "8f094df49a59e844c05e7a5f3c04bd2c1e4b736acc879eebaad44df21936eeb9"
+      },
+      "https://feeeye.com/zh/where-to-buy/op": {
+        "path": "zh/where-to-buy/op.html",
+        "sha256": "b4ca1338d7573bab5b9490bb4bd96b7dac47edadd08df2b812e8ff7bf7c77322"
+      },
+      "https://feeeye.com/zh/where-to-buy/ozo": {
+        "path": "zh/where-to-buy/ozo.html",
+        "sha256": "5c9e080eca1487a10332fadd1879412ad9a032e8cf0c4a05dbfb52691352d35b"
+      },
+      "https://feeeye.com/zh/where-to-buy/paxg": {
+        "path": "zh/where-to-buy/paxg.html",
+        "sha256": "1741e85f5f13d2f4b01fc2db9c64f31057587408332ceb17c8c818a2ea9e7d1f"
+      },
+      "https://feeeye.com/zh/where-to-buy/pc0000031": {
+        "path": "zh/where-to-buy/pc0000031.html",
+        "sha256": "dfa5b31095259068f4373b7f0581b9fdf4295ac97412e2a0483a35cd7183f529"
+      },
+      "https://feeeye.com/zh/where-to-buy/pearl": {
+        "path": "zh/where-to-buy/pearl.html",
+        "sha256": "239a7e8fa5a1fee645d08b1a3469132b18c887c212325366dfe08d3f700a3e10"
+      },
+      "https://feeeye.com/zh/where-to-buy/pendle": {
+        "path": "zh/where-to-buy/pendle.html",
+        "sha256": "e52a1a1640d476b1e26ba934a6c8cb608b1d4d081a9e003ddcf622b06db44d5b"
+      },
+      "https://feeeye.com/zh/where-to-buy/pengu": {
+        "path": "zh/where-to-buy/pengu.html",
+        "sha256": "3a3b6f4b11432f0bd1ff9c4a1e20ca918b8a9a699c9af2e6dc7e7837161f9115"
+      },
+      "https://feeeye.com/zh/where-to-buy/pepe": {
+        "path": "zh/where-to-buy/pepe.html",
+        "sha256": "856490467b8d4bee99bba181215dbbc76892b9bb098298e3d1b677a373e0b348"
+      },
+      "https://feeeye.com/zh/where-to-buy/pi": {
+        "path": "zh/where-to-buy/pi.html",
+        "sha256": "df618cb94937a579b1c5a77c6553bcb79eb48de2d5337daa265fd87e50c18e2c"
+      },
+      "https://feeeye.com/zh/where-to-buy/pieverse": {
+        "path": "zh/where-to-buy/pieverse.html",
+        "sha256": "4c02e0d5cba7578e505cd8580c8943aecf3cd0d61a1aa089602e9af80360da1f"
+      },
+      "https://feeeye.com/zh/where-to-buy/pol": {
+        "path": "zh/where-to-buy/pol.html",
+        "sha256": "f9d33f4fb5dd78c99d9210d55a13cdc6832c11241c7eedb944dd5bc4c8aa534e"
+      },
+      "https://feeeye.com/zh/where-to-buy/power": {
+        "path": "zh/where-to-buy/power.html",
+        "sha256": "19bac3e4ffc091071d1f628c9c0ee2f8b01fb0513bbd6c1b04d2b1b048972fef"
+      },
+      "https://feeeye.com/zh/where-to-buy/pump": {
+        "path": "zh/where-to-buy/pump.html",
+        "sha256": "9ec03d3ce8d4e7e2dc89d97c87333210b025e32be2ef26ea0c4a6d2fab94e6de"
+      },
+      "https://feeeye.com/zh/where-to-buy/pyth": {
+        "path": "zh/where-to-buy/pyth.html",
+        "sha256": "b56b60521bea73f8f062d7a6d5811fc469a2ab5e610ad26bec9a559fc4b9142f"
+      },
+      "https://feeeye.com/zh/where-to-buy/qnt": {
+        "path": "zh/where-to-buy/qnt.html",
+        "sha256": "7ec424cecff6c6e0d858e5ae41826b49bfa726dc2ab29e5f44eb062de1e23d98"
+      },
+      "https://feeeye.com/zh/where-to-buy/qtc": {
+        "path": "zh/where-to-buy/qtc.html",
+        "sha256": "c28607a96e7cfb274dea2b8be7382a68da08ef1272e7d8bb7dbe35c5b5c8d63c"
+      },
+      "https://feeeye.com/zh/where-to-buy/rain": {
+        "path": "zh/where-to-buy/rain.html",
+        "sha256": "f4f728ec478bbff3992333caa8800fbe4b80f6813eaa5ac3077c522c62269757"
+      },
+      "https://feeeye.com/zh/where-to-buy/ray": {
+        "path": "zh/where-to-buy/ray.html",
+        "sha256": "774f2b875eae0d75642d4f50a59ec3b969267fcd6afe38a96aeede00a810a745"
+      },
+      "https://feeeye.com/zh/where-to-buy/render": {
+        "path": "zh/where-to-buy/render.html",
+        "sha256": "1665c936558d20410d9e1a6a59fb5b7a213bf04a18fa82ecf8f614eae7966618"
+      },
+      "https://feeeye.com/zh/where-to-buy/reusd": {
+        "path": "zh/where-to-buy/reusd.html",
+        "sha256": "8e620e2513bf630469c192231bcce0b1b90d86dbd5caa262e14c1d5042bfa347"
+      },
+      "https://feeeye.com/zh/where-to-buy/sei": {
+        "path": "zh/where-to-buy/sei.html",
+        "sha256": "697ac2653cac5bb60a1dfa4648ed2a98eb731fbafd867d1749df4c023b4d5edf"
+      },
+      "https://feeeye.com/zh/where-to-buy/shib": {
+        "path": "zh/where-to-buy/shib.html",
+        "sha256": "dc790541c7d5e4cf61eecb232ec98f653e4237e91318634b497afbe116288914"
+      },
+      "https://feeeye.com/zh/where-to-buy/sky": {
+        "path": "zh/where-to-buy/sky.html",
+        "sha256": "9f00e13f77b08a7b34a8ecc203e8ff199a9439bd83c3e78397295f97f0c8a909"
+      },
+      "https://feeeye.com/zh/where-to-buy/sofid": {
+        "path": "zh/where-to-buy/sofid.html",
+        "sha256": "94e567c721b77883221cb488b00abade39ebe0c734cee8af55927440976ea070"
+      },
+      "https://feeeye.com/zh/where-to-buy/sol": {
+        "path": "zh/where-to-buy/sol.html",
+        "sha256": "c99a6e60486dfded3f4ffbef0ed07a0b70c0d58d8b9051c6247ffb5c7742a335"
+      },
+      "https://feeeye.com/zh/where-to-buy/spx": {
+        "path": "zh/where-to-buy/spx.html",
+        "sha256": "e3d0f27be9596a7df7f75d3d9b9216151356beae4ef289fd15da0e8ed47c9d96"
+      },
+      "https://feeeye.com/zh/where-to-buy/stable": {
+        "path": "zh/where-to-buy/stable.html",
+        "sha256": "abc3de8013c5baae4a1c8ae910342f4e16a89b77ce2f1bc866f443b1805d61ff"
+      },
+      "https://feeeye.com/zh/where-to-buy/strk": {
+        "path": "zh/where-to-buy/strk.html",
+        "sha256": "eb062768f00d6e784830621f4475ed8c6d4e938cf75893513333fd806296cde0"
+      },
+      "https://feeeye.com/zh/where-to-buy/stx": {
+        "path": "zh/where-to-buy/stx.html",
+        "sha256": "8f07ce9d97cdaf6124156585417a7ef99919b3dad5d14fbdee715e15e24c5f7a"
+      },
+      "https://feeeye.com/zh/where-to-buy/sui": {
+        "path": "zh/where-to-buy/sui.html",
+        "sha256": "641feaae97d149c472197fe0939fd3f730c1a87b9beeab147d91af574d58afe9"
+      },
+      "https://feeeye.com/zh/where-to-buy/sun": {
+        "path": "zh/where-to-buy/sun.html",
+        "sha256": "a0f5aaf739b111a47c9d69e4e12194b0e9f94a92d5bcbe595264acd50071b42e"
+      },
+      "https://feeeye.com/zh/where-to-buy/tao": {
+        "path": "zh/where-to-buy/tao.html",
+        "sha256": "a297e2f6d24016c62cdaa9e776007a94882671cf0e0a5e3796f45c1e82e97052"
+      },
+      "https://feeeye.com/zh/where-to-buy/tia": {
+        "path": "zh/where-to-buy/tia.html",
+        "sha256": "2a19d0217110c99825caed740bebb5b861e69f612bd5fedd7751f6714c6e6050"
+      },
+      "https://feeeye.com/zh/where-to-buy/trump": {
+        "path": "zh/where-to-buy/trump.html",
+        "sha256": "bc00cd388db0ecc8baad76318a73ce77366d275bd08f52fe293f71650348eba8"
+      },
+      "https://feeeye.com/zh/where-to-buy/trx": {
+        "path": "zh/where-to-buy/trx.html",
+        "sha256": "4439f53818dc341ce5861a8416b4dad5fa3c2e04ba35150e20876b54d05558f8"
+      },
+      "https://feeeye.com/zh/where-to-buy/ub": {
+        "path": "zh/where-to-buy/ub.html",
+        "sha256": "66b7a325a241276bb7ac7079593e341741835daa89f3b2705940a9288d799232"
+      },
+      "https://feeeye.com/zh/where-to-buy/uni": {
+        "path": "zh/where-to-buy/uni.html",
+        "sha256": "50eab481c850543261c978d30bbf1a4208debb671212180c81cd9d8323fa8929"
+      },
+      "https://feeeye.com/zh/where-to-buy/usx": {
+        "path": "zh/where-to-buy/usx.html",
+        "sha256": "e6285121293a4c21c4694071c81653962dac6c5b4ba6db2f05ee6152b0c538e7"
+      },
+      "https://feeeye.com/zh/where-to-buy/usyc": {
+        "path": "zh/where-to-buy/usyc.html",
+        "sha256": "ba02d85e58c027935a154600ff9381fa20a96fd4f0933441de1371dc55bb3839"
+      },
+      "https://feeeye.com/zh/where-to-buy/vet": {
+        "path": "zh/where-to-buy/vet.html",
+        "sha256": "a4c16bdcd61b2c18615c5e93bccb0857253687a1f0dfa1b69bfac919620ac798"
+      },
+      "https://feeeye.com/zh/where-to-buy/vvv": {
+        "path": "zh/where-to-buy/vvv.html",
+        "sha256": "f4148c28603f8e0156f57bde89922ddce1324d259c70742f2441d1665278e7f6"
+      },
+      "https://feeeye.com/zh/where-to-buy/wbt": {
+        "path": "zh/where-to-buy/wbt.html",
+        "sha256": "ac67a10658454a3b4bda82a957b0d596325716f88405a3f44d69e909ccc1dec9"
+      },
+      "https://feeeye.com/zh/where-to-buy/wif": {
+        "path": "zh/where-to-buy/wif.html",
+        "sha256": "515c160f0825df755af7702ce8672358f01053ab4ff4838ab6488c031a6c378f"
+      },
+      "https://feeeye.com/zh/where-to-buy/wld": {
+        "path": "zh/where-to-buy/wld.html",
+        "sha256": "e20b39605565565ae22ef082ca4eaca6ab9d92a38cca7ee14711b34e2f0b1145"
+      },
+      "https://feeeye.com/zh/where-to-buy/wlfi": {
+        "path": "zh/where-to-buy/wlfi.html",
+        "sha256": "d31a584adc33f071e8d857ff505e24022071544ed9454786753d5c9aa11a7ba2"
+      },
+      "https://feeeye.com/zh/where-to-buy/xaut": {
+        "path": "zh/where-to-buy/xaut.html",
+        "sha256": "350278f6c6622852dbfb090c51b8b1c925e2f411b853bbf9dc6b4697409a9185"
+      },
+      "https://feeeye.com/zh/where-to-buy/xdc": {
+        "path": "zh/where-to-buy/xdc.html",
+        "sha256": "7eb5ccb69a893b8e7fb911d3c36e2e72bef56e7067909f1ca49ff2e12339be30"
+      },
+      "https://feeeye.com/zh/where-to-buy/xlm": {
+        "path": "zh/where-to-buy/xlm.html",
+        "sha256": "3e60a5020e17aa481860d13dc3cf0dea0e243acfae5fc7af0d706dcedc3555a8"
+      },
+      "https://feeeye.com/zh/where-to-buy/xmr": {
+        "path": "zh/where-to-buy/xmr.html",
+        "sha256": "39bf75a92cf492ccf00381196a6e3e2f7ad9e464f2bba688d15b766b2c714bab"
+      },
+      "https://feeeye.com/zh/where-to-buy/xrp": {
+        "path": "zh/where-to-buy/xrp.html",
+        "sha256": "7dbbf415d2731ee1171b95c1d3699176ab3e90adda4d677317ee8dfb367df795"
+      },
+      "https://feeeye.com/zh/where-to-buy/xtz": {
+        "path": "zh/where-to-buy/xtz.html",
+        "sha256": "271c9c067c0695e4f876d3dc3a970852f1152639da2f5edf8103c3874b0b5dce"
+      },
+      "https://feeeye.com/zh/where-to-buy/zec": {
+        "path": "zh/where-to-buy/zec.html",
+        "sha256": "bc02e3e4dbdd2dd4dc0580556e68b15971b04653c02bb585f0d5da2edc4f0c4f"
+      },
+      "https://feeeye.com/zh/where-to-buy/zro": {
+        "path": "zh/where-to-buy/zro.html",
+        "sha256": "4af3455126c9a583f91bb40a8783a29982e79c7d99cfdfa86e07d5356b5ede8b"
+      },
+      "https://feeeye.com/zh/za/exchanges": {
+        "path": "zh/za/exchanges.html",
+        "sha256": "b7b4ad6b79f6abe6ea9a559abb95010ce91ccc8d9452a1a1c49ae46f1221fe1b"
+      }
+    },
+    "manifest_hash": "d2f5d0da55ae0b6ea7139b15da9795de792b4ace71cea1836c125322afa28962"
+  }
+}
