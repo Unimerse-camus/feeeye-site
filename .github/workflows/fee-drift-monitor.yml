@@ -7,8 +7,13 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+  pull-requests: write
   issues: write
+
+concurrency:
+  group: fee-drift-monitor
+  cancel-in-progress: false
 
 jobs:
   check-withdrawal-fees:
@@ -22,20 +27,56 @@ jobs:
         with:
           node-version: '24'
 
-      - name: Run USDT withdrawal fee drift check
-        run: node build/ops/check_withdrawal_fees.mjs --report-file fee-drift-report.md --write-json fee-drift-report.json
+      - name: Run USDT withdrawal fee drift check & apply safe updates
+        run: node build/ops/check_withdrawal_fees.mjs --apply --report-file fee-drift-report.md --write-json fee-drift-report.json
 
       - name: Publish report to step summary
         run: cat fee-drift-report.md >> "$GITHUB_STEP_SUMMARY"
 
-      - name: Open or update GitHub Issue when fee drift is detected
+      - name: Open or update auto-sync PR when fees updated
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          DRIFT_COUNT=$(node -e "const r = JSON.parse(require('fs').readFileSync('fee-drift-report.json','utf8')); console.log((r.drifts || []).length);")
-          echo "Detected drifts: $DRIFT_COUNT"
-          if [ "$DRIFT_COUNT" -eq 0 ]; then
-            echo "No actionable fee drift detected."
+          if git diff --quiet data/exchanges.js; then
+            echo "No safe fee updates applied to data/exchanges.js."
+            exit 0
+          fi
+
+          # Strict safety gate before opening PR
+          node build/audit_exchange_data.mjs
+          node build/test_exchange_quotes.mjs
+
+          TODAY=$(date -u +%Y-%m-%d)
+          BRANCH="auto/sync-withdrawal-fees"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin "refs/heads/${BRANCH}:refs/remotes/origin/${BRANCH}" || true
+          git switch -c "$BRANCH"
+          git add data/exchanges.js
+          git commit -m "chore(data): auto-sync live USDT withdrawal fees ($TODAY)"
+          git push --force-with-lease origin "$BRANCH"
+
+          if gh pr list --head "$BRANCH" --state open --json number --jq 'length' | grep -qv '^0$'; then
+            gh pr edit "$BRANCH" \
+              --title "chore(data): auto-sync live USDT withdrawal fees ($TODAY)" \
+              --body-file fee-drift-report.md
+          else
+            gh pr create \
+              --base main \
+              --head "$BRANCH" \
+              --title "chore(data): auto-sync live USDT withdrawal fees ($TODAY)" \
+              --body-file fee-drift-report.md
+          fi
+
+      - name: Open or update GitHub Issue for remaining manual-review drifts
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          REMAINING_COUNT=$(node -e "const r = JSON.parse(require('fs').readFileSync('fee-drift-report.json','utf8')); console.log((r.remaining_drifts || []).length);")
+          echo "Remaining manual-review drifts: $REMAINING_COUNT"
+          if [ "$REMAINING_COUNT" -eq 0 ]; then
+            echo "No remaining manual-review drifts."
             exit 0
           fi
 
@@ -45,10 +86,10 @@ jobs:
 
           if [ -n "$EXISTING" ]; then
             gh issue comment "$EXISTING" --body-file fee-drift-report.md
-            gh issue edit "$EXISTING" --title "[Fee Drift] USDT withdrawal fees changed ($TODAY)"
+            gh issue edit "$EXISTING" --title "[Fee Drift] Manual review needed ($TODAY)"
           else
             gh issue create \
-              --title "[Fee Drift] USDT withdrawal fees changed ($TODAY)" \
+              --title "[Fee Drift] Manual review needed ($TODAY)" \
               --label fee-drift \
               --body-file fee-drift-report.md
           fi
