@@ -20,7 +20,7 @@ window.EXCHANGES = {
     "affiliate_link": "https://www.kucoin.com/r/af/HODL100",
     "spot":      { "maker": 0.0010, "taker": 0.0010 },
     "futures":   { "maker": 0.0002, "taker": 0.0006 },
-    "withdrawal_fees": { "Base": {"amount":0.6,"model":"dynamic_snapshot"}, "Polygon": {"amount":0.8,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":1.0,"model":"dynamic_snapshot"}, "Optimism": {"amount":1.0,"model":"dynamic_snapshot"}, "BSC": {"amount":1.0,"model":"dynamic_snapshot"}, "SOL": {"amount":1.5,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.99,"model":"dynamic_snapshot"}, "ERC20": {"amount":5.5,"model":"dynamic_snapshot"}, "TON": {"amount":0.5,"model":"dynamic_snapshot"}, "NEAR": {"amount":0.5,"model":"dynamic_snapshot"}, "PLASMA": {"amount":0.4,"model":"dynamic_snapshot"} },
+    "withdrawal_fees": { "Base": {"amount":0.6,"model":"dynamic_snapshot"}, "Polygon": {"amount":0.8,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":1.0,"model":"dynamic_snapshot"}, "Optimism": {"amount":1.0,"model":"dynamic_snapshot"}, "BSC": {"amount":1.0,"model":"dynamic_snapshot"}, "SOL": {"amount":1.5,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.99,"model":"dynamic_snapshot"}, "ERC20": {"amount":5.5,"model":"dynamic_snapshot"}, "TON": {"amount":0.5,"model":"dynamic_snapshot"}, "NEAR": {"amount":0.5,"model":"dynamic_snapshot"}, "PLASMA": {"amount":0.02,"model":"dynamic_snapshot"} },
     "withdrawal_note": "TRC20≈1.99; ERC20 动态 ≈5.5 (另含浮动说明); Base≈0.6; 最便宜 PLASMA≈0.4",
     "deposit_methods": [
       { "m": "Bank transfer", "fee": 0, "fee_max": 0.015, "note": "0-1.5% via partners" },
@@ -33,7 +33,7 @@ window.EXCHANGES = {
     "has_copy_trading": true,
     "new_user_note": "KuCoin base spot 0.10% (20% off with KCS). USDT-TRC20 withdraw 1.5 USDT. EU onboarding paused (Feb 2026); US banned (Mar 2026).",
     "source": "https://www.kucoin.com/vip/level + cexorer.com/kucoin/usdt",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-07",
     "evidence": {
       "trading_fees": {"url":"https://www.kucoin.com/vip/level","checked_at":"2026-08-27"},
       "withdrawal_fees": {"url":"https://www.kucoin.com/assets/withdraw/USDT","checked_at":"2026-08-20","access":"live_quote"},
@@ -53,7 +53,7 @@ window.EXCHANGES = {
     "affiliate_rate": { "spot": 0.20, "futures": 0.10 },
     "spot":      { "maker": 0.0010, "taker": 0.0010 },
     "futures":   { "maker": 0.0002, "taker": 0.0005 },
-    "withdrawal_fees": { "BSC": {"amount":0.01,"model":"dynamic_snapshot"}, "SOL": {"amount":0.01,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":0.1,"model":"dynamic_snapshot"}, "Optimism": {"amount":0.1,"model":"dynamic_snapshot"}, "Polygon": {"amount":0.1,"model":"dynamic_snapshot"}, "Base": {"amount":0.5,"model":"dynamic_snapshot"}, "ERC20": {"amount":0.6,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.5,"model":"dynamic_snapshot"} },
+    "withdrawal_fees": { "BSC": {"amount":0.01,"model":"dynamic_snapshot"}, "SOL": {"amount":0.01,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":0.3,"model":"dynamic_snapshot"}, "Optimism": {"amount":0.04,"model":"dynamic_snapshot"}, "Polygon": {"amount":0.03,"model":"dynamic_snapshot"}, "Base": {"amount":0.5,"model":"dynamic_snapshot"}, "ERC20": {"amount":0.6,"model":"dynamic_snapshot"}, "TRC20": {"amount":2,"model":"dynamic_snapshot"} },
     "withdrawal_note": "BEP20/SOL≈0.01; Arbitrum/OP/Polygon≈0.1; ERC20 动态 ≈0.6; TRC20≈1.5 (随链上 Gas 浮动)",
     "deposit_methods": [
       { "m": "Bank transfer", "fee": 0, "note": "ACH/SEPA free; SWIFT bank fee" },
@@ -69,7 +69,7 @@ window.EXCHANGES = {
     "has_copy_trading": true,
     "new_user_note": "Binance base spot 0.10% (25% off with BNB). USDT-TRC20 1 USDT. Fiat deposit methods vary by region.",
     "source": "https://www.binance.com/en/fee/schedule",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-07",
     "evidence": {
       "trading_fees": {"url":"https://www.binance.com/en/fee/trading","checked_at":"2026-08-27"},
       "withdrawal_fees": {"url":"https://www.binance.com/en/fee/cryptoFee","checked_at":"2026-08-20","access":"live_quote"},
@@ -162,7 +162,7 @@ window.EXCHANGES = {
     "official_url": "https://www.bitget.com",
     "spot":      { "maker": 0.0010, "taker": 0.0010 },
     "futures":   { "maker": 0.0002, "taker": 0.0006 },
-    "withdrawal_fees": { "BSC": {"amount":0.01,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":0.15,"model":"dynamic_snapshot"}, "Base": {"amount":0.15,"model":"dynamic_snapshot"}, "Optimism": {"amount":0.15,"model":"dynamic_snapshot"}, "SOL": {"amount":1.0,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.5,"model":"dynamic_snapshot"}, "ERC20": {"amount":2.0,"model":"dynamic_snapshot"} },
+    "withdrawal_fees": { "BSC": {"amount":0.01,"model":"dynamic_snapshot"}, "Arbitrum": {"amount":0.1,"model":"dynamic_snapshot"}, "Base": {"amount":0.15,"model":"dynamic_snapshot"}, "Optimism": {"amount":0.01,"model":"dynamic_snapshot"}, "SOL": {"amount":0.5,"model":"dynamic_snapshot"}, "TRC20": {"amount":1.5,"model":"dynamic_snapshot"}, "ERC20": {"amount":2.0,"model":"dynamic_snapshot"} },
     "withdrawal_note": "BEP20≈0.01; Arbitrum/Base/OP≈0.15; TRC20≈1.5; ERC20 动态 ≈2.0 (随链上 Gas 浮动)",
     "deposit_methods": [
       { "m": "Bank transfer", "fee": 0, "note": "SEPA free" },
@@ -176,7 +176,7 @@ window.EXCHANGES = {
     "has_copy_trading": true,
     "new_user_note": "Bitget base spot 0.10% (20% off with BGB). USDT-TRC20 1.5 USDT.",
     "source": "https://www.bitget.com/fee",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-07",
     "evidence": {
       "trading_fees": {"url":"https://www.bitget.com/en-CA/support/articles/12560603820584","checked_at":"2026-08-27"},
       "withdrawal_fees": {"url":"https://www.bitget.com/fee/withdrawal","checked_at":"2026-08-20","access":"live_quote"},
@@ -305,37 +305,37 @@ window.getAllDepositMethods = function () {
 //   security（安全）= 编辑综合（历史事件 + 储备/冷存储），非官方评级
 window.EXCHANGE_COMPARE = {
   "kucoin": {
-    "max_leverage": 100, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 804, "volume": "≈$1.27B", "trust": 9, "security": 8, "market_data_retrieved_at": {"coins":"2026-12-06T22:48:26.154Z","trust":"2026-12-06T22:48:26.154Z","volume":"2026-12-06T22:48:26.154Z"},
+    "max_leverage": 100, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 804, "volume": "≈$1.32B", "trust": 9, "security": 8, "market_data_retrieved_at": {"coins":"2026-12-08T04:58:58.424Z","trust":"2026-12-08T04:58:58.424Z","volume":"2026-12-08T04:58:58.424Z"},
     "kyc": {"en": "Mandatory", "zh": "强制 KYC"}, "licenses": {"en": "Seychelles + AU + EU (Estonia) + Bermuda", "zh": "塞舌尔 + 澳大利亚 + 欧盟（爱沙尼亚）+ 百慕大"},
     "reserve": {"en": "100%+ (PoR)", "zh": "100%+（储备证明 PoR）"}, "cold": {"en": "95%+", "zh": "95%+"}, "incident": {"en": "2020 $281M hack (fully compensated)", "zh": "2020 年 2.81 亿美元被盗（已全额赔付）"}
   },
   "binance": {
-    "max_leverage": 125, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 536, "volume": "≈$8.9B", "trust": 10, "security": 9, "market_data_retrieved_at": {"coins":"2026-12-06T22:48:27.398Z","trust":"2026-12-06T22:48:27.398Z","volume":"2026-12-06T22:48:27.398Z"},
+    "max_leverage": 125, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 536, "volume": "≈$10.14B", "trust": 10, "security": 9, "market_data_retrieved_at": {"coins":"2026-12-08T04:58:59.704Z","trust":"2026-12-08T04:58:59.704Z","volume":"2026-12-08T04:58:59.704Z"},
     "kyc": {"en": "Mandatory", "zh": "强制 KYC"}, "licenses": {"en": "ADGM Abu Dhabi + VARA Dubai + multiple (no EU MiCA)", "zh": "阿布扎比 ADGM + 迪拜 VARA + 其他牌照（欧盟无 MiCA）"},
     "reserve": {"en": "~101% (PoR)", "zh": "约 101%（储备证明 PoR）"}, "cold": {"en": "~95% (est.)", "zh": "约 95%（估算）"}, "incident": {"en": "2019 $40M hack (compensated); 2023 US DOJ AML settlement", "zh": "2019 年 4000 万美元被盗（已赔付）；2023 年美国司法部反洗钱和解"}
   },
   "bybit": {
-    "max_leverage": 100, "has_options": true, "has_leveraged_tokens": false, "has_margin": true, "coins": 384, "volume": "≈$2.49B", "trust": 8, "security": 7, "market_data_retrieved_at": {"coins":"2026-12-06T22:48:30.479Z","trust":"2026-12-06T22:48:30.479Z","volume":"2026-12-06T22:48:30.479Z"},
+    "max_leverage": 100, "has_options": true, "has_leveraged_tokens": false, "has_margin": true, "coins": 383, "volume": "≈$2.34B", "trust": 8, "security": 7, "market_data_retrieved_at": {"coins":"2026-12-08T04:59:02.517Z","trust":"2026-12-08T04:59:02.517Z","volume":"2026-12-08T04:59:02.517Z"},
     "kyc": {"en": "Mandatory", "zh": "强制 KYC"}, "licenses": {"en": "VARA Dubai + EU (MiCA)", "zh": "迪拜 VARA + 欧盟（MiCA）"},
     "reserve": {"en": ">100% (Hacken)", "zh": ">100%（Hacken 审计）"}, "cold": {"en": "95%", "zh": "95%"}, "incident": {"en": "2025 Feb $1.46B hack (fully compensated)", "zh": "2025 年 2 月 14.6 亿美元被盗（已全额赔付）"}
   },
   "okx": {
-    "max_leverage": 100, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 303, "volume": "≈$2.35B", "trust": 10, "security": 9, "market_data_retrieved_at": {"coins":"2026-12-06T22:48:28.863Z","trust":"2026-12-06T22:48:28.863Z","volume":"2026-12-06T22:48:28.863Z"},
+    "max_leverage": 100, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 303, "volume": "≈$2.42B", "trust": 10, "security": 9, "market_data_retrieved_at": {"coins":"2026-12-08T04:59:00.984Z","trust":"2026-12-08T04:59:00.984Z","volume":"2026-12-08T04:59:00.984Z"},
     "kyc": {"en": "Mandatory", "zh": "强制 KYC"}, "licenses": {"en": "Malta (EU MiCA) + VARA Dubai + Singapore MAS; HK VASP application withdrawn", "zh": "马耳他（欧盟 MiCA）+ 迪拜 VARA + 新加坡 MAS；香港 VASP 申请已撤回"},
     "reserve": {"en": "105% / 112%", "zh": "105% / 112%"}, "cold": {"en": "95%+", "zh": "95%+"}, "incident": {"en": "No hack; 2025 US DOJ settlement (AML)", "zh": "无黑客事件；2025 年美国司法部反洗钱和解"}
   },
   "bitget": {
-    "max_leverage": 125, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 572, "volume": "≈$1.18B", "trust": 10, "security": 8, "market_data_retrieved_at": {"coins":"2026-12-06T22:48:31.906Z","trust":"2026-12-06T22:48:31.906Z","volume":"2026-12-06T22:48:31.906Z"},
+    "max_leverage": 125, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 866, "volume": "≈$1.24B", "trust": 10, "security": 8, "market_data_retrieved_at": {"coins":"2026-12-08T04:59:04.145Z","trust":"2026-12-08T04:59:04.145Z","volume":"2026-12-08T04:59:04.145Z"},
     "kyc": {"en": "Mandatory for core services", "zh": "核心服务强制 KYC"}, "licenses": {"en": "EU MiCAR application submitted to Austria FMA (not yet approved)", "zh": "已向奥地利 FMA 提交欧盟 MiCAR 申请（尚未获批）"},
     "reserve": {"en": "123–163%", "zh": "123–163%"}, "cold": {"en": "95%", "zh": "95%"}, "incident": {"en": "No external hack", "zh": "无外部黑客事件"}
   },
   "kraken": {
-    "max_leverage": 50, "has_options": false, "has_leveraged_tokens": false, "has_margin": true, "coins": 730, "volume": "≈$1.66B", "trust": 10, "security": 10, "market_data_retrieved_at": {"coins":"2026-12-06T22:48:33.145Z","trust":"2026-12-06T22:48:33.145Z","volume":"2026-12-06T22:48:33.145Z"},
+    "max_leverage": 50, "has_options": false, "has_leveraged_tokens": false, "has_margin": true, "coins": 730, "volume": "≈$2.06B", "trust": 10, "security": 10, "market_data_retrieved_at": {"coins":"2026-12-08T04:59:05.699Z","trust":"2026-12-08T04:59:05.699Z","volume":"2026-12-08T04:59:05.699Z"},
     "kyc": {"en": "Strict (US-licensed)", "zh": "严格（美国持牌）"}, "licenses": {"en": "US + EU (MiCA) + UK + Canada", "zh": "美国 + 欧盟（MiCA）+ 英国 + 加拿大"},
     "reserve": {"en": "~101% (PoR)", "zh": "约 101%（储备证明 PoR）"}, "cold": {"en": "95%", "zh": "95%"}, "incident": {"en": "No major hack", "zh": "无重大黑客事件"}
   },
   "coinbase": {
-    "max_leverage": 10, "has_options": false, "has_leveraged_tokens": false, "has_margin": true, "coins": 401, "volume": "≈$2.62B", "trust": 10, "security": 9, "market_data_retrieved_at": {"coins":"2026-12-06T22:48:34.389Z","trust":"2026-12-06T22:48:34.389Z","volume":"2026-12-06T22:48:34.389Z"},
+    "max_leverage": 10, "has_options": false, "has_leveraged_tokens": false, "has_margin": true, "coins": 401, "volume": "≈$2.57B", "trust": 10, "security": 9, "market_data_retrieved_at": {"coins":"2026-12-08T04:59:07.189Z","trust":"2026-12-08T04:59:07.189Z","volume":"2026-12-08T04:59:07.189Z"},
     "kyc": {"en": "Strict (US-listed)", "zh": "严格（美国上市）"}, "licenses": {"en": "US (NYSE) + EU + UK", "zh": "美国（NYSE）+ 欧盟 + 英国"},
     "reserve": {"en": "Public audits (no PoR)", "zh": "公开审计（无 PoR）"}, "cold": {"en": "98%+", "zh": "98%+"}, "incident": {"en": "No hack; 2024 customer data breach", "zh": "无黑客事件；2024 年客户数据泄露"}
   }

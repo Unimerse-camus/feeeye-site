@@ -3,7 +3,7 @@ const DISCLAIMER = '\n\n⚠️ <i>Not financial advice. Always verify live fees 
 
 const USDT_FEES = [
   { exchange: 'Binance', sol: 0.01, arb: 0.10, base: 0.10, trc20: 1.50, erc20: 0.60 },
-  { exchange: 'Bybit', sol: 0.01, arb: 0.1, base: 0.1, trc20: 1.0, erc20: 4.0 },
+  { exchange: 'Bybit', sol: 0.01, arb: 0.10, base: 0.10, trc20: 1.00, erc20: 4.00 },
   { exchange: 'OKX', sol: 0.40, arb: 0.0023, base: 0.10, trc20: 1.50, erc20: 0.13 },
   { exchange: 'Bitget', sol: 1.00, arb: 0.15, base: 0.15, trc20: 1.50, erc20: 2.00 },
   { exchange: 'KuCoin', sol: 1.50, arb: 1.00, base: 0.60, trc20: 1.99, erc20: 5.50 },
@@ -17,9 +17,83 @@ const SPOT_TAKER_FEES = [
   { exchange: 'OKX', rate: 0.001, label: '0.10%' },
   { exchange: 'Bitget', rate: 0.001, label: '0.10%' },
   { exchange: 'KuCoin', rate: 0.001, label: '0.10%' },
-  { exchange: 'Kraken', rate: 0.006, label: '0.60%' },
+  { exchange: 'Kraken', rate: 0.008, label: '0.80%' },
   { exchange: 'Coinbase', rate: 0.009, label: '0.90% (US) / 0.50% (EU/UK)' },
 ];
+
+const EXCHANGE_PROFILES = {
+  binance: {
+    slug: 'binance',
+    name: 'Binance',
+    spot: '0.10% / 0.10%',
+    deposits: 'Bank (SEPA/FPS), Card, P2P',
+    cheapestUsdt: 'BEP20 / SOL (~$0.01)',
+    por: 'Monthly Merkle-tree PoR',
+  },
+  okx: {
+    slug: 'okx',
+    name: 'OKX',
+    spot: '0.08% / 0.10%',
+    deposits: 'Bank (SEPA), Card, P2P',
+    cheapestUsdt: 'Arbitrum (~$0.0023)',
+    por: 'Monthly zk-STARK PoR',
+  },
+  bybit: {
+    slug: 'bybit',
+    name: 'Bybit',
+    spot: '0.10% / 0.10%',
+    deposits: 'Bank, Card, P2P',
+    cheapestUsdt: 'SOL (~$0.01)',
+    por: 'Periodic Merkle-tree PoR',
+  },
+  bitget: {
+    slug: 'bitget',
+    name: 'Bitget',
+    spot: '0.10% / 0.10%',
+    deposits: 'Bank, Card, P2P',
+    cheapestUsdt: 'BEP20 (~$0.01)',
+    por: 'Monthly Merkle-tree PoR',
+  },
+  kucoin: {
+    slug: 'kucoin',
+    name: 'KuCoin',
+    spot: '0.10% / 0.10%',
+    deposits: 'Bank (SEPA), Card, P2P',
+    cheapestUsdt: 'PLASMA (~$0.40) / Base (~$0.60)',
+    por: 'Monthly PoR (Mazars/Hacken)',
+  },
+  kraken: {
+    slug: 'kraken',
+    name: 'Kraken',
+    spot: '0.25% / 0.40% (Pro) · 0.80% instant',
+    deposits: 'Bank (ACH/SEPA/FPS), Card',
+    cheapestUsdt: 'ERC20 (~$0.47)',
+    por: 'Bi-annual PoR',
+  },
+  coinbase: {
+    slug: 'coinbase',
+    name: 'Coinbase',
+    spot: 'US 0.50%/0.90% · EU/UK 0.25%/0.50%',
+    deposits: 'Bank (ACH/SEPA/FPS), Card, PayPal',
+    cheapestUsdt: 'Dynamic (varies by network)',
+    por: 'Publicly audited (NASDAQ: COIN)',
+  },
+};
+
+const EXCHANGE_ALIASES = {
+  bn: 'binance',
+  binance: 'binance',
+  ok: 'okx',
+  okx: 'okx',
+  bybit: 'bybit',
+  bg: 'bitget',
+  bitget: 'bitget',
+  kc: 'kucoin',
+  kucoin: 'kucoin',
+  kraken: 'kraken',
+  cb: 'coinbase',
+  coinbase: 'coinbase',
+};
 
 const EVM_CHAINS = {
   eth: { id: '1', name: 'Ethereum' },
@@ -74,6 +148,7 @@ function handleStartOrHelp() {
     '',
     '<b>Commands:</b>',
     '• <code>/usdt [network]</code> — Compare USDT withdrawal fees (sol, arb, base, trc20, erc20)',
+    '• <code>/compare &lt;ex1&gt; &lt;ex2&gt;</code> — Compare 2 exchanges side by side (e.g. <code>/compare binance okx</code>)',
     '• <code>/cost [amount]</code> — Calculate spot taker fees across 7 exchanges (default: 1000 USDT)',
     '• <code>/check &lt;contract&gt;</code> — Scan EVM (<code>0x...</code>, optional <code>bsc</code>/<code>base</code>/<code>arb</code>) or Solana tokens',
     '• <code>/fear</code> — Live Crypto Fear & Greed Index',
@@ -89,9 +164,79 @@ function handleStartOrHelp() {
         { text: 'USDT Withdrawal Fees', url: `${SITE_URL}/tools/usdt-withdrawal-fees` },
       ],
       [
-        { text: 'Total Cost Calculator', url: `${SITE_URL}/tools/total-cost-calculator` },
+        { text: '14-Dim Comparator', url: `${SITE_URL}/tools/exchange-comparator` },
         { text: 'Token Security Checker', url: `${SITE_URL}/tools/token-security-checker` },
       ],
+    ],
+  };
+
+  return { text, replyMarkup };
+}
+
+function handleCompare(arg) {
+  const parts = (arg || '')
+    .trim()
+    .toLowerCase()
+    .replace(/\bvs\b/g, ' ')
+    .split(/[\s,/]+/)
+    .filter(Boolean);
+
+  const aKey = EXCHANGE_ALIASES[parts[0]];
+  const bKey = EXCHANGE_ALIASES[parts[1]];
+
+  if (!aKey || !bKey || aKey === bKey) {
+    return {
+      text: [
+        '<b>Compare 2 Exchanges Side by Side</b>',
+        'Usage: <code>/compare binance okx</code>',
+        '',
+        '<b>Supported exchanges:</b>',
+        '<code>binance</code>, <code>okx</code>, <code>bybit</code>, <code>bitget</code>, <code>kucoin</code>, <code>kraken</code>, <code>coinbase</code>',
+        '',
+        '<b>Popular examples:</b>',
+        '• <code>/compare binance okx</code>',
+        '• <code>/compare bybit okx</code>',
+        '• <code>/compare coinbase kraken</code>',
+      ].join('\n') + DISCLAIMER,
+      replyMarkup: {
+        inline_keyboard: [
+          [{ text: 'Open 14-Dimension Comparator', url: `${SITE_URL}/tools/exchange-comparator` }],
+        ],
+      },
+    };
+  }
+
+  const exA = EXCHANGE_PROFILES[aKey];
+  const exB = EXCHANGE_PROFILES[bKey];
+  const [first, second] = [exA.slug, exB.slug].sort();
+  const compareUrl = `${SITE_URL}/compare/${first}-vs-${second}`;
+
+  const text = [
+    `<b>${exA.name} vs ${exB.name} — Quick Comparison</b>`,
+    '',
+    `<b>1. Spot Maker / Taker</b>`,
+    `• ${exA.name}: ${exA.spot}`,
+    `• ${exB.name}: ${exB.spot}`,
+    '',
+    `<b>2. Cheapest USDT Withdrawal</b>`,
+    `• ${exA.name}: ${exA.cheapestUsdt}`,
+    `• ${exB.name}: ${exB.cheapestUsdt}`,
+    '',
+    `<b>3. Deposit Methods</b>`,
+    `• ${exA.name}: ${exA.deposits}`,
+    `• ${exB.name}: ${exB.deposits}`,
+    '',
+    `<b>4. Proof of Reserves / Audit</b>`,
+    `• ${exA.name}: ${exA.por}`,
+    `• ${exB.name}: ${exB.por}`,
+    '',
+    `Full side-by-side page: <a href="${compareUrl}">${compareUrl}</a>`,
+  ].join('\n') + DISCLAIMER;
+
+  const replyMarkup = {
+    inline_keyboard: [
+      [{ text: `Full ${exA.name} vs ${exB.name} Guide`, url: compareUrl }],
+      [{ text: 'Open 14-Dim Comparator', url: `${SITE_URL}/tools/exchange-comparator` }],
     ],
   };
 
@@ -168,7 +313,7 @@ function handleCost(arg) {
     `<b>Spot Taker Fee Estimate for $${amount.toLocaleString('en-US', { maximumFractionDigits: 2 })} USDT</b>`,
     ...lines,
     '',
-    'Base tiers shown: 0.10% / 0.60% / 0.80% (before VIP or maker discounts).',
+    'Base entry tiers shown (before VIP or maker discounts).',
     `Full calculator: <a href="${SITE_URL}/tools/total-cost-calculator">${SITE_URL}/tools/total-cost-calculator</a>`,
   ].join('\n') + DISCLAIMER;
 
@@ -345,6 +490,8 @@ export async function onRequestPost(context) {
     let response;
     if (cmd === '/start' || cmd === '/help') {
       response = handleStartOrHelp();
+    } else if (cmd === '/compare' || cmd === '/cmp') {
+      response = handleCompare(argStr);
     } else if (cmd === '/usdt') {
       response = handleUsdt(argStr);
     } else if (cmd === '/cost') {

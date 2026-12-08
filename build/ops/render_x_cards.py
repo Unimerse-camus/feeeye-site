@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Render 1200x675 dark high-contrast X comparison cards using Pillow."""
 
+import json
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
@@ -122,6 +123,54 @@ def draw_bar_card(
     img.save(out_path, format="PNG")
 
 
+COLOR_MAP = {
+    "green": ACCENT_GREEN,
+    "cyan": ACCENT_CYAN,
+    "amber": ACCENT_AMBER,
+    "red": ACCENT_RED,
+}
+
+
+def draw_checklist_card(
+    out_path: Path,
+    tag: str,
+    title: str,
+    subtitle: str,
+    items: list,
+    callout: str,
+    footer: str,
+    font_path: str | None,
+) -> None:
+    img = Image.new("RGB", (WIDTH, HEIGHT), BG_COLOR)
+    draw = ImageDraw.Draw(img)
+    f_tag = load_font(20, font_path)
+    f_title = load_font(34, font_path)
+    f_sub = load_font(21, font_path)
+    f_badge = load_font(18, font_path)
+    f_head = load_font(22, font_path)
+    f_desc = load_font(19, font_path)
+    f_callout = load_font(20, font_path)
+    f_footer = load_font(18, font_path)
+    draw.rounded_rectangle([32, 28, WIDTH - 32, HEIGHT - 28], radius=24, fill=CARD_BG, outline=BORDER_COLOR, width=2)
+    draw.text((68, 54), tag, fill=ACCENT_CYAN, font=f_tag)
+    draw.text((68, 88), title, fill=TEXT_PRIMARY, font=f_title)
+    draw.text((68, 140), subtitle, fill=TEXT_MUTED, font=f_sub)
+    start_y, row_h, gap = 192, 72, 12
+    for idx, (badge, heading, desc, cname) in enumerate(items):
+        y = start_y + idx * (row_h + gap)
+        color = COLOR_MAP.get(cname, ACCENT_CYAN)
+        draw.rounded_rectangle([68, y, WIDTH - 68, y + row_h], radius=12, fill=(24, 34, 54), outline=BORDER_COLOR, width=1)
+        draw.rounded_rectangle([84, y + 18, 224, y + 54], radius=8, fill=color)
+        draw.text((96, y + 24), badge, fill=(10, 14, 23), font=f_badge)
+        draw.text((246, y + 12), heading, fill=TEXT_PRIMARY, font=f_head)
+        draw.text((246, y + 41), desc, fill=TEXT_MUTED, font=f_desc)
+    draw.rounded_rectangle([68, HEIGHT - 134, WIDTH - 68, HEIGHT - 82], radius=12, fill=(24, 34, 54), outline=BORDER_COLOR, width=1)
+    draw.text((88, HEIGHT - 120), callout, fill=ACCENT_AMBER, font=f_callout)
+    draw.text((68, HEIGHT - 64), footer, fill=TEXT_MUTED, font=f_footer)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out_path, format="PNG")
+
+
 def main() -> None:
     font_path = find_font_path(prefer_cjk=True)
 
@@ -196,6 +245,16 @@ def main() -> None:
         footer="feeeye.com  |  现货交易成本计算器",
         font_path=font_path,
     )
+
+
+    specs_path = ROOT_DIR / "ops" / "content" / "x-card-specs.json"
+    if specs_path.is_file():
+        specs = json.loads(specs_path.read_text(encoding="utf-8"))
+        for c in specs.get("bar_cards", []):
+            rows = [(r[0], float(r[1]), r[2], COLOR_MAP.get(r[3], ACCENT_GREEN)) for r in c["rows"]]
+            draw_bar_card(OUT_DIR / c["filename"], c["tag"], c["title"], c["subtitle"], rows, float(c["max_val"]), c["callout"], c["footer"], font_path)
+        for c in specs.get("checklist_cards", []):
+            draw_checklist_card(OUT_DIR / c["filename"], c["tag"], c["title"], c["subtitle"], c["items"], c["callout"], c["footer"], font_path)
 
 
 if __name__ == "__main__":
