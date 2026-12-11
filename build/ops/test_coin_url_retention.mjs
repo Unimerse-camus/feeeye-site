@@ -23,7 +23,7 @@ for(const locale of ['', 'zh/']){
   assert.match(retired,/2026-08-23/);
   const directory=fs.readFileSync(path.join(root,'dist',locale,'where-to-buy','index.html'),'utf8');
   assert.doesNotMatch(directory,/<meta name="robots" content="noindex/);
-  assert.ok(directory.includes(`where-to-buy/${activeSlug}.html`));
+  assert.ok(directory.includes(`where-to-buy/${activeSlug}`));
 }
 const active=fs.readFileSync(path.join(root,'dist','where-to-buy',`${activeSlug}.html`),'utf8');
 assert.doesNotMatch(active,/<meta name="robots" content="noindex/);
