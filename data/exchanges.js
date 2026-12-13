@@ -305,37 +305,37 @@ window.getAllDepositMethods = function () {
 //   security（安全）= 编辑综合（历史事件 + 储备/冷存储），非官方评级
 window.EXCHANGE_COMPARE = {
   "kucoin": {
-    "max_leverage": 100, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 807, "volume": "≈$0.86B", "trust": 9, "security": 8, "market_data_retrieved_at": {"coins":"2026-12-12T08:12:36.482Z","trust":"2026-12-12T08:12:36.482Z","volume":"2026-12-12T08:12:36.482Z"},
+    "max_leverage": 100, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 807, "volume": "≈$0.57B", "trust": 9, "security": 8, "market_data_retrieved_at": {"coins":"2026-12-13T06:25:14.307Z","trust":"2026-12-13T06:25:14.307Z","volume":"2026-12-13T06:25:14.307Z"},
     "kyc": {"en": "Mandatory", "zh": "强制 KYC"}, "licenses": {"en": "Seychelles + AU + EU (Estonia) + Bermuda", "zh": "塞舌尔 + 澳大利亚 + 欧盟（爱沙尼亚）+ 百慕大"},
     "reserve": {"en": "100%+ (PoR)", "zh": "100%+（储备证明 PoR）"}, "cold": {"en": "95%+", "zh": "95%+"}, "incident": {"en": "2020 $281M hack (fully compensated)", "zh": "2020 年 2.81 亿美元被盗（已全额赔付）"}
   },
   "binance": {
-    "max_leverage": 125, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 539, "volume": "≈$6.28B", "trust": 10, "security": 9, "market_data_retrieved_at": {"coins":"2026-12-12T08:12:37.758Z","trust":"2026-12-12T08:12:37.758Z","volume":"2026-12-12T08:12:37.758Z"},
+    "max_leverage": 125, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 539, "volume": "≈$3.37B", "trust": 10, "security": 9, "market_data_retrieved_at": {"coins":"2026-12-13T06:25:15.578Z","trust":"2026-12-13T06:25:15.578Z","volume":"2026-12-13T06:25:15.578Z"},
     "kyc": {"en": "Mandatory", "zh": "强制 KYC"}, "licenses": {"en": "ADGM Abu Dhabi + VARA Dubai + multiple (no EU MiCA)", "zh": "阿布扎比 ADGM + 迪拜 VARA + 其他牌照（欧盟无 MiCA）"},
     "reserve": {"en": "~101% (PoR)", "zh": "约 101%（储备证明 PoR）"}, "cold": {"en": "~95% (est.)", "zh": "约 95%（估算）"}, "incident": {"en": "2019 $40M hack (compensated); 2023 US DOJ AML settlement", "zh": "2019 年 4000 万美元被盗（已赔付）；2023 年美国司法部反洗钱和解"}
   },
   "bybit": {
-    "max_leverage": 100, "has_options": true, "has_leveraged_tokens": false, "has_margin": true, "coins": 382, "volume": "≈$1.35B", "trust": 8, "security": 7, "market_data_retrieved_at": {"coins":"2026-12-12T08:12:40.296Z","trust":"2026-12-12T08:12:40.296Z","volume":"2026-12-12T08:12:40.296Z"},
+    "max_leverage": 100, "has_options": true, "has_leveraged_tokens": false, "has_margin": true, "coins": 382, "volume": "≈$0.88B", "trust": 8, "security": 7, "market_data_retrieved_at": {"coins":"2026-12-13T06:25:18.659Z","trust":"2026-12-13T06:25:18.659Z","volume":"2026-12-13T06:25:18.659Z"},
     "kyc": {"en": "Mandatory", "zh": "强制 KYC"}, "licenses": {"en": "VARA Dubai + EU (MiCA)", "zh": "迪拜 VARA + 欧盟（MiCA）"},
     "reserve": {"en": ">100% (Hacken)", "zh": ">100%（Hacken 审计）"}, "cold": {"en": "95%", "zh": "95%"}, "incident": {"en": "2025 Feb $1.46B hack (fully compensated)", "zh": "2025 年 2 月 14.6 亿美元被盗（已全额赔付）"}
   },
   "okx": {
-    "max_leverage": 100, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 304, "volume": "≈$1.32B", "trust": 10, "security": 9, "market_data_retrieved_at": {"coins":"2026-12-12T08:12:39.026Z","trust":"2026-12-12T08:12:39.026Z","volume":"2026-12-12T08:12:39.026Z"},
+    "max_leverage": 100, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 304, "volume": "≈$0.72B", "trust": 10, "security": 9, "market_data_retrieved_at": {"coins":"2026-12-13T06:25:17.136Z","trust":"2026-12-13T06:25:17.136Z","volume":"2026-12-13T06:25:17.136Z"},
     "kyc": {"en": "Mandatory", "zh": "强制 KYC"}, "licenses": {"en": "Malta (EU MiCA) + VARA Dubai + Singapore MAS; HK VASP application withdrawn", "zh": "马耳他（欧盟 MiCA）+ 迪拜 VARA + 新加坡 MAS；香港 VASP 申请已撤回"},
     "reserve": {"en": "105% / 112%", "zh": "105% / 112%"}, "cold": {"en": "95%+", "zh": "95%+"}, "incident": {"en": "No hack; 2025 US DOJ settlement (AML)", "zh": "无黑客事件；2025 年美国司法部反洗钱和解"}
   },
   "bitget": {
-    "max_leverage": 125, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 833, "volume": "≈$0.9B", "trust": 10, "security": 8, "market_data_retrieved_at": {"coins":"2026-12-12T08:12:41.888Z","trust":"2026-12-12T08:12:41.888Z","volume":"2026-12-12T08:12:41.888Z"},
+    "max_leverage": 125, "has_options": true, "has_leveraged_tokens": true, "has_margin": true, "coins": 567, "volume": "≈$0.66B", "trust": 10, "security": 8, "market_data_retrieved_at": {"coins":"2026-12-13T06:25:19.937Z","trust":"2026-12-13T06:25:19.937Z","volume":"2026-12-13T06:25:19.937Z"},
     "kyc": {"en": "Mandatory for core services", "zh": "核心服务强制 KYC"}, "licenses": {"en": "EU MiCAR application submitted to Austria FMA (not yet approved)", "zh": "已向奥地利 FMA 提交欧盟 MiCAR 申请（尚未获批）"},
     "reserve": {"en": "123–163%", "zh": "123–163%"}, "cold": {"en": "95%", "zh": "95%"}, "incident": {"en": "No external hack", "zh": "无外部黑客事件"}
   },
   "kraken": {
-    "max_leverage": 50, "has_options": false, "has_leveraged_tokens": false, "has_margin": true, "coins": 731, "volume": "≈$1.05B", "trust": 10, "security": 10, "market_data_retrieved_at": {"coins":"2026-12-12T08:12:43.318Z","trust":"2026-12-12T08:12:43.318Z","volume":"2026-12-12T08:12:43.318Z"},
+    "max_leverage": 50, "has_options": false, "has_leveraged_tokens": false, "has_margin": true, "coins": 731, "volume": "≈$0.47B", "trust": 10, "security": 10, "market_data_retrieved_at": {"coins":"2026-12-13T06:25:21.371Z","trust":"2026-12-13T06:25:21.371Z","volume":"2026-12-13T06:25:21.371Z"},
     "kyc": {"en": "Strict (US-licensed)", "zh": "严格（美国持牌）"}, "licenses": {"en": "US + EU (MiCA) + UK + Canada", "zh": "美国 + 欧盟（MiCA）+ 英国 + 加拿大"},
     "reserve": {"en": "~101% (PoR)", "zh": "约 101%（储备证明 PoR）"}, "cold": {"en": "95%", "zh": "95%"}, "incident": {"en": "No major hack", "zh": "无重大黑客事件"}
   },
   "coinbase": {
-    "max_leverage": 10, "has_options": false, "has_leveraged_tokens": false, "has_margin": true, "coins": 400, "volume": "≈$1.24B", "trust": 10, "security": 9, "market_data_retrieved_at": {"coins":"2026-12-12T08:12:44.690Z","trust":"2026-12-12T08:12:44.690Z","volume":"2026-12-12T08:12:44.690Z"},
+    "max_leverage": 10, "has_options": false, "has_leveraged_tokens": false, "has_margin": true, "coins": 400, "volume": "≈$0.68B", "trust": 10, "security": 9, "market_data_retrieved_at": {"coins":"2026-12-13T06:25:22.898Z","trust":"2026-12-13T06:25:22.898Z","volume":"2026-12-13T06:25:22.898Z"},
     "kyc": {"en": "Strict (US-listed)", "zh": "严格（美国上市）"}, "licenses": {"en": "US (NYSE) + EU + UK", "zh": "美国（NYSE）+ 欧盟 + 英国"},
     "reserve": {"en": "Public audits (no PoR)", "zh": "公开审计（无 PoR）"}, "cold": {"en": "98%+", "zh": "98%+"}, "incident": {"en": "No hack; 2024 customer data breach", "zh": "无黑客事件；2024 年客户数据泄露"}
   }
