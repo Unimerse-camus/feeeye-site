@@ -441,35 +441,85 @@ async function handleCheck(args) {
 
   if (isEvm) {
     const chain = EVM_CHAINS[chainKey] || EVM_CHAINS.eth;
-    const url = `https://api.gopluslabs.io/api/v1/token_security/${chain.id}?contract_addresses=${address.toLowerCase()}`;
-    const res = await fetch(url);
-    if (!res.ok) throw new Error(`GoPlus HTTP ${res.status}`);
-    const data = await res.json();
-    const info = data?.result?.[address.toLowerCase()];
-    if (!info) {
-      return {
-        text: `No GoPlus security record found for <code>${escapeHtml(address)}</code> on <b>${chain.name}</b>.` + DISCLAIMER,
-        replyMarkup,
-      };
+    const lowerAddr = address.toLowerCase();
+
+    // 1. Primary: GoPlus public security API
+    let info = null;
+    try {
+      const gpUrl = `https://api.gopluslabs.io/api/v1/token_security/${chain.id}?contract_addresses=${lowerAddr}`;
+      const gpRes = await fetch(gpUrl, { headers: { accept: 'application/json', 'user-agent': 'FeeEyeBot/1.0' } });
+      if (gpRes.ok) {
+        const gpData = await gpRes.json();
+        const resObj = gpData?.result;
+        if (resObj && typeof resObj === 'object') {
+          info = resObj[lowerAddr] || Object.values(resObj)[0] || null;
+        }
+      }
+    } catch (_) {
+      info = null;
     }
 
-    const flag = (v) => (v === '1' ? '🔴 YES' : v === '0' ? '🟢 NO' : '⚪ Unknown');
-    const pct = (v) => (v !== undefined && v !== '' ? `${(Number(v) * 100).toFixed(2)}%` : 'N/A');
+    if (info && Object.keys(info).length > 0) {
+      const flag = (v) => (v === '1' ? '🔴 YES' : v === '0' ? '🟢 NO' : '⚪ Unknown');
+      const pct = (v) => (v !== undefined && v !== '' ? `${(Number(v) * 100).toFixed(2)}%` : 'N/A');
 
-    const text = [
-      `<b>EVM Token Security (${chain.name})</b>`,
-      `Token: <b>${escapeHtml(info.token_name || 'Unknown')}</b> (${escapeHtml(info.token_symbol || '?')})`,
-      `Contract: <code>${escapeHtml(address)}</code>`,
-      '',
-      `• Honeypot: ${flag(info.is_honeypot)}`,
-      `• Buy / Sell Tax: <b>${pct(info.buy_tax)}</b> / <b>${pct(info.sell_tax)}</b>`,
-      `• Mintable: ${flag(info.is_mintable)}`,
-      `• Blacklist / Freeze: ${flag(info.is_blacklisted)}`,
-      '',
-      `Web scanner: <a href="${SITE_URL}/tools/token-security-checker">${SITE_URL}/tools/token-security-checker</a>`,
-    ].join('\n') + DISCLAIMER;
+      const text = [
+        `<b>EVM Token Security (${chain.name})</b>`,
+        `Token: <b>${escapeHtml(info.token_name || 'Unknown')}</b> (${escapeHtml(info.token_symbol || '?')})`,
+        `Contract: <code>${escapeHtml(address)}</code>`,
+        '',
+        `• Honeypot: ${flag(info.is_honeypot)}`,
+        `• Buy / Sell Tax: <b>${pct(info.buy_tax)}</b> / <b>${pct(info.sell_tax)}</b>`,
+        `• Mintable: ${flag(info.is_mintable)}`,
+        `• Blacklist / Freeze: ${flag(info.is_blacklisted)}`,
+        '',
+        `Web scanner: <a href="${SITE_URL}/tools/token-security-checker">${SITE_URL}/tools/token-security-checker</a>`,
+      ].join('\n') + DISCLAIMER;
 
-    return { text, replyMarkup };
+      return { text, replyMarkup };
+    }
+
+    // 2. Fallback: Honeypot.is v2 API (resilient when GoPlus rate-limits Cloudflare edge IPs)
+    try {
+      const hpUrl = `https://api.honeypot.is/v2/IsHoneypot?address=${encodeURIComponent(address)}&chainID=${chain.id}`;
+      const hpRes = await fetch(hpUrl, { headers: { accept: 'application/json', 'user-agent': 'FeeEyeBot/1.0' } });
+      if (hpRes.ok) {
+        const hp = await hpRes.json();
+        const tok = hp?.token || {};
+        const sim = hp?.simulationResult || {};
+        const hpFlag = hp?.honeypotResult?.isHoneypot;
+        const risk = hp?.summary?.risk || 'unknown';
+        const openSrc = hp?.contractCode?.openSource;
+        const isProxy = hp?.contractCode?.isProxy;
+        const fmtTax = (v) => (typeof v === 'number' && Number.isFinite(v) ? `${v.toFixed(2)}%` : 'N/A');
+        const hpBadge = hpFlag === true ? '🔴 YES' : hpFlag === false ? '🟢 NO' : '⚪ Unknown';
+        const openBadge = openSrc === true ? '🟢 Verified' : openSrc === false ? '🔴 Unverified' : '⚪ Unknown';
+        const proxyBadge = isProxy === true ? '🟡 YES' : isProxy === false ? '🟢 NO' : '⚪ Unknown';
+
+        const text = [
+          `<b>EVM Token Security (${chain.name} · Honeypot.is)</b>`,
+          `Token: <b>${escapeHtml(tok.name || 'Unknown')}</b> (${escapeHtml(tok.symbol || '?')})`,
+          `Contract: <code>${escapeHtml(address)}</code>`,
+          `Risk Level: <b>${escapeHtml(String(risk).toUpperCase())}</b>`,
+          '',
+          `• Honeypot: ${hpBadge}`,
+          `• Buy / Sell Tax: <b>${fmtTax(sim.buyTax)}</b> / <b>${fmtTax(sim.sellTax)}</b>`,
+          `• Open Source: ${openBadge}`,
+          `• Proxy Contract: ${proxyBadge}`,
+          '',
+          `Full GoPlus deep scan: <a href="${SITE_URL}/tools/token-security-checker">${SITE_URL}/tools/token-security-checker</a>`,
+        ].join('\n') + DISCLAIMER;
+
+        return { text, replyMarkup };
+      }
+    } catch (_) {
+      // fall through
+    }
+
+    return {
+      text: `No security record returned right now for <code>${escapeHtml(address)}</code> on <b>${chain.name}</b> (API may be rate-limited). Try the browser-side scanner directly: <a href="${SITE_URL}/tools/token-security-checker">${SITE_URL}/tools/token-security-checker</a>` + DISCLAIMER,
+      replyMarkup,
+    };
   }
 
   if (isSolana) {
