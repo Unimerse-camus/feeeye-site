@@ -1,12 +1,12 @@
 {
   "meta": {
     "source": "CoinGecko",
-    "generated_at": "2026-12-16T07:46:12.553Z",
+    "generated_at": "2026-12-16T23:04:33.960Z",
     "top": 150,
     "coverage_mode": "coingecko-tickers",
     "note": "Exchange coverage verified via CoinGecko tickers.",
     "hot_strategy": "market_cap_top_N ∪ /search/trending ∪ HOT_COINS (dedup, junk-filtered)",
-    "trending_count": 2,
+    "trending_count": 1,
     "hotlist_count": 4
   },
   "coins": [
@@ -15,9 +15,9 @@
       "symbol": "BTC",
       "name": "Bitcoin",
       "rank": 1,
-      "price": 44167,
-      "market_cap": 888842984164,
-      "change_24h": -0.19736,
+      "price": 43834,
+      "market_cap": 882135069492,
+      "change_24h": -2.66674,
       "exchanges": [
         "kucoin",
         "binance",
@@ -40,9 +40,9 @@
       "symbol": "ETH",
       "name": "Ethereum",
       "rank": 3,
-      "price": 1390.18,
-      "market_cap": 170031226624,
-      "change_24h": 1.59763,
+      "price": 1352.23,
+      "market_cap": 165389141108,
+      "change_24h": -3.55219,
       "exchanges": [
         "kucoin",
         "binance",
@@ -65,9 +65,9 @@
       "symbol": "BNB",
       "name": "BNB",
       "rank": 5,
-      "price": 430.19,
-      "market_cap": 56573729592,
-      "change_24h": 1.92582,
+      "price": 428.35,
+      "market_cap": 56331310839,
+      "change_24h": -1.84458,
       "exchanges": [
         "kucoin",
         "binance",
@@ -91,9 +91,9 @@
       "symbol": "XRP",
       "name": "XRP",
       "rank": 6,
-      "price": 0.739483,
-      "market_cap": 47139547064,
-      "change_24h": 0.35986,
+      "price": 0.732823,
+      "market_cap": 46715010252,
+      "change_24h": -2.63127,
       "exchanges": [
         "kucoin",
         "binance",
@@ -116,9 +116,9 @@
       "symbol": "SOL",
       "name": "Solana",
       "rank": 7,
-      "price": 55.29,
-      "market_cap": 32929833227,
-      "change_24h": 0.14742,
+      "price": 54.28,
+      "market_cap": 32328338665,
+      "change_24h": -2.594,
       "exchanges": [
         "kucoin",
         "binance",
@@ -141,9 +141,9 @@
       "symbol": "TRX",
       "name": "TRON",
       "rank": 9,
-      "price": 0.282031,
-      "market_cap": 26818456017,
-      "change_24h": 1.97236,
+      "price": 0.280598,
+      "market_cap": 26682209856,
+      "change_24h": 0.20796,
       "exchanges": [
         "kucoin",
         "binance",
@@ -165,9 +165,9 @@
       "symbol": "HYPE",
       "name": "Hyperliquid",
       "rank": 10,
-      "price": 63.19,
-      "market_cap": 15009363943,
-      "change_24h": 6.35633,
+      "price": 62.95,
+      "market_cap": 14953965765,
+      "change_24h": 0.77955,
       "exchanges": [
         "kucoin",
         "binance",
@@ -190,9 +190,9 @@
       "symbol": "ZEC",
       "name": "Zcash",
       "rank": 11,
-      "price": 617.95,
-      "market_cap": 10565887458,
-      "change_24h": -1.04777,
+      "price": 642.3,
+      "market_cap": 10982622367,
+      "change_24h": 1.8568,
       "exchanges": [
         "kucoin",
         "binance",
@@ -214,9 +214,9 @@
       "symbol": "LEO",
       "name": "LEO Token",
       "rank": 12,
-      "price": 9.5,
-      "market_cap": 8737463970,
-      "change_24h": 0.18807,
+      "price": 9.14,
+      "market_cap": 8405553240,
+      "change_24h": -3.54857,
       "exchanges": [
         "okx"
       ],
@@ -234,9 +234,9 @@
       "symbol": "DOGE",
       "name": "Dogecoin",
       "rank": 14,
-      "price": 0.04423827,
-      "market_cap": 6953270774,
-      "change_24h": -0.54796,
+      "price": 0.04388987,
+      "market_cap": 6898754570,
+      "change_24h": -2.11789,
       "exchanges": [
         "kucoin",
         "binance",
@@ -259,9 +259,9 @@
       "symbol": "XMR",
       "name": "Monero",
       "rank": 15,
-      "price": 354.72,
-      "market_cap": 6684510164,
-      "change_24h": 0.97507,
+      "price": 343.91,
+      "market_cap": 6480982619,
+      "change_24h": -2.76869,
       "exchanges": [
         "kraken"
       ],
@@ -278,9 +278,9 @@
       "symbol": "WBT",
       "name": "WhiteBIT Coin",
       "rank": 16,
-      "price": 45.86,
-      "market_cap": 5435378066,
-      "change_24h": 0.13197,
+      "price": 45.3,
+      "market_cap": 5367701504,
+      "change_24h": -2.787,
       "exchanges": [
         "kraken"
       ],
@@ -298,9 +298,9 @@
       "symbol": "LINK",
       "name": "Chainlink",
       "rank": 17,
-      "price": 6.98,
-      "market_cap": 5355540791,
-      "change_24h": 2.62936,
+      "price": 6.91,
+      "market_cap": 5297595628,
+      "change_24h": -1.9055,
       "exchanges": [
         "kucoin",
         "binance",
@@ -411,9 +411,9 @@
       "symbol": "ADA",
       "name": "Cardano",
       "rank": 19,
-      "price": 0.12026,
-      "market_cap": 4522913372,
-      "change_24h": 2.43757,
+      "price": 0.119768,
+      "market_cap": 4504417632,
+      "change_24h": -1.33926,
       "exchanges": [
         "kucoin",
         "binance",
@@ -436,9 +436,9 @@
       "symbol": "XLM",
       "name": "Stellar",
       "rank": 21,
-      "price": 0.115878,
-      "market_cap": 4128204918,
-      "change_24h": -1.59639,
+      "price": 0.113195,
+      "market_cap": 4032627950,
+      "change_24h": -4.51569,
       "exchanges": [
         "kucoin",
         "binance",
@@ -461,9 +461,9 @@
       "symbol": "BCH",
       "name": "Bitcoin Cash",
       "rank": 22,
-      "price": 180.68,
-      "market_cap": 3637369566,
-      "change_24h": 1.23836,
+      "price": 175.25,
+      "market_cap": 3528012852,
+      "change_24h": -3.11053,
       "exchanges": [
         "kucoin",
         "binance",
@@ -486,9 +486,9 @@
       "symbol": "LTC",
       "name": "Litecoin",
       "rank": 23,
-      "price": 42.11,
-      "market_cap": 3282013448,
-      "change_24h": 8.38659,
+      "price": 39.94,
+      "market_cap": 3112841213,
+      "change_24h": -1.21988,
       "exchanges": [
         "kucoin",
         "binance",
@@ -507,13 +507,37 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "tether-gold",
+      "symbol": "XAUT",
+      "name": "Tether Gold",
+      "rank": 24,
+      "price": 3638.59,
+      "market_cap": 2943599417,
+      "change_24h": -1.31289,
+      "exchanges": [
+        "kucoin",
+        "binance",
+        "okx",
+        "bybit",
+        "bitget",
+        "kraken"
+      ],
+      "category": "rwa",
+      "platforms": {
+        "ethereum": "0x68749665ff8d2d112fa859aa293f07a622782f38"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "near",
       "symbol": "NEAR",
       "name": "NEAR Protocol",
-      "rank": 24,
-      "price": 2.28,
-      "market_cap": 2994676715,
-      "change_24h": 0.36871,
+      "rank": 25,
+      "price": 2.24,
+      "market_cap": 2942018617,
+      "change_24h": -4.63766,
       "exchanges": [
         "kucoin",
         "binance",
@@ -535,10 +559,10 @@
       "cg_id": "canton-network",
       "symbol": "CC",
       "name": "Canton",
-      "rank": 25,
-      "price": 0.073976,
-      "market_cap": 2976005250,
-      "change_24h": 4.99394,
+      "rank": 26,
+      "price": 0.07206,
+      "market_cap": 2899134141,
+      "change_24h": -1.28929,
       "exchanges": [
         "kucoin",
         "okx",
@@ -550,51 +574,8 @@
       "platforms": {
         "": "",
         "binance-smart-chain": "0x7d73496d792fa2c8144788e88217fa4e9a7e18ea",
-        "solana": "9fQdbtgJDvBXAX9QefbsSXBiEzMsv79ve4Lj7cbJeh2M"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
-      "cg_id": "tether-gold",
-      "symbol": "XAUT",
-      "name": "Tether Gold",
-      "rank": 26,
-      "price": 3668.64,
-      "market_cap": 2967912443,
-      "change_24h": -0.44854,
-      "exchanges": [
-        "kucoin",
-        "binance",
-        "okx",
-        "bybit",
-        "bitget",
-        "kraken"
-      ],
-      "category": "rwa",
-      "platforms": {
-        "ethereum": "0x68749665ff8d2d112fa859aa293f07a622782f38"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
-      "cg_id": "bitway",
-      "symbol": "BTW",
-      "name": "Bitway",
-      "rank": 28,
-      "price": 3.84,
-      "market_cap": 2758818402,
-      "change_24h": -4.89233,
-      "exchanges": [
-        "bitget"
-      ],
-      "category": "defi",
-      "platforms": {
-        "binance-smart-chain": "0x444045b0ee1ee319a660a5e3d604ca0ffa35acaa",
-        "ethereum": "0x3a63de3572c69a1307ff08394f3ee7702c16d25d"
+        "solana": "9fQdbtgJDvBXAX9QefbsSXBiEzMsv79ve4Lj7cbJeh2M",
+        "hyperevm": "0x7d73496d792fa2c8144788e88217fa4e9a7e18ea"
       },
       "networks": [],
       "last_updated": "2026-12-16",
@@ -604,10 +585,10 @@
       "cg_id": "hashnote-usyc",
       "symbol": "USYC",
       "name": "Circle USYC",
-      "rank": 31,
+      "rank": 30,
       "price": 1.15,
-      "market_cap": 2521025367,
-      "change_24h": 0.0094,
+      "market_cap": 2521359264,
+      "change_24h": 0.01213,
       "exchanges": [],
       "category": "rwa",
       "platforms": {
@@ -623,10 +604,10 @@
       "cg_id": "avalanche-2",
       "symbol": "AVAX",
       "name": "Avalanche",
-      "rank": 32,
-      "price": 5.58,
-      "market_cap": 2492397036,
-      "change_24h": 1.85091,
+      "rank": 31,
+      "price": 5.65,
+      "market_cap": 2523676741,
+      "change_24h": 1.47975,
       "exchanges": [
         "kucoin",
         "binance",
@@ -645,13 +626,33 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "bitway",
+      "symbol": "BTW",
+      "name": "Bitway",
+      "rank": 32,
+      "price": 3.35,
+      "market_cap": 2406431680,
+      "change_24h": -0.68026,
+      "exchanges": [
+        "bitget"
+      ],
+      "category": "defi",
+      "platforms": {
+        "binance-smart-chain": "0x444045b0ee1ee319a660a5e3d604ca0ffa35acaa",
+        "ethereum": "0x3a63de3572c69a1307ff08394f3ee7702c16d25d"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "uniswap",
       "symbol": "UNI",
       "name": "Uniswap",
-      "rank": 35,
+      "rank": 36,
       "price": 3.81,
-      "market_cap": 2309377389,
-      "change_24h": 1.66785,
+      "market_cap": 2309213819,
+      "change_24h": -2.00594,
       "exchanges": [
         "kucoin",
         "binance",
@@ -689,9 +690,9 @@
       "symbol": "SUI",
       "name": "Sui",
       "rank": 37,
-      "price": 0.529244,
-      "market_cap": 2201463598,
-      "change_24h": -1.38026,
+      "price": 0.525783,
+      "market_cap": 2187068732,
+      "change_24h": -2.39585,
       "exchanges": [
         "kucoin",
         "binance",
@@ -714,9 +715,9 @@
       "symbol": "GRAM",
       "name": "Gram (prev. Toncoin)",
       "rank": 38,
-      "price": 0.70759,
-      "market_cap": 2071058534,
-      "change_24h": -2.03424,
+      "price": 0.730821,
+      "market_cap": 2139326497,
+      "change_24h": 3.72423,
       "exchanges": [
         "binance",
         "okx",
@@ -740,9 +741,9 @@
       "symbol": "HBAR",
       "name": "Hedera",
       "rank": 40,
-      "price": 0.04532941,
-      "market_cap": 2010328410,
-      "change_24h": -0.34161,
+      "price": 0.04430091,
+      "market_cap": 1964715143,
+      "change_24h": -2.52672,
       "exchanges": [
         "kucoin",
         "binance",
@@ -765,9 +766,9 @@
       "symbol": "SHIB",
       "name": "Shiba Inu",
       "rank": 41,
-      "price": 0.00000313,
-      "market_cap": 1845280563,
-      "change_24h": 1.49159,
+      "price": 0.00000306,
+      "market_cap": 1805461771,
+      "change_24h": -2.20364,
       "exchanges": [
         "kucoin",
         "binance",
@@ -786,13 +787,35 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "crypto-com-chain",
+      "symbol": "CRO",
+      "name": "Cronos",
+      "rank": 42,
+      "price": 0.03294763,
+      "market_cap": 1751658552,
+      "change_24h": -1.89962,
+      "exchanges": [
+        "kucoin",
+        "okx",
+        "kraken",
+        "coinbase"
+      ],
+      "category": "exchange",
+      "platforms": {
+        "ethereum": "0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "bittensor",
       "symbol": "TAO",
       "name": "Bittensor",
-      "rank": 42,
-      "price": 150.9,
-      "market_cap": 1770490985,
-      "change_24h": 5.39291,
+      "rank": 43,
+      "price": 149.6,
+      "market_cap": 1755254253,
+      "change_24h": 2.43041,
       "exchanges": [
         "kucoin",
         "binance",
@@ -810,35 +833,13 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "crypto-com-chain",
-      "symbol": "CRO",
-      "name": "Cronos",
-      "rank": 44,
-      "price": 0.03333283,
-      "market_cap": 1733213349,
-      "change_24h": -1.63057,
-      "exchanges": [
-        "kucoin",
-        "okx",
-        "kraken",
-        "coinbase"
-      ],
-      "category": "exchange",
-      "platforms": {
-        "ethereum": "0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
       "cg_id": "okb",
       "symbol": "OKB",
       "name": "OKB",
       "rank": 45,
-      "price": 79.76,
-      "market_cap": 1675055608,
-      "change_24h": 0.35104,
+      "price": 78.76,
+      "market_cap": 1653937131,
+      "change_24h": -1.66579,
       "exchanges": [
         "okx",
         "kraken"
@@ -858,9 +859,9 @@
       "symbol": "QNT",
       "name": "Quant",
       "rank": 46,
-      "price": 112.41,
-      "market_cap": 1636315567,
-      "change_24h": -1.53277,
+      "price": 111.35,
+      "market_cap": 1620865064,
+      "change_24h": -3.27809,
       "exchanges": [
         "kucoin",
         "binance",
@@ -883,9 +884,9 @@
       "symbol": "PAXG",
       "name": "PAX Gold",
       "rank": 47,
-      "price": 3665.63,
-      "market_cap": 1603039155,
-      "change_24h": -0.49632,
+      "price": 3637.39,
+      "market_cap": 1586238821,
+      "change_24h": -1.29342,
       "exchanges": [
         "kucoin",
         "binance",
@@ -908,10 +909,10 @@
       "cg_id": "pepe",
       "symbol": "PEPE",
       "name": "Pepe",
-      "rank": 50,
-      "price": 0.0000035,
-      "market_cap": 1471453247,
-      "change_24h": 2.71355,
+      "rank": 48,
+      "price": 0.00000359,
+      "market_cap": 1510178618,
+      "change_24h": 3.0108,
       "exchanges": [
         "kucoin",
         "binance",
@@ -933,52 +934,13 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "aave",
-      "symbol": "AAVE",
-      "name": "Aave",
-      "rank": 52,
-      "price": 86.41,
-      "market_cap": 1334713508,
-      "change_24h": 0.94452,
-      "exchanges": [
-        "kucoin",
-        "binance",
-        "okx",
-        "bybit",
-        "bitget",
-        "kraken",
-        "coinbase"
-      ],
-      "category": "stable",
-      "platforms": {
-        "ethereum": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
-        "solana": "AavE1kKKnesPw4MuRJmJ9jZs9QzEE8CPxQ3ViczUDfc1",
-        "base": "0x63706e401c06ac8513145b7687a14804d17f814b",
-        "hydration": "asset_registry%2F1000624",
-        "harmony-shard-0": "0xcf323aad9e522b93f11c352caa519ad0e14eb40f",
-        "huobi-token": "0x202b4936fe1a82a4965220860ae46d7d3939bb25",
-        "fantom": "0x6a07a792ab2965c72a5b8088d3a069a7ac3a993b",
-        "near-protocol": "7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9.factory.bridge.near",
-        "energi": "0xa7f2f790355e0c32cab03f92f6eb7f488e6f049a",
-        "sora": "0x0091bd8d8295b25cab5a7b8b0e44498e678cfc15d872ede3215f7d4c7635ba36",
-        "polygon-pos": "0xd6df932a45c0f255f85145f286ea0b292b21c90b",
-        "binance-smart-chain": "0xfb6115445bff7b52feb98650c87f44907e58f802",
-        "arbitrum-one": "0xba5ddd1f9d7f570dc94a51479a000e3bce967196",
-        "optimistic-ethereum": "0x76fb31fb4af56892a25e32cfc43de717950c9278",
-        "avalanche": "0x63a72806098bd3d9520cc43356dd78afe5d386d9"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
       "cg_id": "ethena",
       "symbol": "ENA",
       "name": "Ethena",
-      "rank": 54,
-      "price": 0.096227,
-      "market_cap": 1308079271,
-      "change_24h": -3.14542,
+      "rank": 52,
+      "price": 0.100267,
+      "market_cap": 1363000726,
+      "change_24h": 1.25096,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1015,13 +977,73 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "aave",
+      "symbol": "AAVE",
+      "name": "Aave",
+      "rank": 54,
+      "price": 84.99,
+      "market_cap": 1312836940,
+      "change_24h": -1.78069,
+      "exchanges": [
+        "kucoin",
+        "binance",
+        "okx",
+        "bybit",
+        "bitget",
+        "kraken",
+        "coinbase"
+      ],
+      "category": "stable",
+      "platforms": {
+        "ethereum": "0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+        "solana": "AavE1kKKnesPw4MuRJmJ9jZs9QzEE8CPxQ3ViczUDfc1",
+        "base": "0x63706e401c06ac8513145b7687a14804d17f814b",
+        "hydration": "asset_registry%2F1000624",
+        "harmony-shard-0": "0xcf323aad9e522b93f11c352caa519ad0e14eb40f",
+        "huobi-token": "0x202b4936fe1a82a4965220860ae46d7d3939bb25",
+        "fantom": "0x6a07a792ab2965c72a5b8088d3a069a7ac3a993b",
+        "near-protocol": "7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9.factory.bridge.near",
+        "energi": "0xa7f2f790355e0c32cab03f92f6eb7f488e6f049a",
+        "sora": "0x0091bd8d8295b25cab5a7b8b0e44498e678cfc15d872ede3215f7d4c7635ba36",
+        "polygon-pos": "0xd6df932a45c0f255f85145f286ea0b292b21c90b",
+        "binance-smart-chain": "0xfb6115445bff7b52feb98650c87f44907e58f802",
+        "arbitrum-one": "0xba5ddd1f9d7f570dc94a51479a000e3bce967196",
+        "optimistic-ethereum": "0x76fb31fb4af56892a25e32cfc43de717950c9278",
+        "avalanche": "0x63a72806098bd3d9520cc43356dd78afe5d386d9"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
+      "cg_id": "pieverse",
+      "symbol": "PIEVERSE",
+      "name": "Pieverse",
+      "rank": 55,
+      "price": 4.77,
+      "market_cap": 1309561188,
+      "change_24h": 7.43054,
+      "exchanges": [
+        "bybit",
+        "kraken"
+      ],
+      "category": "other",
+      "platforms": {
+        "binance-smart-chain": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
+        "ethereum": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "just",
       "symbol": "JST",
       "name": "JUST",
-      "rank": 55,
-      "price": 0.158669,
-      "market_cap": 1272208340,
-      "change_24h": 3.98968,
+      "rank": 56,
+      "price": 0.158452,
+      "market_cap": 1270473451,
+      "change_24h": 0.48581,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1038,73 +1060,13 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "memecore",
-      "symbol": "M",
-      "name": "MemeCore",
-      "rank": 56,
-      "price": 0.54641,
-      "market_cap": 1261890874,
-      "change_24h": -8.0285,
-      "exchanges": [
-        "bitget"
-      ],
-      "category": "meme",
-      "platforms": {
-        "": "",
-        "binance-smart-chain": "0x22b1458e780f8fa71e2f84502cee8b5a3cc731fa"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
-      "cg_id": "rain",
-      "symbol": "RAIN",
-      "name": "Rain",
-      "rank": 57,
-      "price": 0.00170354,
-      "market_cap": 1217034637,
-      "change_24h": -0.42702,
-      "exchanges": [
-        "kucoin"
-      ],
-      "category": "other",
-      "platforms": {
-        "arbitrum-one": "0x25118290e6a5f4139381d072181157035864099d"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
-      "cg_id": "pieverse",
-      "symbol": "PIEVERSE",
-      "name": "Pieverse",
-      "rank": 58,
-      "price": 4.38,
-      "market_cap": 1204267472,
-      "change_24h": -7.64021,
-      "exchanges": [
-        "bybit",
-        "kraken"
-      ],
-      "category": "other",
-      "platforms": {
-        "binance-smart-chain": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
-        "ethereum": "0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
       "cg_id": "venice-token",
       "symbol": "VVV",
       "name": "Venice Token",
-      "rank": 59,
-      "price": 23.79,
-      "market_cap": 1180036400,
-      "change_24h": 12.23083,
+      "rank": 57,
+      "price": 24.65,
+      "market_cap": 1222592127,
+      "change_24h": 5.62738,
       "exchanges": [
         "kucoin",
         "okx",
@@ -1121,13 +1083,52 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "rain",
+      "symbol": "RAIN",
+      "name": "Rain",
+      "rank": 59,
+      "price": 0.00166371,
+      "market_cap": 1188583347,
+      "change_24h": 0.43057,
+      "exchanges": [
+        "kucoin"
+      ],
+      "category": "other",
+      "platforms": {
+        "arbitrum-one": "0x25118290e6a5f4139381d072181157035864099d"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
+      "cg_id": "memecore",
+      "symbol": "M",
+      "name": "MemeCore",
+      "rank": 60,
+      "price": 0.512707,
+      "market_cap": 1184182311,
+      "change_24h": -6.08607,
+      "exchanges": [
+        "bitget"
+      ],
+      "category": "meme",
+      "platforms": {
+        "": "",
+        "binance-smart-chain": "0x22b1458e780f8fa71e2f84502cee8b5a3cc731fa"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "htx-dao",
       "symbol": "HTX",
       "name": "HTX DAO",
       "rank": 61,
       "price": 0.00000131,
-      "market_cap": 1164820779,
-      "change_24h": 0.14281,
+      "market_cap": 1160943400,
+      "change_24h": -0.46304,
       "exchanges": [
         "kucoin",
         "bybit"
@@ -1147,9 +1148,9 @@
       "symbol": "ASTER",
       "name": "Aster",
       "rank": 62,
-      "price": 0.390071,
-      "market_cap": 986950092,
-      "change_24h": 3.93657,
+      "price": 0.389575,
+      "market_cap": 985693383,
+      "change_24h": -2.16492,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1168,13 +1169,38 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "ondo-finance",
+      "symbol": "ONDO",
+      "name": "Ondo",
+      "rank": 63,
+      "price": 0.198564,
+      "market_cap": 966874885,
+      "change_24h": -2.15042,
+      "exchanges": [
+        "kucoin",
+        "binance",
+        "okx",
+        "bybit",
+        "bitget",
+        "kraken",
+        "coinbase"
+      ],
+      "category": "rwa",
+      "platforms": {
+        "ethereum": "0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "sky",
       "symbol": "SKY",
       "name": "Sky",
-      "rank": 63,
-      "price": 0.04191181,
-      "market_cap": 974339432,
-      "change_24h": 1.21165,
+      "rank": 64,
+      "price": 0.04136627,
+      "market_cap": 961575526,
+      "change_24h": -2.50591,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1194,63 +1220,13 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "ondo-finance",
-      "symbol": "ONDO",
-      "name": "Ondo",
-      "rank": 64,
-      "price": 0.199565,
-      "market_cap": 971746962,
-      "change_24h": 0.29253,
-      "exchanges": [
-        "kucoin",
-        "binance",
-        "okx",
-        "bybit",
-        "bitget",
-        "kraken",
-        "coinbase"
-      ],
-      "category": "rwa",
-      "platforms": {
-        "ethereum": "0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
-      "cg_id": "polkadot",
-      "symbol": "DOT",
-      "name": "Polkadot",
-      "rank": 65,
-      "price": 0.545852,
-      "market_cap": 937188042,
-      "change_24h": 0.66204,
-      "exchanges": [
-        "kucoin",
-        "binance",
-        "okx",
-        "bybit",
-        "bitget",
-        "kraken",
-        "coinbase"
-      ],
-      "category": "l1",
-      "platforms": {
-        "": ""
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
       "cg_id": "morpho",
       "symbol": "MORPHO",
       "name": "Morpho",
-      "rank": 66,
-      "price": 1.32,
-      "market_cap": 934160014,
-      "change_24h": 5.13711,
+      "rank": 65,
+      "price": 1.34,
+      "market_cap": 945527468,
+      "change_24h": 1.07605,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1272,13 +1248,38 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "polkadot",
+      "symbol": "DOT",
+      "name": "Polkadot",
+      "rank": 66,
+      "price": 0.525692,
+      "market_cap": 902624847,
+      "change_24h": -3.14127,
+      "exchanges": [
+        "kucoin",
+        "binance",
+        "okx",
+        "bybit",
+        "bitget",
+        "kraken",
+        "coinbase"
+      ],
+      "category": "l1",
+      "platforms": {
+        "": ""
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "algorand",
       "symbol": "ALGO",
       "name": "Algorand",
       "rank": 67,
-      "price": 0.098228,
-      "market_cap": 892678303,
-      "change_24h": 5.65412,
+      "price": 0.09684,
+      "market_cap": 880072506,
+      "change_24h": -4.32496,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1301,9 +1302,9 @@
       "symbol": "BGB",
       "name": "Bitget Token",
       "rank": 68,
-      "price": 1.21,
-      "market_cap": 848109641,
-      "change_24h": 0.94369,
+      "price": 1.2,
+      "market_cap": 836753144,
+      "change_24h": -0.98709,
       "exchanges": [
         "bitget",
         "kraken"
@@ -1322,9 +1323,9 @@
       "symbol": "PUMP",
       "name": "Pump.fun",
       "rank": 69,
-      "price": 0.00231426,
-      "market_cap": 807291899,
-      "change_24h": 4.06549,
+      "price": 0.00237456,
+      "market_cap": 828084428,
+      "change_24h": 1.71495,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1346,10 +1347,10 @@
       "cg_id": "internet-computer",
       "symbol": "ICP",
       "name": "Internet Computer",
-      "rank": 70,
-      "price": 1.41,
-      "market_cap": 792262189,
-      "change_24h": 2.45212,
+      "rank": 71,
+      "price": 1.37,
+      "market_cap": 766254040,
+      "change_24h": -5.60235,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1370,38 +1371,13 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "ethereum-classic",
-      "symbol": "ETC",
-      "name": "Ethereum Classic",
-      "rank": 72,
-      "price": 4.62,
-      "market_cap": 735589301,
-      "change_24h": 1.46175,
-      "exchanges": [
-        "kucoin",
-        "binance",
-        "okx",
-        "bybit",
-        "bitget",
-        "kraken",
-        "coinbase"
-      ],
-      "category": "l1",
-      "platforms": {
-        "": ""
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
       "cg_id": "worldcoin-wld",
       "symbol": "WLD",
       "name": "Worldcoin",
-      "rank": 73,
-      "price": 0.187014,
-      "market_cap": 716938459,
-      "change_24h": -1.43144,
+      "rank": 72,
+      "price": 0.189786,
+      "market_cap": 727764499,
+      "change_24h": -0.53156,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1426,9 +1402,9 @@
       "symbol": "GT",
       "name": "Gate",
       "rank": 74,
-      "price": 6.1,
-      "market_cap": 714248129,
-      "change_24h": 1.36789,
+      "price": 6.05,
+      "market_cap": 707515157,
+      "change_24h": -1.97617,
       "exchanges": [],
       "category": "exchange",
       "platforms": {
@@ -1446,9 +1422,9 @@
       "symbol": "SOFID",
       "name": "SoFiUSD",
       "rank": 75,
-      "price": 0.999899,
-      "market_cap": 710459430,
-      "change_24h": -0.00384,
+      "price": 0.999191,
+      "market_cap": 704960488,
+      "change_24h": -0.01486,
       "exchanges": [
         "kraken"
       ],
@@ -1462,13 +1438,38 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "ethereum-classic",
+      "symbol": "ETC",
+      "name": "Ethereum Classic",
+      "rank": 76,
+      "price": 4.43,
+      "market_cap": 705333223,
+      "change_24h": -3.20641,
+      "exchanges": [
+        "kucoin",
+        "binance",
+        "okx",
+        "bybit",
+        "bitget",
+        "kraken",
+        "coinbase"
+      ],
+      "category": "l1",
+      "platforms": {
+        "": ""
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "arbitrum",
       "symbol": "ARB",
       "name": "Arbitrum",
       "rank": 77,
-      "price": 0.098722,
-      "market_cap": 690826631,
-      "change_24h": 0.87849,
+      "price": 0.099936,
+      "market_cap": 699318812,
+      "change_24h": 1.74911,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1489,13 +1490,33 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "pearl-2",
+      "symbol": "PEARL",
+      "name": "Pearl",
+      "rank": 78,
+      "price": 1.6,
+      "market_cap": 657551278,
+      "change_24h": -0.99915,
+      "exchanges": [
+        "kraken",
+        "coinbase"
+      ],
+      "category": "l1",
+      "platforms": {
+        "near-protocol": "prl.omft.near"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "mantle",
       "symbol": "MNT",
       "name": "Mantle",
-      "rank": 78,
-      "price": 0.204847,
-      "market_cap": 678454769,
-      "change_24h": -6.28369,
+      "rank": 79,
+      "price": 0.197686,
+      "market_cap": 654735713,
+      "change_24h": -2.76205,
       "exchanges": [
         "kucoin",
         "bybit",
@@ -1512,33 +1533,13 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "pearl-2",
-      "symbol": "PEARL",
-      "name": "Pearl",
-      "rank": 79,
-      "price": 1.63,
-      "market_cap": 668116787,
-      "change_24h": 14.16884,
-      "exchanges": [
-        "kraken",
-        "coinbase"
-      ],
-      "category": "l1",
-      "platforms": {
-        "near-protocol": "prl.omft.near"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
       "cg_id": "polygon-ecosystem-token",
       "symbol": "POL",
       "name": "POL (ex-MATIC)",
       "rank": 81,
-      "price": 0.057556,
-      "market_cap": 614022463,
-      "change_24h": 0.27669,
+      "price": 0.057541,
+      "market_cap": 613868352,
+      "change_24h": 0.0065,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1558,13 +1559,35 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "kaspa",
+      "symbol": "KAS",
+      "name": "Kaspa",
+      "rank": 82,
+      "price": 0.02186868,
+      "market_cap": 609316357,
+      "change_24h": 1.75843,
+      "exchanges": [
+        "kucoin",
+        "bybit",
+        "bitget",
+        "kraken"
+      ],
+      "category": "l1",
+      "platforms": {
+        "": ""
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "jupiter-exchange-solana",
       "symbol": "JUP",
       "name": "Jupiter",
-      "rank": 82,
-      "price": 0.182082,
-      "market_cap": 604396903,
-      "change_24h": 0.37177,
+      "rank": 83,
+      "price": 0.181192,
+      "market_cap": 601444357,
+      "change_24h": -1.13537,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1587,34 +1610,12 @@
       "cg_id": "pi-network",
       "symbol": "PI",
       "name": "Pi Network",
-      "rank": 83,
-      "price": 0.052743,
-      "market_cap": 603548228,
-      "change_24h": -1.6754,
-      "exchanges": [
-        "okx",
-        "bitget",
-        "kraken"
-      ],
-      "category": "l1",
-      "platforms": {
-        "": ""
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
-      "cg_id": "kaspa",
-      "symbol": "KAS",
-      "name": "Kaspa",
       "rank": 84,
-      "price": 0.02160385,
-      "market_cap": 601923303,
-      "change_24h": 0.3472,
+      "price": 0.051391,
+      "market_cap": 588306298,
+      "change_24h": -2.26687,
       "exchanges": [
-        "kucoin",
-        "bybit",
+        "okx",
         "bitget",
         "kraken"
       ],
@@ -1627,25 +1628,25 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "midnight-3",
-      "symbol": "NIGHT",
-      "name": "Midnight",
+      "cg_id": "lighter",
+      "symbol": "LIT",
+      "name": "Lighter",
       "rank": 85,
-      "price": 0.0344883,
-      "market_cap": 572760900,
-      "change_24h": 0.31159,
+      "price": 2.29,
+      "market_cap": 572516439,
+      "change_24h": 4.60279,
       "exchanges": [
         "kucoin",
-        "binance",
         "okx",
         "bybit",
         "bitget",
-        "kraken"
+        "kraken",
+        "coinbase"
       ],
-      "category": "l1",
+      "category": "other",
       "platforms": {
-        "cardano": "0691b2fecca1ac4f53cb6dfb00b7013e561d1f34403b957cbb5af1fa4e49474854",
-        "binance-smart-chain": "0xfe930c2d63aed9b82fc4dbc801920dd2c1a3224f"
+        "ethereum": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
+        "robinhood": "0xeeca2e7dc194a320d349122d88259bb9595a4cb0"
       },
       "networks": [],
       "last_updated": "2026-12-16",
@@ -1656,9 +1657,9 @@
       "symbol": "BDX",
       "name": "Beldex",
       "rank": 86,
-      "price": 0.0687,
-      "market_cap": 540839662,
-      "change_24h": 2.29999,
+      "price": 0.069485,
+      "market_cap": 547020072,
+      "change_24h": 0.36673,
       "exchanges": [
         "kucoin"
       ],
@@ -1675,9 +1676,9 @@
       "symbol": "RENDER",
       "name": "Render",
       "rank": 87,
-      "price": 0.969278,
-      "market_cap": 539475817,
-      "change_24h": -0.0935,
+      "price": 0.976856,
+      "market_cap": 543694025,
+      "change_24h": 0.12087,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1697,50 +1698,25 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "lighter",
-      "symbol": "LIT",
-      "name": "Lighter",
+      "cg_id": "midnight-3",
+      "symbol": "NIGHT",
+      "name": "Midnight",
       "rank": 88,
-      "price": 2.15,
-      "market_cap": 537164415,
-      "change_24h": 10.98622,
+      "price": 0.03230373,
+      "market_cap": 536480883,
+      "change_24h": -7.32658,
       "exchanges": [
         "kucoin",
+        "binance",
         "okx",
         "bybit",
         "bitget",
-        "kraken",
-        "coinbase"
-      ],
-      "category": "other",
-      "platforms": {
-        "ethereum": "0x232ce3bd40fcd6f80f3d55a522d03f25df784ee2",
-        "robinhood": "0xeeca2e7dc194a320d349122d88259bb9595a4cb0"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
-      "cg_id": "nexo",
-      "symbol": "NEXO",
-      "name": "NEXO",
-      "rank": 91,
-      "price": 0.507626,
-      "market_cap": 507626107,
-      "change_24h": 2.66913,
-      "exchanges": [
-        "binance",
-        "bybit",
         "kraken"
       ],
-      "category": "exchange",
+      "category": "l1",
       "platforms": {
-        "ethereum": "0xb62132e35a6c13ee1ee0f84dc5d40bad8d815206",
-        "energi": "0x04640dc771edd73cbeb934fb5461674830baea11",
-        "fantom": "0x7c598c96d02398d89fbcb9d41eab3df0c16f227d",
-        "sora": "0x003005b2417b5046455e73f7fc39779a013f1a33b4518bcd83a790900dca49ff",
-        "polygon-pos": "0x41b3966b4ff7b427969ddf5da3627d6aeae9a48e"
+        "cardano": "0691b2fecca1ac4f53cb6dfb00b7013e561d1f34403b957cbb5af1fa4e49474854",
+        "binance-smart-chain": "0xfe930c2d63aed9b82fc4dbc801920dd2c1a3224f"
       },
       "networks": [],
       "last_updated": "2026-12-16",
@@ -1750,10 +1726,10 @@
       "cg_id": "cosmos",
       "symbol": "ATOM",
       "name": "Cosmos Hub",
-      "rank": 92,
-      "price": 0.919776,
-      "market_cap": 503659077,
-      "change_24h": -1.15398,
+      "rank": 91,
+      "price": 0.927647,
+      "market_cap": 508055841,
+      "change_24h": -0.46445,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1781,13 +1757,38 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "nexo",
+      "symbol": "NEXO",
+      "name": "NEXO",
+      "rank": 92,
+      "price": 0.505642,
+      "market_cap": 505641923,
+      "change_24h": -2.03268,
+      "exchanges": [
+        "binance",
+        "bybit",
+        "kraken"
+      ],
+      "category": "exchange",
+      "platforms": {
+        "ethereum": "0xb62132e35a6c13ee1ee0f84dc5d40bad8d815206",
+        "energi": "0x04640dc771edd73cbeb934fb5461674830baea11",
+        "fantom": "0x7c598c96d02398d89fbcb9d41eab3df0c16f227d",
+        "sora": "0x003005b2417b5046455e73f7fc39779a013f1a33b4518bcd83a790900dca49ff",
+        "polygon-pos": "0x41b3966b4ff7b427969ddf5da3627d6aeae9a48e"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "injective-protocol",
       "symbol": "INJ",
       "name": "Injective",
-      "rank": 96,
-      "price": 4.73,
-      "market_cap": 473263026,
-      "change_24h": 0.13548,
+      "rank": 95,
+      "price": 4.71,
+      "market_cap": 471491364,
+      "change_24h": -0.58633,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1815,10 +1816,10 @@
       "cg_id": "xdce-crowd-sale",
       "symbol": "XDC",
       "name": "XDC Network",
-      "rank": 97,
-      "price": 0.02357838,
-      "market_cap": 470310638,
-      "change_24h": -1.71176,
+      "rank": 96,
+      "price": 0.0235137,
+      "market_cap": 469020466,
+      "change_24h": -0.58113,
       "exchanges": [
         "kucoin",
         "bybit",
@@ -1839,8 +1840,8 @@
       "name": "PancakeSwap",
       "rank": 98,
       "price": 1.36,
-      "market_cap": 439411837,
-      "change_24h": 2.38128,
+      "market_cap": 458212248,
+      "change_24h": -0.14779,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1867,33 +1868,13 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "kucoin-shares",
-      "symbol": "KCS",
-      "name": "KuCoin",
-      "rank": 99,
-      "price": 2.92,
-      "market_cap": 408064148,
-      "change_24h": -10.95955,
-      "exchanges": [
-        "kucoin",
-        "bybit"
-      ],
-      "category": "exchange",
-      "platforms": {
-        "": ""
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
       "cg_id": "layerzero",
       "symbol": "ZRO",
       "name": "LayerZero",
-      "rank": 100,
-      "price": 0.616155,
-      "market_cap": 403837917,
-      "change_24h": 3.75569,
+      "rank": 99,
+      "price": 0.646117,
+      "market_cap": 423475602,
+      "change_24h": 4.32905,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1921,10 +1902,10 @@
       "cg_id": "hash-2",
       "symbol": "HASH",
       "name": "Provenance Blockchain",
-      "rank": 101,
-      "price": 0.00645782,
-      "market_cap": 396450572,
-      "change_24h": -0.87967,
+      "rank": 100,
+      "price": 0.00642964,
+      "market_cap": 394877172,
+      "change_24h": -0.73864,
       "exchanges": [],
       "category": "rwa",
       "platforms": {
@@ -1935,13 +1916,50 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "kucoin-shares",
+      "symbol": "KCS",
+      "name": "KuCoin",
+      "rank": 101,
+      "price": 2.82,
+      "market_cap": 394207598,
+      "change_24h": 4.52787,
+      "exchanges": [
+        "kucoin",
+        "bybit"
+      ],
+      "category": "exchange",
+      "platforms": {
+        "": ""
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
+      "cg_id": "ape-and-pepe",
+      "symbol": "APEPE",
+      "name": "Ape and Pepe",
+      "rank": 102,
+      "price": 0.00000171,
+      "market_cap": 359868292,
+      "change_24h": 11.04021,
+      "exchanges": [],
+      "category": "meme",
+      "platforms": {
+        "polygon-pos": "0xa3f751662e282e83ec3cbc387d225ca56dd63d3a"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "bittorrent",
       "symbol": "BTT",
       "name": "BitTorrent",
-      "rank": 102,
-      "price": 3.69747e-7,
-      "market_cap": 358052127,
-      "change_24h": -0.58189,
+      "rank": 103,
+      "price": 3.69433e-7,
+      "market_cap": 357747986,
+      "change_24h": 0.07171,
       "exchanges": [
         "kucoin",
         "binance",
@@ -1962,59 +1980,13 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "flare-networks",
-      "symbol": "FLR",
-      "name": "Flare",
-      "rank": 103,
-      "price": 0.00400177,
-      "market_cap": 352578713,
-      "change_24h": 1.30446,
-      "exchanges": [
-        "kucoin",
-        "okx",
-        "bybit",
-        "kraken",
-        "coinbase"
-      ],
-      "category": "l1",
-      "platforms": {
-        "": ""
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
-      "cg_id": "dash",
-      "symbol": "DASH",
-      "name": "Dash",
-      "rank": 104,
-      "price": 26.99,
-      "market_cap": 347296884,
-      "change_24h": 2.43302,
-      "exchanges": [
-        "kucoin",
-        "binance",
-        "okx",
-        "kraken",
-        "coinbase"
-      ],
-      "category": "l1",
-      "platforms": {
-        "": ""
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
       "cg_id": "ether-fi",
       "symbol": "ETHFI",
       "name": "Ether.fi",
-      "rank": 105,
-      "price": 0.345717,
-      "market_cap": 345211220,
-      "change_24h": 5.14047,
+      "rank": 104,
+      "price": 0.35626,
+      "market_cap": 355738932,
+      "change_24h": 1.94793,
       "exchanges": [
         "kucoin",
         "binance",
@@ -2036,13 +2008,84 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "flare-networks",
+      "symbol": "FLR",
+      "name": "Flare",
+      "rank": 105,
+      "price": 0.0039289,
+      "market_cap": 346226633,
+      "change_24h": -2.30047,
+      "exchanges": [
+        "kucoin",
+        "okx",
+        "bybit",
+        "kraken",
+        "coinbase"
+      ],
+      "category": "l1",
+      "platforms": {
+        "": ""
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
+      "cg_id": "dash",
+      "symbol": "DASH",
+      "name": "Dash",
+      "rank": 106,
+      "price": 26.33,
+      "market_cap": 338782562,
+      "change_24h": -1.82189,
+      "exchanges": [
+        "kucoin",
+        "binance",
+        "okx",
+        "kraken",
+        "coinbase"
+      ],
+      "category": "l1",
+      "platforms": {
+        "": ""
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
+      "cg_id": "filecoin",
+      "symbol": "FIL",
+      "name": "Filecoin",
+      "rank": 107,
+      "price": 0.39281,
+      "market_cap": 336980721,
+      "change_24h": 2.77414,
+      "exchanges": [
+        "kucoin",
+        "binance",
+        "okx",
+        "bybit",
+        "bitget",
+        "kraken",
+        "coinbase"
+      ],
+      "category": "l1",
+      "platforms": {
+        "": ""
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "derive",
       "symbol": "DRV",
       "name": "Derive",
-      "rank": 106,
-      "price": 0.3145,
-      "market_cap": 334400622,
-      "change_24h": 8.73996,
+      "rank": 108,
+      "price": 0.306379,
+      "market_cap": 325765472,
+      "change_24h": -0.62803,
       "exchanges": [
         "kraken",
         "coinbase"
@@ -2061,17 +2104,67 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "ape-and-pepe",
-      "symbol": "APEPE",
-      "name": "Ape and Pepe",
-      "rank": 107,
-      "price": 0.0000016,
-      "market_cap": 335173209,
-      "change_24h": 4.92824,
-      "exchanges": [],
-      "category": "meme",
+      "cg_id": "vechain",
+      "symbol": "VET",
+      "name": "VeChain",
+      "rank": 109,
+      "price": 0.00375243,
+      "market_cap": 322652716,
+      "change_24h": -0.46629,
+      "exchanges": [
+        "kucoin",
+        "binance",
+        "bybit",
+        "bitget",
+        "kraken",
+        "coinbase"
+      ],
+      "category": "l1",
       "platforms": {
-        "polygon-pos": "0xa3f751662e282e83ec3cbc387d225ca56dd63d3a"
+        "vechain": ""
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
+      "cg_id": "blockstack",
+      "symbol": "STX",
+      "name": "Stacks",
+      "rank": 110,
+      "price": 0.169969,
+      "market_cap": 321372914,
+      "change_24h": -7.8761,
+      "exchanges": [
+        "kucoin",
+        "binance",
+        "okx",
+        "bybit",
+        "bitget",
+        "kraken",
+        "coinbase"
+      ],
+      "category": "l1",
+      "platforms": {
+        "": ""
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
+      "cg_id": "kinesis-gold",
+      "symbol": "KAU",
+      "name": "Kinesis Gold",
+      "rank": 111,
+      "price": 117.23,
+      "market_cap": 316706105,
+      "change_24h": -0.97064,
+      "exchanges": [],
+      "category": "rwa",
+      "platforms": {
+        "": "",
+        "ethereum": "0x14dab79fd7b7b3f748d434812fd6a9aac460ea52"
       },
       "networks": [],
       "last_updated": "2026-12-16",
@@ -2081,10 +2174,10 @@
       "cg_id": "starknet",
       "symbol": "STRK",
       "name": "Starknet",
-      "rank": 108,
-      "price": 0.04135156,
-      "market_cap": 333942954,
-      "change_24h": -0.7729,
+      "rank": 112,
+      "price": 0.03885296,
+      "market_cap": 313764964,
+      "change_24h": -11.68883,
       "exchanges": [
         "kucoin",
         "binance",
@@ -2105,105 +2198,13 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "blockstack",
-      "symbol": "STX",
-      "name": "Stacks",
-      "rank": 109,
-      "price": 0.176719,
-      "market_cap": 334113567,
-      "change_24h": -3.14653,
-      "exchanges": [
-        "kucoin",
-        "binance",
-        "okx",
-        "bybit",
-        "bitget",
-        "kraken",
-        "coinbase"
-      ],
-      "category": "l1",
-      "platforms": {
-        "": ""
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
-      "cg_id": "filecoin",
-      "symbol": "FIL",
-      "name": "Filecoin",
-      "rank": 110,
-      "price": 0.383296,
-      "market_cap": 328731269,
-      "change_24h": 3.34853,
-      "exchanges": [
-        "kucoin",
-        "binance",
-        "okx",
-        "bybit",
-        "bitget",
-        "kraken",
-        "coinbase"
-      ],
-      "category": "l1",
-      "platforms": {
-        "": ""
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
-      "cg_id": "vechain",
-      "symbol": "VET",
-      "name": "VeChain",
-      "rank": 111,
-      "price": 0.00379009,
-      "market_cap": 325891148,
-      "change_24h": 1.46422,
-      "exchanges": [
-        "kucoin",
-        "binance",
-        "bybit",
-        "bitget",
-        "kraken",
-        "coinbase"
-      ],
-      "category": "l1",
-      "platforms": {
-        "vechain": ""
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
-      "cg_id": "kinesis-gold",
-      "symbol": "KAU",
-      "name": "Kinesis Gold",
-      "rank": 112,
-      "price": 118.9,
-      "market_cap": 321215506,
-      "change_24h": -0.47652,
-      "exchanges": [],
-      "category": "rwa",
-      "platforms": {
-        "": "",
-        "ethereum": "0x14dab79fd7b7b3f748d434812fd6a9aac460ea52"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
       "cg_id": "pyth-network",
       "symbol": "PYTH",
       "name": "Pyth Network",
       "rank": 113,
-      "price": 0.03984119,
-      "market_cap": 313747705,
-      "change_24h": 0.99733,
+      "price": 0.03922413,
+      "market_cap": 308888387,
+      "change_24h": -2.32567,
       "exchanges": [
         "kucoin",
         "binance",
@@ -2228,9 +2229,9 @@
       "symbol": "ADI",
       "name": "ADI",
       "rank": 114,
-      "price": 6.9,
-      "market_cap": 301305339,
-      "change_24h": -0.29406,
+      "price": 6.94,
+      "market_cap": 303238666,
+      "change_24h": -0.14075,
       "exchanges": [
         "kucoin",
         "kraken"
@@ -2244,13 +2245,37 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "raydium",
+      "symbol": "RAY",
+      "name": "Raydium",
+      "rank": 116,
+      "price": 1.1,
+      "market_cap": 297052178,
+      "change_24h": 3.40695,
+      "exchanges": [
+        "kucoin",
+        "binance",
+        "okx",
+        "bitget",
+        "kraken",
+        "coinbase"
+      ],
+      "category": "exchange",
+      "platforms": {
+        "solana": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "aptos",
       "symbol": "APT",
       "name": "Aptos",
-      "rank": 116,
-      "price": 0.318969,
-      "market_cap": 285486180,
-      "change_24h": 0.29624,
+      "rank": 117,
+      "price": 0.31923,
+      "market_cap": 285729942,
+      "change_24h": -2.09585,
       "exchanges": [
         "kucoin",
         "binance",
@@ -2269,37 +2294,13 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "raydium",
-      "symbol": "RAY",
-      "name": "Raydium",
-      "rank": 117,
-      "price": 1.049,
-      "market_cap": 283450780,
-      "change_24h": 1.25114,
-      "exchanges": [
-        "kucoin",
-        "binance",
-        "okx",
-        "bitget",
-        "kraken",
-        "coinbase"
-      ],
-      "category": "exchange",
-      "platforms": {
-        "solana": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
       "cg_id": "bitcoin-cash-sv",
       "symbol": "BSV",
       "name": "Bitcoin SV",
-      "rank": 118,
-      "price": 13.87,
-      "market_cap": 279095685,
-      "change_24h": -0.11495,
+      "rank": 119,
+      "price": 13.74,
+      "market_cap": 276434341,
+      "change_24h": -2.89519,
       "exchanges": [
         "bitget"
       ],
@@ -2316,9 +2317,9 @@
       "symbol": "TRUMP",
       "name": "Official Trump",
       "rank": 120,
-      "price": 0.811245,
-      "market_cap": 270848828,
-      "change_24h": 12.51628,
+      "price": 0.778225,
+      "market_cap": 259824593,
+      "change_24h": 1.81925,
       "exchanges": [
         "kucoin",
         "binance",
@@ -2337,34 +2338,13 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "apxusd",
-      "symbol": "APXUSD",
-      "name": "apxUSD",
-      "rank": 121,
-      "price": 0.91585,
-      "market_cap": 255315726,
-      "change_24h": 0.39774,
-      "exchanges": [],
-      "category": "stable",
-      "platforms": {
-        "ethereum": "0x98a878b1cd98131b271883b390f68d2c90674665",
-        "base": "0xd993935e13851dd7517af10687ec7e5022127228",
-        "binance-smart-chain": "0x6b3788fd6604bbf03c5378d24e57bb334baad4af",
-        "solana": "HAYQtfJEQ9DbDbaHEhxfGsWbSZ3ywthdsVB3PuB72DYe",
-        "monad": "0x3d78455e22d5dd49709ec135a59cb1c5a87ac3c6"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
       "cg_id": "aero",
       "symbol": "AERO",
       "name": "Aero",
-      "rank": 122,
-      "price": 0.320893,
-      "market_cap": 254100073,
-      "change_24h": 1.58131,
+      "rank": 121,
+      "price": 0.324213,
+      "market_cap": 256748743,
+      "change_24h": 0.27696,
       "exchanges": [
         "kucoin",
         "binance",
@@ -2383,13 +2363,36 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "apxusd",
+      "symbol": "APXUSD",
+      "name": "apxUSD",
+      "rank": 124,
+      "price": 0.900844,
+      "market_cap": 251289314,
+      "change_24h": -2.22703,
+      "exchanges": [
+        "kraken"
+      ],
+      "category": "stable",
+      "platforms": {
+        "ethereum": "0x98a878b1cd98131b271883b390f68d2c90674665",
+        "base": "0xd993935e13851dd7517af10687ec7e5022127228",
+        "binance-smart-chain": "0x6b3788fd6604bbf03c5378d24e57bb334baad4af",
+        "solana": "HAYQtfJEQ9DbDbaHEhxfGsWbSZ3ywthdsVB3PuB72DYe",
+        "monad": "0x3d78455e22d5dd49709ec135a59cb1c5a87ac3c6"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "sun-token",
       "symbol": "SUN",
       "name": "Sun Token",
-      "rank": 124,
-      "price": 0.01309778,
-      "market_cap": 251673267,
-      "change_24h": -0.29308,
+      "rank": 125,
+      "price": 0.01305695,
+      "market_cap": 250888637,
+      "change_24h": -0.31578,
       "exchanges": [
         "kucoin",
         "binance",
@@ -2428,13 +2431,47 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "tradable-na-rent-financing-platform-sstn",
+      "symbol": "PC0000031",
+      "name": "Tradable NA Rent Financing Platform SSTN",
+      "rank": 127,
+      "price": 1,
+      "market_cap": 227500000,
+      "change_24h": null,
+      "exchanges": [],
+      "category": "rwa",
+      "platforms": {
+        "zksync": "0xac4de1e9a9e83524f24af77972dd39d588de8164"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
+      "cg_id": "btse-token",
+      "symbol": "BTSE",
+      "name": "BTSE Token",
+      "rank": 128,
+      "price": 1.39,
+      "market_cap": 225980067,
+      "change_24h": 2.3495,
+      "exchanges": [],
+      "category": "exchange",
+      "platforms": {
+        "ethereum": "0x666d875c600aa06ac1cf15641361dec3b00432ef"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "celestia",
       "symbol": "TIA",
       "name": "Celestia",
-      "rank": 127,
-      "price": 0.233124,
-      "market_cap": 233014508,
-      "change_24h": 3.97356,
+      "rank": 129,
+      "price": 0.22444,
+      "market_cap": 224334797,
+      "change_24h": -2.82936,
       "exchanges": [
         "kucoin",
         "binance",
@@ -2455,30 +2492,13 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "tradable-na-rent-financing-platform-sstn",
-      "symbol": "PC0000031",
-      "name": "Tradable NA Rent Financing Platform SSTN",
-      "rank": 128,
-      "price": 1,
-      "market_cap": 227500000,
-      "change_24h": null,
-      "exchanges": [],
-      "category": "rwa",
-      "platforms": {
-        "zksync": "0xac4de1e9a9e83524f24af77972dd39d588de8164"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
       "cg_id": "spx6900",
       "symbol": "SPX",
       "name": "SPX6900",
-      "rank": 129,
-      "price": 0.242085,
-      "market_cap": 225378119,
-      "change_24h": 8.59589,
+      "rank": 130,
+      "price": 0.23669,
+      "market_cap": 220355575,
+      "change_24h": -0.86451,
       "exchanges": [
         "kucoin",
         "bybit",
@@ -2497,30 +2517,13 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "btse-token",
-      "symbol": "BTSE",
-      "name": "BTSE Token",
-      "rank": 130,
-      "price": 1.38,
-      "market_cap": 223503594,
-      "change_24h": 2.22883,
-      "exchanges": [],
-      "category": "exchange",
-      "platforms": {
-        "ethereum": "0x666d875c600aa06ac1cf15641361dec3b00432ef"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
       "cg_id": "usa",
       "symbol": "USAT",
       "name": "USAT",
       "rank": 132,
-      "price": 0.998788,
-      "market_cap": 214507285,
-      "change_24h": -0.01345,
+      "price": 0.998659,
+      "market_cap": 214479631,
+      "change_24h": -0.00495,
       "exchanges": [
         "okx",
         "bybit",
@@ -2538,36 +2541,13 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "grass",
-      "symbol": "GRASS",
-      "name": "Grass",
-      "rank": 133,
-      "price": 0.289557,
-      "market_cap": 212512171,
-      "change_24h": 1.38629,
-      "exchanges": [
-        "kucoin",
-        "okx",
-        "bybit",
-        "bitget",
-        "kraken"
-      ],
-      "category": "other",
-      "platforms": {
-        "solana": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
       "cg_id": "stable-2",
       "symbol": "STABLE",
       "name": "​​Stable",
-      "rank": 134,
-      "price": 0.01161983,
-      "market_cap": 209144179,
-      "change_24h": 3.08769,
+      "rank": 133,
+      "price": 0.01165986,
+      "market_cap": 209864661,
+      "change_24h": 2.83824,
       "exchanges": [
         "kucoin",
         "bybit",
@@ -2587,22 +2567,23 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "olympus",
-      "symbol": "OHM",
-      "name": "Olympus",
-      "rank": 135,
-      "price": 14.03,
-      "market_cap": 208322199,
-      "change_24h": -0.09761,
-      "exchanges": [],
+      "cg_id": "grass",
+      "symbol": "GRASS",
+      "name": "Grass",
+      "rank": 134,
+      "price": 0.27941,
+      "market_cap": 205065295,
+      "change_24h": -5.52001,
+      "exchanges": [
+        "kucoin",
+        "okx",
+        "bybit",
+        "bitget",
+        "kraken"
+      ],
       "category": "other",
       "platforms": {
-        "ethereum": "0x64aa3364f17a4d01c6f1751fd97c2bd3d7e7f1d5",
-        "berachain": "0x18878df23e2a36f81e820e4b47b4a40576d3159c",
-        "optimistic-ethereum": "0x060cb087a9730e13aa191f31a6d86bff8dfcdcc0",
-        "solana": "2Xva1NeLRuBFdK41gEuXqgeWtnKKDve9PKeCnMEpNG6K",
-        "base": "0x060cb087a9730e13aa191f31a6d86bff8dfcdcc0",
-        "arbitrum-one": "0xf0cb2dc0db5e6c66b9a70ac27b06b878da017028"
+        "solana": "Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs"
       },
       "networks": [],
       "last_updated": "2026-12-16",
@@ -2612,10 +2593,10 @@
       "cg_id": "ozone-chain",
       "symbol": "OZO",
       "name": "Ozone Chain",
-      "rank": 136,
-      "price": 0.209924,
-      "market_cap": 201722779,
-      "change_24h": -0.05011,
+      "rank": 135,
+      "price": 0.210249,
+      "market_cap": 202034998,
+      "change_24h": 0.32217,
       "exchanges": [],
       "category": "l1",
       "platforms": {
@@ -2629,10 +2610,10 @@
       "cg_id": "beam-2",
       "symbol": "BEAM",
       "name": "Beam",
-      "rank": 137,
-      "price": 0.0034746,
-      "market_cap": 199740425,
-      "change_24h": -1.46636,
+      "rank": 136,
+      "price": 0.0034669,
+      "market_cap": 199297809,
+      "change_24h": -5.58177,
       "exchanges": [
         "binance",
         "bybit",
@@ -2655,10 +2636,10 @@
       "cg_id": "pudgy-penguins",
       "symbol": "PENGU",
       "name": "Pudgy Penguins",
-      "rank": 138,
-      "price": 0.00309694,
-      "market_cap": 194675110,
-      "change_24h": 5.12826,
+      "rank": 137,
+      "price": 0.00314828,
+      "market_cap": 197902138,
+      "change_24h": 2.46526,
       "exchanges": [
         "kucoin",
         "binance",
@@ -2683,21 +2664,19 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "sei-network",
-      "symbol": "SEI",
-      "name": "Sei",
-      "rank": 139,
-      "price": 0.02891199,
-      "market_cap": 194187344,
-      "change_24h": 2.31106,
+      "cg_id": "terra-luna",
+      "symbol": "LUNC",
+      "name": "Terra Luna Classic",
+      "rank": 138,
+      "price": 0.0000357,
+      "market_cap": 197185943,
+      "change_24h": 0.98777,
       "exchanges": [
         "kucoin",
         "binance",
-        "okx",
         "bybit",
         "bitget",
-        "kraken",
-        "coinbase"
+        "kraken"
       ],
       "category": "l1",
       "platforms": {
@@ -2708,13 +2687,35 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "olympus",
+      "symbol": "OHM",
+      "name": "Olympus",
+      "rank": 139,
+      "price": 13.07,
+      "market_cap": 194065463,
+      "change_24h": -7.33352,
+      "exchanges": [],
+      "category": "other",
+      "platforms": {
+        "ethereum": "0x64aa3364f17a4d01c6f1751fd97c2bd3d7e7f1d5",
+        "berachain": "0x18878df23e2a36f81e820e4b47b4a40576d3159c",
+        "optimistic-ethereum": "0x060cb087a9730e13aa191f31a6d86bff8dfcdcc0",
+        "solana": "2Xva1NeLRuBFdK41gEuXqgeWtnKKDve9PKeCnMEpNG6K",
+        "base": "0x060cb087a9730e13aa191f31a6d86bff8dfcdcc0",
+        "arbitrum-one": "0xf0cb2dc0db5e6c66b9a70ac27b06b878da017028"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "curve-dao-token",
       "symbol": "CRV",
       "name": "Curve DAO",
       "rank": 140,
-      "price": 0.121385,
-      "market_cap": 193634346,
-      "change_24h": 4.12903,
+      "price": 0.121806,
+      "market_cap": 194348975,
+      "change_24h": -1.07796,
       "exchanges": [
         "kucoin",
         "binance",
@@ -2741,59 +2742,38 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "terra-luna",
-      "symbol": "LUNC",
-      "name": "Terra Luna Classic",
+      "cg_id": "sentient",
+      "symbol": "SENT",
+      "name": "Sentient",
       "rank": 141,
-      "price": 0.00003507,
-      "market_cap": 193687345,
-      "change_24h": -1.88162,
+      "price": 0.02676041,
+      "market_cap": 193688725,
+      "change_24h": 17.17629,
       "exchanges": [
         "kucoin",
         "binance",
+        "okx",
         "bybit",
         "bitget",
-        "kraken"
-      ],
-      "category": "l1",
-      "platforms": {
-        "": ""
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
-      "cg_id": "cap-4",
-      "symbol": "CAP",
-      "name": "Cap",
-      "rank": 142,
-      "price": 0.123954,
-      "market_cap": 193367522,
-      "change_24h": -3.3635,
-      "exchanges": [
-        "kucoin",
-        "bybit",
         "kraken",
         "coinbase"
       ],
-      "category": "other",
+      "category": "l1",
       "platforms": {
-        "ethereum": "0x99991c6aabba5a096f24f250b73580f5179b9999",
-        "binance-smart-chain": "0x99991c6aabba5a096f24f250b73580f5179b9999"
+        "ethereum": "0x56a3ba04e95d34268a19b2a4474dc979babdaf76"
       },
       "networks": [],
       "last_updated": "2026-12-16",
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "monad",
-      "symbol": "MON",
-      "name": "Monad",
-      "rank": 143,
-      "price": 0.00741783,
-      "market_cap": 192421746,
-      "change_24h": -4.2409,
+      "cg_id": "sei-network",
+      "symbol": "SEI",
+      "name": "Sei",
+      "rank": 142,
+      "price": 0.02847972,
+      "market_cap": 191284013,
+      "change_24h": -1.98384,
       "exchanges": [
         "kucoin",
         "binance",
@@ -2806,6 +2786,28 @@
       "category": "l1",
       "platforms": {
         "": ""
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
+      "cg_id": "o1-exchange",
+      "symbol": "O",
+      "name": "o1.exchange",
+      "rank": 143,
+      "price": 1.18,
+      "market_cap": 188259680,
+      "change_24h": 14.4608,
+      "exchanges": [
+        "kucoin",
+        "bitget",
+        "coinbase"
+      ],
+      "category": "other",
+      "platforms": {
+        "base": "0x182fa643e5f29d5eca75e7b9cf9336a3fe4620b2",
+        "binance-smart-chain": "0x500a02a20b0b0a3f3efccfc0559543f5743bd1c4"
       },
       "networks": [],
       "last_updated": "2026-12-16",
@@ -2816,9 +2818,9 @@
       "symbol": "XTZ",
       "name": "Tezos",
       "rank": 144,
-      "price": 0.172673,
-      "market_cap": 190636041,
-      "change_24h": -0.04529,
+      "price": 0.169678,
+      "market_cap": 187341606,
+      "change_24h": -2.33323,
       "exchanges": [
         "kucoin",
         "binance",
@@ -2837,13 +2839,53 @@
       "coverage_source": "coingecko"
     },
     {
+      "cg_id": "kaia",
+      "symbol": "KAIA",
+      "name": "Kaia",
+      "rank": 145,
+      "price": 0.02875243,
+      "market_cap": 186645788,
+      "change_24h": 3.24466,
+      "exchanges": [
+        "kucoin",
+        "binance",
+        "okx",
+        "bybit",
+        "bitget"
+      ],
+      "category": "l1",
+      "platforms": {
+        "": ""
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
+      "cg_id": "usx",
+      "symbol": "USX",
+      "name": "USX",
+      "rank": 147,
+      "price": 0.999074,
+      "market_cap": 185082186,
+      "change_24h": -0.0204,
+      "exchanges": [],
+      "category": "stable",
+      "platforms": {
+        "solana": "6FrrzDk5mQARGc1TDYoyVnSyRdds1t4PbtohCD6p3tgG"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko"
+    },
+    {
       "cg_id": "fetch-ai",
       "symbol": "FET",
       "name": "Artificial Superintelligence Alliance",
-      "rank": 145,
-      "price": 0.082266,
-      "market_cap": 190157948,
-      "change_24h": -0.37195,
+      "rank": 148,
+      "price": 0.080272,
+      "market_cap": 185548531,
+      "change_24h": -0.78453,
       "exchanges": [
         "kucoin",
         "binance",
@@ -2865,36 +2907,13 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "kaia",
-      "symbol": "KAIA",
-      "name": "Kaia",
-      "rank": 147,
-      "price": 0.02877691,
-      "market_cap": 186791337,
-      "change_24h": 6.80061,
-      "exchanges": [
-        "kucoin",
-        "binance",
-        "okx",
-        "bybit",
-        "bitget"
-      ],
-      "category": "l1",
-      "platforms": {
-        "": ""
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
       "cg_id": "unibase",
       "symbol": "UB",
       "name": "Unibase",
-      "rank": 148,
-      "price": 0.0748,
-      "market_cap": 186999254,
-      "change_24h": 9.87489,
+      "rank": 149,
+      "price": 0.073879,
+      "market_cap": 184697958,
+      "change_24h": 3.37403,
       "exchanges": [
         "kucoin"
       ],
@@ -2908,40 +2927,25 @@
       "coverage_source": "coingecko"
     },
     {
-      "cg_id": "usx",
-      "symbol": "USX",
-      "name": "USX",
-      "rank": 149,
-      "price": 0.999062,
-      "market_cap": 185079979,
-      "change_24h": -0.01104,
-      "exchanges": [],
-      "category": "stable",
-      "platforms": {
-        "solana": "6FrrzDk5mQARGc1TDYoyVnSyRdds1t4PbtohCD6p3tgG"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko"
-    },
-    {
-      "cg_id": "societe-generale-forge-eurcv",
-      "symbol": "EURCV",
-      "name": "EUR CoinVertible",
+      "cg_id": "monad",
+      "symbol": "MON",
+      "name": "Monad",
       "rank": 150,
-      "price": 1.073,
-      "market_cap": 183479535,
-      "change_24h": 0.07127,
+      "price": 0.00716486,
+      "market_cap": 185859711,
+      "change_24h": -2.66587,
       "exchanges": [
-        "kraken"
+        "kucoin",
+        "binance",
+        "okx",
+        "bybit",
+        "bitget",
+        "kraken",
+        "coinbase"
       ],
-      "category": "stable",
+      "category": "l1",
       "platforms": {
-        "ethereum": "0x5f7827fdeb7c20b443265fc2f40845b715385ff2",
-        "canton-network": "EURCV",
-        "solana": "DghpMkatCiUsofbTmid3M3kAbDTPqDwKiYHnudXeGG52",
-        "stellar": "CANKBYNNAYKEZXLB655F2UPNTAZFK5HILZUXL7ZTFR3NF6LKDSVY7KFH",
-        "xrp": "4555524356000000000000000000000000000000.rUNaS5sqRuxZz6V7rBGhoSaZiVYA3ut4UL"
+        "": ""
       },
       "networks": [],
       "last_updated": "2026-12-16",
@@ -2951,10 +2955,10 @@
       "cg_id": "bonk",
       "symbol": "BONK",
       "name": "Bonk",
-      "rank": 162,
-      "price": 0.0000018,
-      "market_cap": 158781157,
-      "change_24h": 2.16538,
+      "rank": 163,
+      "price": 0.00000181,
+      "market_cap": 159425026,
+      "change_24h": 1.18528,
       "exchanges": [
         "kucoin",
         "binance",
@@ -2984,10 +2988,10 @@
       "cg_id": "optimism",
       "symbol": "OP",
       "name": "Optimism",
-      "rank": 176,
-      "price": 0.061692,
-      "market_cap": 141157396,
-      "change_24h": 4.99627,
+      "rank": 173,
+      "price": 0.06357,
+      "market_cap": 145624409,
+      "change_24h": 4.60107,
       "exchanges": [
         "kucoin",
         "binance",
@@ -3010,10 +3014,10 @@
       "cg_id": "floki",
       "symbol": "FLOKI",
       "name": "FLOKI",
-      "rank": 183,
-      "price": 0.00001397,
-      "market_cap": 134667166,
-      "change_24h": 3.84566,
+      "rank": 174,
+      "price": 0.0000148,
+      "market_cap": 142718075,
+      "change_24h": 6.46407,
       "exchanges": [
         "kucoin",
         "binance",
@@ -3034,13 +3038,31 @@
       "hotlist": true
     },
     {
+      "cg_id": "backpack",
+      "symbol": "BP",
+      "name": "Backpack",
+      "rank": 181,
+      "price": 0.549063,
+      "market_cap": 137264852,
+      "change_24h": -2.67037,
+      "exchanges": [],
+      "category": "exchange",
+      "platforms": {
+        "solana": "BPxxfRCXkUVhig4HS1Lh7kZqV6SPJhzfEk4x6fVBjPCy"
+      },
+      "networks": [],
+      "last_updated": "2026-12-16",
+      "coverage_source": "coingecko",
+      "trending": true
+    },
+    {
       "cg_id": "dogwifcoin",
       "symbol": "WIF",
       "name": "dogwifhat",
-      "rank": 223,
-      "price": 0.102328,
-      "market_cap": 102177584,
-      "change_24h": -0.67581,
+      "rank": 220,
+      "price": 0.103596,
+      "market_cap": 103503246,
+      "change_24h": 3.42361,
       "exchanges": [
         "kucoin",
         "binance",
@@ -3059,55 +3081,6 @@
       "last_updated": "2026-12-16",
       "coverage_source": "coingecko",
       "hotlist": true
-    },
-    {
-      "cg_id": "pons",
-      "symbol": "PONS",
-      "name": "Pons",
-      "rank": 230,
-      "price": 0.145209,
-      "market_cap": 96769952,
-      "change_24h": 11.03892,
-      "exchanges": [
-        "okx",
-        "bybit",
-        "kraken",
-        "coinbase"
-      ],
-      "category": "other",
-      "platforms": {
-        "robinhood": "0x39dbed3a2bd333467115de45665cc57f813c4571"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko",
-      "trending": true
-    },
-    {
-      "cg_id": "peanut-the-squirrel",
-      "symbol": "PNUT",
-      "name": "Peanut the Squirrel",
-      "rank": 966,
-      "price": 0.01097006,
-      "market_cap": 10981291,
-      "change_24h": -47.95361,
-      "exchanges": [
-        "kucoin",
-        "binance",
-        "okx",
-        "bybit",
-        "bitget",
-        "kraken",
-        "coinbase"
-      ],
-      "category": "meme",
-      "platforms": {
-        "solana": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump"
-      },
-      "networks": [],
-      "last_updated": "2026-12-16",
-      "coverage_source": "coingecko",
-      "trending": true
     }
   ]
 }
