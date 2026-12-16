@@ -1,4 +1,6 @@
 const SITE_URL = 'https://feeeye.com';
+const BOT_USERNAME = 'FeeEyeOfficialBot';
+const ADD_TO_GROUP_URL = `https://t.me/${BOT_USERNAME}?startgroup=true`;
 const DISCLAIMER = '\n\n⚠️ <i>Not financial advice. Always verify live fees and contract risks before transacting.</i>';
 
 const USDT_FEES = [
@@ -105,6 +107,9 @@ const EVM_CHAINS = {
   arbitrum: { id: '42161', name: 'Arbitrum' },
 };
 
+const EVM_ADDR_RE = /^0x[a-fA-F0-9]{40}$/;
+const SOL_ADDR_RE = /^[1-9A-HJ-NP-Za-km-z]{32,44}$/;
+
 function jsonResponse(data, status = 200) {
   return new Response(JSON.stringify(data), {
     status,
@@ -119,7 +124,18 @@ function escapeHtml(str) {
     .replace(/>/g, '&gt;');
 }
 
-async function sendTelegramMessage(token, chatId, text, replyMarkup = null) {
+function looksLikeContractInput(text) {
+  const parts = (text || '').trim().split(/\s+/).filter(Boolean);
+  if (parts.length === 1) {
+    return EVM_ADDR_RE.test(parts[0]) || SOL_ADDR_RE.test(parts[0]);
+  }
+  if (parts.length === 2 && EVM_CHAINS[parts[0].toLowerCase()]) {
+    return EVM_ADDR_RE.test(parts[1]);
+  }
+  return false;
+}
+
+async function sendTelegramMessage(token, chatId, text, replyMarkup = null, replyToMessageId = null) {
   const payload = {
     chat_id: chatId,
     text,
@@ -128,6 +144,10 @@ async function sendTelegramMessage(token, chatId, text, replyMarkup = null) {
   };
   if (replyMarkup) {
     payload.reply_markup = replyMarkup;
+  }
+  if (replyToMessageId) {
+    payload.reply_to_message_id = replyToMessageId;
+    payload.allow_sending_without_reply = true;
   }
   const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
     method: 'POST',
@@ -141,24 +161,64 @@ async function sendTelegramMessage(token, chatId, text, replyMarkup = null) {
   return res.json();
 }
 
+async function answerInlineQuery(token, inlineQueryId, results) {
+  const res = await fetch(`https://api.telegram.org/bot${token}/answerInlineQuery`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({
+      inline_query_id: inlineQueryId,
+      results,
+      cache_time: 30,
+      is_personal: false,
+    }),
+  });
+  if (!res.ok) {
+    const body = await res.text().catch(() => '');
+    throw new Error(`Telegram answerInlineQuery failed (${res.status}): ${body}`);
+  }
+  return res.json();
+}
+
+function makeInlineArticle(id, title, description, response) {
+  const item = {
+    type: 'article',
+    id,
+    title,
+    description,
+    input_message_content: {
+      message_text: response.text,
+      parse_mode: 'HTML',
+      disable_web_page_preview: true,
+    },
+  };
+  if (response.replyMarkup) {
+    item.reply_markup = response.replyMarkup;
+  }
+  return item;
+}
+
 function handleStartOrHelp() {
   const text = [
     '<b>FeeEye Crypto Fee & Risk Bot</b>',
-    'Instant exchange fee comparison, token security checks, and market sentiment.',
+    'Instant exchange fee comparison, live USDT withdrawal checks, and EVM/Solana token security scans.',
     '',
     '<b>Commands:</b>',
     '• <code>/usdt [network]</code> — Compare USDT withdrawal fees (sol, arb, base, trc20, erc20)',
-    '• <code>/compare &lt;ex1&gt; &lt;ex2&gt;</code> — Compare 2 exchanges side by side (e.g. <code>/compare binance okx</code>)',
+    '• <code>/compare &lt;ex1&gt; &lt;ex2&gt;</code> — Compare 2 exchanges side by side (e.g. <code>/compare kucoin okx</code>)',
     '• <code>/cost [amount]</code> — Calculate spot taker fees across 7 exchanges (default: 1000 USDT)',
     '• <code>/check &lt;contract&gt;</code> — Scan EVM (<code>0x...</code>, optional <code>bsc</code>/<code>base</code>/<code>arb</code>) or Solana tokens',
     '• <code>/fear</code> — Live Crypto Fear & Greed Index',
-    '• <code>/help</code> — Show this menu',
+    '',
+    '<b>Quick tips:</b>',
+    '• In DM, paste any <code>0x...</code> or Solana contract address directly to scan without typing <code>/check</code>.',
+    `• In any chat or group, type <code>@${BOT_USERNAME} usdt</code> or <code>@${BOT_USERNAME} kucoin okx</code> (Inline Mode).`,
     '',
     `More tools: <a href="${SITE_URL}">${SITE_URL}</a>`,
   ].join('\n') + DISCLAIMER;
 
   const replyMarkup = {
     inline_keyboard: [
+      [{ text: '➕ Add FeeEye to Your Group', url: ADD_TO_GROUP_URL }],
       [
         { text: 'FeeEye Home', url: SITE_URL },
         { text: 'USDT Withdrawal Fees', url: `${SITE_URL}/tools/usdt-withdrawal-fees` },
@@ -188,19 +248,20 @@ function handleCompare(arg) {
     return {
       text: [
         '<b>Compare 2 Exchanges Side by Side</b>',
-        'Usage: <code>/compare binance okx</code>',
+        'Usage: <code>/compare kucoin okx</code>',
         '',
         '<b>Supported exchanges:</b>',
-        '<code>binance</code>, <code>okx</code>, <code>bybit</code>, <code>bitget</code>, <code>kucoin</code>, <code>kraken</code>, <code>coinbase</code>',
+        '<code>binance</code>, <code>okx</code>, <code>kucoin</code>, <code>coinbase</code>, <code>kraken</code>, <code>bybit</code>, <code>bitget</code>',
         '',
         '<b>Popular examples:</b>',
+        '• <code>/compare kucoin okx</code>',
+        '• <code>/compare coinbase kucoin</code>',
         '• <code>/compare binance okx</code>',
-        '• <code>/compare bybit okx</code>',
-        '• <code>/compare coinbase kraken</code>',
       ].join('\n') + DISCLAIMER,
       replyMarkup: {
         inline_keyboard: [
           [{ text: 'Open 14-Dimension Comparator', url: `${SITE_URL}/tools/exchange-comparator` }],
+          [{ text: '➕ Add FeeEye to Group', url: ADD_TO_GROUP_URL }],
         ],
       },
     };
@@ -236,7 +297,10 @@ function handleCompare(arg) {
   const replyMarkup = {
     inline_keyboard: [
       [{ text: `Full ${exA.name} vs ${exB.name} Guide`, url: compareUrl }],
-      [{ text: 'Open 14-Dim Comparator', url: `${SITE_URL}/tools/exchange-comparator` }],
+      [
+        { text: '14-Dim Comparator', url: `${SITE_URL}/tools/exchange-comparator` },
+        { text: '➕ Add to Group', url: ADD_TO_GROUP_URL },
+      ],
     ],
   };
 
@@ -288,12 +352,15 @@ function handleUsdt(arg) {
     '',
     'Tip: Use <code>/usdt sol</code>, <code>/usdt arb</code>, <code>/usdt base</code>, <code>/usdt trc20</code>, or <code>/usdt erc20</code> to sort.',
     `Live matrix: <a href="${SITE_URL}/tools/usdt-withdrawal-fees">${SITE_URL}/tools/usdt-withdrawal-fees</a>`,
-    '费率随链上 Gas 动态浮动，请以提币页面实时显示为准',
+    'Live fees fluctuate with network congestion — verify on the withdrawal page.',
   ].join('\n') + DISCLAIMER;
 
   const replyMarkup = {
     inline_keyboard: [
-      [{ text: 'Open USDT Withdrawal Checker', url: `${SITE_URL}/tools/usdt-withdrawal-fees` }],
+      [
+        { text: 'Open USDT Matrix', url: `${SITE_URL}/tools/usdt-withdrawal-fees` },
+        { text: '➕ Add to Group', url: ADD_TO_GROUP_URL },
+      ],
     ],
   };
 
@@ -319,7 +386,10 @@ function handleCost(arg) {
 
   const replyMarkup = {
     inline_keyboard: [
-      [{ text: 'Open Total Cost Calculator', url: `${SITE_URL}/tools/total-cost-calculator` }],
+      [
+        { text: 'Total Cost Calculator', url: `${SITE_URL}/tools/total-cost-calculator` },
+        { text: '➕ Add to Group', url: ADD_TO_GROUP_URL },
+      ],
     ],
   };
 
@@ -341,7 +411,10 @@ async function handleCheck(args) {
       ].join('\n') + DISCLAIMER,
       replyMarkup: {
         inline_keyboard: [
-          [{ text: 'Open Token Security Checker', url: `${SITE_URL}/tools/token-security-checker` }],
+          [
+            { text: 'Open Security Checker', url: `${SITE_URL}/tools/token-security-checker` },
+            { text: '➕ Add to Group', url: ADD_TO_GROUP_URL },
+          ],
         ],
       },
     };
@@ -354,12 +427,15 @@ async function handleCheck(args) {
     address = tokens[1];
   }
 
-  const isEvm = /^0x[a-fA-F0-9]{40}$/.test(address);
-  const isSolana = /^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(address);
+  const isEvm = EVM_ADDR_RE.test(address);
+  const isSolana = SOL_ADDR_RE.test(address);
 
   const replyMarkup = {
     inline_keyboard: [
-      [{ text: 'Deep Scan on FeeEye', url: `${SITE_URL}/tools/token-security-checker` }],
+      [
+        { text: 'Deep Scan on FeeEye', url: `${SITE_URL}/tools/token-security-checker` },
+        { text: '➕ Add to Group', url: ADD_TO_GROUP_URL },
+      ],
     ],
   };
 
@@ -452,11 +528,54 @@ async function handleFear() {
 
   const replyMarkup = {
     inline_keyboard: [
-      [{ text: 'Explore FeeEye Tools', url: SITE_URL }],
+      [
+        { text: 'Explore FeeEye Tools', url: SITE_URL },
+        { text: '➕ Add to Group', url: ADD_TO_GROUP_URL },
+      ],
     ],
   };
 
   return { text, replyMarkup };
+}
+
+async function handleInlineQuery(token, inlineQuery) {
+  const q = (inlineQuery?.query || '').trim();
+  const lower = q.toLowerCase();
+  const results = [];
+
+  if (!q) {
+    results.push(
+      makeInlineArticle('usdt-all', 'USDT Withdrawal Fees (7 Exchanges)', 'Compare SOL, ARB, Base, TRC20 & ERC20 fees', handleUsdt('')),
+      makeInlineArticle('cmp-kc-okx', 'KuCoin vs OKX — Fee Comparison', 'Spot fees, cheapest USDT network & PoR', handleCompare('kucoin okx')),
+      makeInlineArticle('cmp-cb-kc', 'Coinbase vs KuCoin — Fee Comparison', 'Spot fees, cheapest USDT network & PoR', handleCompare('coinbase kucoin')),
+      makeInlineArticle('cost-1000', 'Spot Taker Fees for $1,000 USDT', 'Compare base entry taker fees across 7 exchanges', handleCost('1000')),
+    );
+  } else if (looksLikeContractInput(q) || lower.startsWith('check ')) {
+    const checkArg = lower.startsWith('check ') ? q.slice(6).trim() : q;
+    const resp = await handleCheck(checkArg);
+    results.push(
+      makeInlineArticle('check-token', `Token Security Scan: ${checkArg.slice(0, 20)}`, 'Honeypot, tax, mint & freeze-authority flags', resp),
+    );
+  } else if (lower.startsWith('usdt')) {
+    const net = q.slice(4).trim();
+    results.push(
+      makeInlineArticle('usdt-q', `USDT Withdrawal Fees${net ? ` (${net.toUpperCase()})` : ''}`, 'Live comparison across 7 major exchanges', handleUsdt(net)),
+    );
+  } else if (lower.startsWith('cost')) {
+    const amt = q.slice(4).trim() || '1000';
+    results.push(
+      makeInlineArticle('cost-q', `Spot Taker Fee Estimate ($${amt})`, 'Base entry taker fees across 7 exchanges', handleCost(amt)),
+    );
+  } else {
+    const cmpArg = lower.startsWith('compare ') ? q.slice(8).trim() : q;
+    const cmpResp = handleCompare(cmpArg);
+    results.push(
+      makeInlineArticle('cmp-q', `Compare: ${cmpArg}`, 'Side-by-side fees, USDT withdrawal & PoR', cmpResp),
+      makeInlineArticle('usdt-fallback', 'USDT Withdrawal Fees (7 Exchanges)', 'Compare SOL, ARB, Base, TRC20 & ERC20 fees', handleUsdt('')),
+    );
+  }
+
+  await answerInlineQuery(token, inlineQuery.id, results);
 }
 
 export async function onRequestPost(context) {
@@ -475,11 +594,28 @@ export async function onRequestPost(context) {
 
   try {
     const update = await context.request.json();
+
+    if (update?.inline_query) {
+      await handleInlineQuery(token, update.inline_query);
+      return jsonResponse({ ok: true, inline: true });
+    }
+
     const msg = update?.message || update?.edited_message;
     const chatId = msg?.chat?.id;
     const rawText = (msg?.text || '').trim();
+    const isGroup = msg?.chat?.type === 'group' || msg?.chat?.type === 'supergroup';
 
-    if (!chatId || !rawText.startsWith('/')) {
+    if (!chatId || !rawText) {
+      return jsonResponse({ ok: true, ignored: true });
+    }
+
+    // In private chats, pasting a raw EVM or Solana contract address auto-runs /check
+    if (!rawText.startsWith('/')) {
+      if (!isGroup && looksLikeContractInput(rawText)) {
+        const response = await handleCheck(rawText);
+        await sendTelegramMessage(token, chatId, response.text, response.replyMarkup);
+        return jsonResponse({ ok: true, auto_check: true });
+      }
       return jsonResponse({ ok: true, ignored: true });
     }
 
@@ -487,7 +623,7 @@ export async function onRequestPost(context) {
     const cmd = rawCmd.split('@')[0].toLowerCase();
     const argStr = rest.join(' ');
 
-    let response;
+    let response = null;
     if (cmd === '/start' || cmd === '/help') {
       response = handleStartOrHelp();
     } else if (cmd === '/compare' || cmd === '/cmp') {
@@ -500,11 +636,21 @@ export async function onRequestPost(context) {
       response = await handleCheck(argStr);
     } else if (cmd === '/fear') {
       response = await handleFear();
-    } else {
+    } else if (!isGroup) {
       response = handleStartOrHelp();
     }
 
-    await sendTelegramMessage(token, chatId, response.text, response.replyMarkup);
+    if (!response) {
+      return jsonResponse({ ok: true, ignored_group_cmd: true });
+    }
+
+    await sendTelegramMessage(
+      token,
+      chatId,
+      response.text,
+      response.replyMarkup,
+      isGroup ? msg.message_id : null,
+    );
     return jsonResponse({ ok: true });
   } catch (err) {
     console.error('tg-webhook error:', err);
