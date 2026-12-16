@@ -162,7 +162,7 @@
       "symbol": "BP",
       "name": "Backpack",
       "cg_id": "backpack",
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-16"
     },
     {
       "symbol": "BSV",
@@ -672,7 +672,7 @@
       "symbol": "O",
       "name": "o1.exchange",
       "cg_id": "o1-exchange",
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-16"
     },
     {
       "symbol": "OHM",
@@ -876,7 +876,7 @@
       "symbol": "SENT",
       "name": "Sentient",
       "cg_id": "sentient",
-      "last_seen": "2026-12-14"
+      "last_seen": "2026-12-16"
     },
     {
       "symbol": "SHIB",
